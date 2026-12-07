@@ -1,0 +1,4 @@
+[
+  {"customer_id": "CUST-0001", "display_name": "Alex", "postcode": "3000", "order_numbers": ["VM-10001", "VM-10002", "VM-10003", "VM-10004"]},
+  {"customer_id": "CUST-0002", "display_name": "Sam", "postcode": "2000", "order_numbers": ["VM-20001"]}
+]

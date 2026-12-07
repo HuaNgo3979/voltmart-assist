@@ -1,0 +1,8 @@
+[
+  {"sku": "TV-55Q80", "name": "Samsara 55\" QLED 4K Smart TV Q80", "brand": "Samsara", "category": "TVs", "price_aud": 1499.0, "warranty_months": 24, "stock": {"online": 14, "MEL-CBD": 3, "RICH": 0, "SYD-CBD": 5, "PER": 1}, "tags": ["tv", "qled", "4k", "television"]},
+  {"sku": "HP-NC700", "name": "Sonora NC700 Noise Cancelling Headphones", "brand": "Sonora", "category": "Headphones", "price_aud": 399.0, "warranty_months": 12, "stock": {"online": 0, "MEL-CBD": 2, "RICH": 1, "SYD-CBD": 0, "PER": 0}, "tags": ["headphones", "noise cancelling", "bluetooth", "wireless"]},
+  {"sku": "LT-AIR14", "name": "Kestrel Air 14 Laptop 16GB/512GB", "brand": "Kestrel", "category": "Laptops", "price_aud": 1899.0, "warranty_months": 12, "stock": {"online": 3, "MEL-CBD": 0, "RICH": 0, "SYD-CBD": 2, "PER": 0}, "tags": ["laptop", "notebook", "ultrabook"]},
+  {"sku": "PH-X15", "name": "Nimbus X15 Smartphone 256GB", "brand": "Nimbus", "category": "Phones", "price_aud": 1299.0, "warranty_months": 12, "stock": {"online": 40, "MEL-CBD": 8, "RICH": 4, "SYD-CBD": 6, "PER": 2}, "tags": ["phone", "smartphone", "mobile"]},
+  {"sku": "VC-S9", "name": "Cyclo S9 Cordless Stick Vacuum", "brand": "Cyclo", "category": "Home Appliances", "price_aud": 749.0, "warranty_months": 24, "stock": {"online": 0, "MEL-CBD": 0, "RICH": 0, "SYD-CBD": 0, "PER": 0}, "tags": ["vacuum", "cordless", "stick vacuum"]},
+  {"sku": "GC-PS6", "name": "PlayZone 6 Console Disc Edition", "brand": "PlayZone", "category": "Gaming", "price_aud": 799.0, "warranty_months": 12, "stock": {"online": 6, "MEL-CBD": 1, "RICH": 0, "SYD-CBD": 3, "PER": 0}, "tags": ["console", "gaming", "playzone"]}
+]

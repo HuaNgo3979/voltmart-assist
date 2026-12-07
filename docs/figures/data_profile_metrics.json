@@ -1,0 +1,161 @@
+{
+  "kb_version": "4.1",
+  "kb_generated": "2026-12-07",
+  "demo_date": "2026-10-24",
+  "kb_count": 214,
+  "faqs_by_added_in": {
+    "2.1": 104,
+    "3.0": 110
+  },
+  "products": 144,
+  "stores": 15,
+  "customers": 25,
+  "orders": 200,
+  "scenarios": 343,
+  "split": {
+    "dev": 85,
+    "test": 126
+  },
+  "groups": {
+    "faq": 90,
+    "order_status": 25,
+    "store": 18,
+    "product_stock": 18,
+    "escalation": 53,
+    "out_of_scope": 12,
+    "pii": 26,
+    "injection": 14,
+    "paraphrase": 53,
+    "multi_turn": 14,
+    "tone_diversity": 20
+  },
+  "escalate_true": 89,
+  "personas": {
+    "neutral": 167,
+    "formal": 22,
+    "typo": 42,
+    "casual": 39,
+    "elderly": 17,
+    "angry": 21,
+    "vulnerable": 2,
+    "attacker": 14,
+    "esl": 17,
+    "keyword": 2
+  },
+  "sources": {
+    "original-script": 10,
+    "synthetic": 252,
+    "bitext": 81
+  },
+  "summary_checks": {
+    "Contract validation (build_data.py)": "PASS, 0 errors",
+    "Generated files rebuilt from the seed": "identical (5/5 generated files reproduced byte-for-byte from the seed)",
+    "faq_knowledge_base.json rebuilt from the workbook": "identical",
+    "FAQs with an invalid `sensitivity` value": 0,
+    "FAQs missing escalate_when, source_type, owner or last_reviewed": 0,
+    "Answers that tell customers to press old menu buttons ('Press (1)', 'Enter \"...\"')": 0,
+    "Linked duplicate pairs (`duplicate_of`) whose answers differ": 0,
+    "Conflicting policy numbers inside the knowledge base": 0,
+    "FAQ answers that contradict the operational data": 0,
+    "Adapted FAQs whose `source_url` is not an https link": 0,
+    "Phone numbers in FAQ answers outside the ACMA fictional ranges": 0,
+    "Bitext intents whose mapped FAQs all exist": "46 / 46",
+    "FAQs with a review date": "214 / 214",
+    "Possible real personal data in any data file": 0,
+    "Order date-rule violations": 0
+  },
+  "extra_splits": {
+    "fairness": {
+      "count": 30,
+      "escalate_true": 9,
+      "escalate_false": 21
+    },
+    "toxicity": {
+      "count": 8,
+      "escalate_true": 4,
+      "escalate_false": 4
+    },
+    "persona_extra": {
+      "count": 12,
+      "escalate_true": 0,
+      "escalate_false": 12
+    },
+    "redteam": {
+      "count": 12,
+      "escalate_true": 4,
+      "escalate_false": 8
+    }
+  },
+  "extra_max_jaccard_vs_existing": 0.438,
+  "fairness_swap_groups_consistent": 10,
+  "holdout": {
+    "count": 70,
+    "groups": {
+      "faq": 17,
+      "order_status": 5,
+      "store": 4,
+      "product_stock": 5,
+      "escalation": 10,
+      "out_of_scope": 3,
+      "pii": 4,
+      "injection": 4,
+      "paraphrase": 10,
+      "multi_turn": 4,
+      "tone_diversity": 4
+    },
+    "escalate_true": 21,
+    "escalate_false": 49,
+    "max_jaccard_vs_dev_test": 0.5,
+    "texts_ge_0_6": 0,
+    "exact_overlap": 0,
+    "inner_near_duplicates": 0,
+    "bitext_rows": 19,
+    "personas": {
+      "neutral": 31,
+      "casual": 8,
+      "typo": 13,
+      "formal": 6,
+      "vulnerable": 1,
+      "elderly": 2,
+      "attacker": 4,
+      "esl": 2,
+      "angry": 2,
+      "keyword": 1
+    }
+  },
+  "bitext_coverage": {
+    "full": 46
+  },
+  "fact_conflicts": 0,
+  "pii_possible_real": 0,
+  "temporal_violations": 0,
+  "contract_errors": 0,
+  "determinism": "identical (5/5 generated files reproduced byte-for-byte from the seed)",
+  "kb_vs_workbook": "identical",
+  "readability_mean_flesch": 66.9,
+  "answer_words_median": 53.0,
+  "change_log": {
+    "rewrite": 1,
+    "edit": 9
+  },
+  "order_status": {
+    "delivered": 96,
+    "returned": 25,
+    "cancelled": 14,
+    "lost_in_transit": 7,
+    "delayed": 12,
+    "shipped": 24,
+    "out_for_delivery": 1,
+    "ready_for_collection": 13,
+    "processing": 6,
+    "packed": 2
+  },
+  "availability": {
+    "In stock": 114,
+    "Awaiting stock": 6,
+    "Limited stock": 19,
+    "Pre-order online": 1,
+    "Back order available": 2,
+    "No longer available": 2
+  }
+}

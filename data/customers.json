@@ -1,0 +1,402 @@
+[
+  {
+    "customer_id": "CUST-0001",
+    "display_name": "Alex",
+    "postcode": "3128",
+    "preferred_store_id": "VIC02",
+    "order_numbers": [
+      "VM-17311",
+      "VM-10482",
+      "VM-12345",
+      "VM-98765",
+      "VM-10533",
+      "VM-10391"
+    ]
+  },
+  {
+    "customer_id": "CUST-0002",
+    "display_name": "Priya",
+    "postcode": "2150",
+    "preferred_store_id": "NSW02",
+    "order_numbers": [
+      "VM-46195",
+      "VM-85439",
+      "VM-51362",
+      "VM-10848",
+      "VM-84814",
+      "VM-67754",
+      "VM-57110",
+      "VM-58210",
+      "VM-38896",
+      "VM-23372",
+      "VM-62131",
+      "VM-85088",
+      "VM-66002",
+      "VM-20417",
+      "VM-67558",
+      "VM-39185",
+      "VM-24815",
+      "VM-11637",
+      "VM-55834"
+    ]
+  },
+  {
+    "customer_id": "CUST-0003",
+    "display_name": "Wei",
+    "postcode": "3000",
+    "preferred_store_id": "VIC01",
+    "order_numbers": [
+      "VM-19205",
+      "VM-23785",
+      "VM-43252",
+      "VM-51243",
+      "VM-65820"
+    ]
+  },
+  {
+    "customer_id": "CUST-0004",
+    "display_name": "Mohammed",
+    "postcode": "4000",
+    "preferred_store_id": "QLD01",
+    "order_numbers": [
+      "VM-30118",
+      "VM-45168",
+      "VM-73337",
+      "VM-27719",
+      "VM-91347",
+      "VM-69959"
+    ]
+  },
+  {
+    "customer_id": "CUST-0005",
+    "display_name": "Olivia",
+    "postcode": "6000",
+    "preferred_store_id": "WA01",
+    "order_numbers": [
+      "VM-87079",
+      "VM-72264",
+      "VM-31877",
+      "VM-65770",
+      "VM-14383",
+      "VM-14160"
+    ]
+  },
+  {
+    "customer_id": "CUST-0006",
+    "display_name": "Liam",
+    "postcode": "5000",
+    "preferred_store_id": "SA01",
+    "order_numbers": [
+      "VM-96293",
+      "VM-59407",
+      "VM-87562",
+      "VM-75789",
+      "VM-53727"
+    ]
+  },
+  {
+    "customer_id": "CUST-0007",
+    "display_name": "Chloe",
+    "postcode": "7000",
+    "preferred_store_id": "TAS01",
+    "order_numbers": [
+      "VM-88017",
+      "VM-31513",
+      "VM-19998",
+      "VM-51113",
+      "VM-85319",
+      "VM-80727",
+      "VM-46244",
+      "VM-48998",
+      "VM-27455",
+      "VM-16271",
+      "VM-70753",
+      "VM-21739"
+    ]
+  },
+  {
+    "customer_id": "CUST-0008",
+    "display_name": "Minh",
+    "postcode": "3150",
+    "preferred_store_id": "VIC02",
+    "order_numbers": [
+      "VM-28037",
+      "VM-72300",
+      "VM-85760",
+      "VM-81508",
+      "VM-31663",
+      "VM-31417",
+      "VM-83519"
+    ]
+  },
+  {
+    "customer_id": "CUST-0009",
+    "display_name": "Aroha",
+    "postcode": "2617",
+    "preferred_store_id": "ACT01",
+    "order_numbers": [
+      "VM-53240",
+      "VM-82995",
+      "VM-38052",
+      "VM-91929",
+      "VM-50541",
+      "VM-92638",
+      "VM-92141",
+      "VM-39577",
+      "VM-65666"
+    ]
+  },
+  {
+    "customer_id": "CUST-0010",
+    "display_name": "Jack",
+    "postcode": "4215",
+    "preferred_store_id": "QLD02",
+    "order_numbers": [
+      "VM-92956",
+      "VM-54801",
+      "VM-32568",
+      "VM-49874",
+      "VM-99288",
+      "VM-65233"
+    ]
+  },
+  {
+    "customer_id": "CUST-0011",
+    "display_name": "Isla",
+    "postcode": "3220",
+    "preferred_store_id": "VIC03",
+    "order_numbers": [
+      "VM-38268",
+      "VM-85813",
+      "VM-22648",
+      "VM-70537"
+    ]
+  },
+  {
+    "customer_id": "CUST-0012",
+    "display_name": "Noah",
+    "postcode": "2300",
+    "preferred_store_id": "NSW03",
+    "order_numbers": [
+      "VM-34916",
+      "VM-99337",
+      "VM-22625",
+      "VM-21791",
+      "VM-84976",
+      "VM-11079",
+      "VM-81578"
+    ]
+  },
+  {
+    "customer_id": "CUST-0013",
+    "display_name": "Zara",
+    "postcode": "3350",
+    "preferred_store_id": "VIC04",
+    "order_numbers": [
+      "VM-88085",
+      "VM-31781",
+      "VM-33340",
+      "VM-60240",
+      "VM-43708",
+      "VM-81314",
+      "VM-41350",
+      "VM-39566",
+      "VM-75310"
+    ]
+  },
+  {
+    "customer_id": "CUST-0014",
+    "display_name": "Ethan",
+    "postcode": "2650",
+    "preferred_store_id": "NSW04",
+    "order_numbers": [
+      "VM-39101",
+      "VM-59479",
+      "VM-83317",
+      "VM-78965",
+      "VM-81698",
+      "VM-79686",
+      "VM-99509",
+      "VM-11121"
+    ]
+  },
+  {
+    "customer_id": "CUST-0015",
+    "display_name": "Mei",
+    "postcode": "4810",
+    "preferred_store_id": "QLD03",
+    "order_numbers": [
+      "VM-33459",
+      "VM-41006",
+      "VM-94479",
+      "VM-71489",
+      "VM-52447",
+      "VM-53193",
+      "VM-95303",
+      "VM-27938"
+    ]
+  },
+  {
+    "customer_id": "CUST-0016",
+    "display_name": "Lucas",
+    "postcode": "2000",
+    "preferred_store_id": "NSW01",
+    "order_numbers": [
+      "VM-21365",
+      "VM-85308",
+      "VM-73137",
+      "VM-43245",
+      "VM-32753"
+    ]
+  },
+  {
+    "customer_id": "CUST-0017",
+    "display_name": "Sienna",
+    "postcode": "6160",
+    "preferred_store_id": "WA01",
+    "order_numbers": [
+      "VM-23062",
+      "VM-80431",
+      "VM-11467",
+      "VM-49700",
+      "VM-89339",
+      "VM-61660",
+      "VM-25644",
+      "VM-79363",
+      "VM-67746",
+      "VM-33671",
+      "VM-60906",
+      "VM-79836",
+      "VM-38673",
+      "VM-14806"
+    ]
+  },
+  {
+    "customer_id": "CUST-0018",
+    "display_name": "Arjun",
+    "postcode": "3150",
+    "preferred_store_id": "VIC02",
+    "order_numbers": [
+      "VM-85866",
+      "VM-64891",
+      "VM-82079",
+      "VM-41495",
+      "VM-29998",
+      "VM-70234",
+      "VM-88536",
+      "VM-21672",
+      "VM-31257",
+      "VM-31467",
+      "VM-37409",
+      "VM-59318"
+    ]
+  },
+  {
+    "customer_id": "CUST-0019",
+    "display_name": "Grace",
+    "postcode": "0810",
+    "preferred_store_id": null,
+    "order_numbers": [
+      "VM-17906",
+      "VM-27854",
+      "VM-56588",
+      "VM-50725",
+      "VM-21401",
+      "VM-97228",
+      "VM-26032"
+    ]
+  },
+  {
+    "customer_id": "CUST-0020",
+    "display_name": "Tom",
+    "postcode": "2480",
+    "preferred_store_id": "QLD02",
+    "order_numbers": [
+      "VM-25212",
+      "VM-77284",
+      "VM-11986",
+      "VM-72241",
+      "VM-83927"
+    ]
+  },
+  {
+    "customer_id": "CUST-0021",
+    "display_name": "Leila",
+    "postcode": "5034",
+    "preferred_store_id": "SA01",
+    "order_numbers": [
+      "VM-55008",
+      "VM-77509",
+      "VM-22735",
+      "VM-84188",
+      "VM-17215"
+    ]
+  },
+  {
+    "customer_id": "CUST-0022",
+    "display_name": "Ravi",
+    "postcode": "2145",
+    "preferred_store_id": "NSW02",
+    "order_numbers": [
+      "VM-16657",
+      "VM-90111",
+      "VM-25638",
+      "VM-19366",
+      "VM-68835",
+      "VM-84641",
+      "VM-55561",
+      "VM-75725",
+      "VM-21121",
+      "VM-97296",
+      "VM-96065",
+      "VM-30276",
+      "VM-26954",
+      "VM-89836",
+      "VM-16203",
+      "VM-34542"
+    ]
+  },
+  {
+    "customer_id": "CUST-0023",
+    "display_name": "Hannah",
+    "postcode": "7250",
+    "preferred_store_id": "TAS01",
+    "order_numbers": [
+      "VM-47182",
+      "VM-87423",
+      "VM-44633",
+      "VM-52236",
+      "VM-88309"
+    ]
+  },
+  {
+    "customer_id": "CUST-0024",
+    "display_name": "Kai",
+    "postcode": "4870",
+    "preferred_store_id": "QLD03",
+    "order_numbers": [
+      "VM-87942",
+      "VM-57583",
+      "VM-13587",
+      "VM-25377",
+      "VM-46175"
+    ]
+  },
+  {
+    "customer_id": "CUST-0025",
+    "display_name": "Sofia",
+    "postcode": "3805",
+    "preferred_store_id": "VIC02",
+    "order_numbers": [
+      "VM-17385",
+      "VM-39668",
+      "VM-10885",
+      "VM-51412",
+      "VM-24619",
+      "VM-17889",
+      "VM-80652",
+      "VM-26181",
+      "VM-86478"
+    ]
+  }
+]

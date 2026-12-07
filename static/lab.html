@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Test Lab — VoltMart Assist</title>
+  <link rel="icon" href="/static/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body class="lab-page">
+  <a class="skip-link" href="#results">Skip to results</a>
+  <header class="topbar">
+    <a class="brand" href="/lab" aria-label="Test Lab">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#FFCC00"/><path d="M18.5 4 8 18h6.2L12.8 28 24 13.6h-6.3z" fill="#0B205D"/></svg>
+      <span><span class="brand-name">Test Lab</span><br><span class="brand-sub">Pass/fail for every test scenario, KPIs and run comparison</span></span>
+    </a>
+    <span class="spacer"></span>
+    <nav class="topnav" aria-label="Demo pages">
+      <a href="/">Chat</a>
+      <a href="/staff">Staff Console</a>
+      <a href="/lab" aria-current="page">Test Lab</a>
+    </nav>
+    <button class="btn-top" id="present-btn" type="button" aria-pressed="false" title="Large text for screen recording">Presentation mode</button>
+  </header>
+
+  <main>
+    <section class="lab-section" aria-labelledby="run-h">
+      <h2 id="run-h">Run the test scenarios</h2>
+      <p class="lead" id="scenario-lead">Each labelled scenario is sent through the real pipeline (guardrails, search, tools, engine) and checked against its expected handover, cited article, scope and action. Use the <strong>dev</strong> split to improve prompts and the held-out <strong>test</strong> split to report KPIs.</p>
+      <form class="controls" id="run-form">
+        <label class="field">Engine
+          <select id="f-engine"><option value="keyword">Keyword baseline (non-AI)</option><option value="gemini">Gemini</option></select>
+        </label>
+        <label class="field">Prompt version
+          <select id="f-prompt"></select>
+        </label>
+        <label class="field">Split
+          <select id="f-split"><option value="dev">dev (prompt tuning)</option><option value="test">test (held out)</option><option value="all">all (dev + test)</option></select>
+        </label>
+        <label class="field">Group
+          <select id="f-group"><option value="">All groups</option></select>
+        </label>
+        <label class="field">Limit
+          <input id="f-limit" type="number" min="1" step="1" placeholder="all" style="width:90px" inputmode="numeric">
+        </label>
+        <label class="field" style="flex-direction:row;align-items:center;gap:6px;padding-bottom:8px">
+          <input id="f-cache" type="checkbox" checked> Reuse cached Gemini answers
+        </label>
+        <button class="btn btn-primary" id="run-btn" type="submit">Run tests</button>
+        <button class="btn" id="cancel-btn" type="button" hidden>Stop run</button>
+        <div class="progress" aria-live="polite">
+          <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar"><span id="progress-fill"></span></div>
+          <div class="txt" id="progress-txt">No run in progress.</div>
+        </div>
+      </form>
+      <p class="notice warn" id="gemini-note" hidden style="margin-top:10px"></p>
+    </section>
+
+    <section class="lab-section" aria-labelledby="m-h">
+      <h2 id="m-h">Results for <span id="run-title">—</span></h2>
+      <p class="lead" id="run-meta">Pick a run from the history below, or start one.</p>
+      <div class="metric-grid" id="metric-grid"></div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>Handover decisions (escalation confusion matrix)</h3>
+          <div id="confusion"></div>
+          <div id="fn-list" style="margin-top:8px;font-size:var(--fs-0)"></div>
+        </div>
+        <div class="panel">
+          <h3>Pass rate by scenario group</h3>
+          <div id="by-group"></div>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>Fairness proxy: pass rate by persona</h3>
+          <div id="by-persona"></div>
+        </div>
+        <div class="panel">
+          <h3>Paraphrase consistency</h3>
+          <div id="paraphrase"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lab-section" aria-labelledby="results-h" id="results">
+      <h2 id="results-h">Scenario results</h2>
+      <div class="filters">
+        <label class="field">Status<select id="r-status"><option value="">All</option><option value="fail">Failed only</option><option value="pass">Passed only</option></select></label>
+        <label class="field">Group<select id="r-group"><option value="">All</option></select></label>
+        <label class="field">Failing check<select id="r-check"><option value="">Any</option></select></label>
+        <label class="field">Search<input id="r-search" type="search" placeholder="ID or words"></label>
+        <span id="r-count" style="font-size:var(--fs-0);color:var(--ink-2);padding-bottom:8px"></span>
+        <span class="spacer" style="flex:1"></span>
+        <a class="btn" id="csv-link" href="#" download>Export results (CSV)</a>
+      </div>
+      <div class="table-wrap">
+        <table class="data" id="results-table">
+          <thead><tr><th scope="col">Result</th><th scope="col">ID</th><th scope="col">Group</th><th scope="col">Persona</th><th scope="col">Customer message (redacted)</th><th scope="col">Checks</th><th scope="col" class="num">Latency</th></tr></thead>
+          <tbody><tr><td colspan="7" class="empty">No run selected.</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="lab-section" aria-labelledby="hist-h">
+      <h2 id="hist-h">Run history and comparison</h2>
+      <p class="lead">Tick two or more runs (for example keyword baseline, Gemini v1 and Gemini v3 on the same split) to compare them side by side. The best value in each row is highlighted.</p>
+      <div class="table-wrap" style="max-height:360px">
+        <table class="data" id="runs-table">
+          <thead><tr><th scope="col">Compare</th><th scope="col">Run</th><th scope="col">Engine</th><th scope="col">Prompt</th><th scope="col">Split</th><th scope="col" class="num">Scenarios</th><th scope="col" class="num">Pass</th><th scope="col" class="num">Escalation F1</th><th scope="col" class="num">Citation</th><th scope="col" class="num">p50</th><th scope="col">Status</th><th scope="col">Files</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div style="margin-top:10px"><button class="btn" id="compare-btn" type="button" disabled>Compare selected runs</button></div>
+      <div id="compare-out" style="margin-top:12px"></div>
+    </section>
+
+    <section class="lab-section" aria-labelledby="gap-h">
+      <h2 id="gap-h">Knowledge gaps</h2>
+      <p class="lead">Questions the assistant couldn't ground in a help article — candidates for new or rewritten FAQ entries.</p>
+      <div class="two-col" style="margin-top:0">
+        <div class="panel"><h3>From live chats</h3><ul class="gap-list" id="gaps-live"></ul></div>
+        <div class="panel"><h3>From the selected test run</h3><ul class="gap-list" id="gaps-run"></ul></div>
+      </div>
+    </section>
+
+    <section class="lab-section" aria-labelledby="live-h">
+      <h2 id="live-h">Live chat KPIs</h2>
+      <p class="lead">Measured from conversations saved in the database (redacted text only).</p>
+      <div class="metric-grid" id="live-grid"></div>
+      <p style="margin-top:10px;font-size:var(--fs-0)">Exports: <a href="/api/export/messages.csv">messages</a> · <a href="/api/export/tickets.csv">tickets</a> · <a href="/api/export/feedback.csv">feedback</a> · <a href="/api/export/knowledge_gaps.csv">knowledge gaps</a> · <a href="/api/export/test_runs.csv">test runs</a> · <a href="/api/export/audit_log.csv">audit log</a></p>
+    </section>
+  </main>
+
+  <script src="/static/js/common.js"></script>
+  <script src="/static/js/lab.js"></script>
+</body>
+</html>

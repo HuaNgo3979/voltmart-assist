@@ -1,0 +1,14 @@
+[
+  {"store_id": "MEL-CBD", "name": "VoltMart Melbourne Central", "state": "VIC", "suburb": "Melbourne", "address": "Level 2, 100 Fictional Lane, Melbourne VIC 3000", "phone": "(03) 5550 0101",
+   "hours": {"mon": "9:00-18:00", "tue": "9:00-18:00", "wed": "9:00-18:00", "thu": "9:00-21:00", "fri": "9:00-21:00", "sat": "9:00-17:00", "sun": "10:00-17:00"},
+   "services": ["click_and_collect", "tech_support", "trade_in"]},
+  {"store_id": "RICH", "name": "VoltMart Richmond", "state": "VIC", "suburb": "Richmond", "address": "12 Sample Street, Richmond VIC 3121", "phone": "(03) 5550 0102",
+   "hours": {"mon": "9:00-17:30", "tue": "9:00-17:30", "wed": "9:00-17:30", "thu": "9:00-17:30", "fri": "9:00-17:30", "sat": "10:00-16:00", "sun": "closed"},
+   "services": ["click_and_collect"]},
+  {"store_id": "SYD-CBD", "name": "VoltMart Sydney CBD", "state": "NSW", "suburb": "Sydney", "address": "1 Placeholder Plaza, Sydney NSW 2000", "phone": "(02) 5550 0201",
+   "hours": {"mon": "9:00-18:00", "tue": "9:00-18:00", "wed": "9:00-18:00", "thu": "9:00-21:00", "fri": "9:00-18:00", "sat": "9:00-17:00", "sun": "10:00-16:00"},
+   "services": ["click_and_collect", "installation_bookings"]},
+  {"store_id": "PER", "name": "VoltMart Perth", "state": "WA", "suburb": "Perth", "address": "8 Example Mall, Perth WA 6000", "phone": "(08) 5550 0601",
+   "hours": {"mon": "9:00-17:30", "tue": "9:00-17:30", "wed": "9:00-17:30", "thu": "9:00-21:00", "fri": "9:00-17:30", "sat": "9:00-17:00", "sun": "11:00-17:00"},
+   "services": ["click_and_collect"]}
+]

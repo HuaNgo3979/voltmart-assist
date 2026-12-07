@@ -1,0 +1,4738 @@
+[
+  {
+    "order_number": "VM-47182",
+    "customer_id": "CUST-0023",
+    "placed_date": "2026-06-28",
+    "status": "delivered",
+    "delivery_method": "same_day",
+    "carrier": "Uber",
+    "eta": "2026-06-28",
+    "original_eta": "2026-06-28",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1019",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 24.95,
+    "total_aud": 33.95,
+    "last_update": "2026-06-28",
+    "status_note": "Delivered 28 Jun 2026."
+  },
+  {
+    "order_number": "VM-92956",
+    "customer_id": "CUST-0010",
+    "placed_date": "2026-06-28",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-07-07",
+    "original_eta": "2026-07-07",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1011",
+        "qty": 1
+      },
+      {
+        "sku": "GAM-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1098.0,
+    "last_update": "2026-07-07",
+    "status_note": "Delivered 07 Jul 2026."
+  },
+  {
+    "order_number": "VM-16657",
+    "customer_id": "CUST-0022",
+    "placed_date": "2026-06-29",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-07-06",
+    "store_id": "NSW02",
+    "items": [
+      {
+        "sku": "CAM-1004",
+        "qty": 1
+      },
+      {
+        "sku": "SMH-1005",
+        "qty": 1
+      },
+      {
+        "sku": "SMH-1012",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 3247.0,
+    "last_update": "2026-07-04",
+    "status_note": "Collected in store on 04 Jul 2026."
+  },
+  {
+    "order_number": "VM-17906",
+    "customer_id": "CUST-0019",
+    "placed_date": "2026-06-29",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-07-10",
+    "original_eta": "2026-07-10",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "TV-1008",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1299.0,
+    "last_update": "2026-07-10",
+    "status_note": "Delivered 10 Jul 2026."
+  },
+  {
+    "order_number": "VM-23062",
+    "customer_id": "CUST-0017",
+    "placed_date": "2026-06-29",
+    "status": "delivered",
+    "delivery_method": "courier",
+    "carrier": "VoltMart Courier",
+    "eta": "2026-06-30",
+    "original_eta": "2026-06-30",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1017",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 19.95,
+    "total_aud": 218.95,
+    "last_update": "2026-06-30",
+    "status_note": "Delivered 30 Jun 2026."
+  },
+  {
+    "order_number": "VM-80431",
+    "customer_id": "CUST-0017",
+    "placed_date": "2026-06-29",
+    "status": "returned",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-07-07",
+    "original_eta": "2026-07-07",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1018",
+        "qty": 1
+      },
+      {
+        "sku": "HAP-1001",
+        "qty": 1
+      },
+      {
+        "sku": "LAP-1001",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 2817.0,
+    "last_update": "2026-07-21",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-46195",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-06-30",
+    "status": "cancelled",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": null,
+    "original_eta": "2026-07-02",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "GAM-1010",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 913.95,
+    "last_update": "2026-06-30",
+    "status_note": "Cancelled before dispatch at the customer's request; refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-11467",
+    "customer_id": "CUST-0017",
+    "placed_date": "2026-07-01",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Team Global Express",
+    "eta": "2026-07-09",
+    "original_eta": "2026-07-09",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "SMH-1008",
+        "qty": 1
+      },
+      {
+        "sku": "TV-1010",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 79.0,
+    "total_aud": 6477.0,
+    "last_update": "2026-07-09",
+    "status_note": "Delivered 09 Jul 2026."
+  },
+  {
+    "order_number": "VM-21365",
+    "customer_id": "CUST-0016",
+    "placed_date": "2026-07-01",
+    "status": "returned",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-07-13",
+    "original_eta": "2026-07-13",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "CAM-1006",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1199.0,
+    "last_update": "2026-07-21",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-96293",
+    "customer_id": "CUST-0006",
+    "placed_date": "2026-07-01",
+    "status": "returned",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-07-09",
+    "original_eta": "2026-07-09",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "CAM-1009",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 649.0,
+    "last_update": "2026-07-26",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-88085",
+    "customer_id": "CUST-0013",
+    "placed_date": "2026-07-03",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-07-10",
+    "store_id": "VIC04",
+    "items": [
+      {
+        "sku": "PHN-1014",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 599.0,
+    "last_update": "2026-07-04",
+    "status_note": "Collected in store on 04 Jul 2026."
+  },
+  {
+    "order_number": "VM-90111",
+    "customer_id": "CUST-0022",
+    "placed_date": "2026-07-03",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-07-16",
+    "original_eta": "2026-07-16",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "CAM-1002",
+        "qty": 1
+      },
+      {
+        "sku": "PHN-1014",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1748.0,
+    "last_update": "2026-07-16",
+    "status_note": "Delivered 16 Jul 2026."
+  },
+  {
+    "order_number": "VM-53240",
+    "customer_id": "CUST-0009",
+    "placed_date": "2026-07-04",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-07-08",
+    "original_eta": "2026-07-08",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1012",
+        "qty": 2
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 278.0,
+    "last_update": "2026-07-08",
+    "status_note": "Delivered 08 Jul 2026."
+  },
+  {
+    "order_number": "VM-85439",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-07-04",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-07-11",
+    "store_id": "NSW02",
+    "items": [
+      {
+        "sku": "LAP-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1699.0,
+    "last_update": "2026-07-07",
+    "status_note": "Collected in store on 07 Jul 2026."
+  },
+  {
+    "order_number": "VM-51362",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-07-06",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-07-14",
+    "original_eta": "2026-07-14",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "CAM-1003",
+        "qty": 1
+      },
+      {
+        "sku": "PHN-1013",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 3578.0,
+    "last_update": "2026-07-14",
+    "status_note": "Delivered 14 Jul 2026."
+  },
+  {
+    "order_number": "VM-27854",
+    "customer_id": "CUST-0019",
+    "placed_date": "2026-07-07",
+    "status": "returned",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-07-10",
+    "original_eta": "2026-07-10",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "CAM-1008",
+        "qty": 1
+      },
+      {
+        "sku": "SMH-1002",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 278.0,
+    "last_update": "2026-07-14",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-28037",
+    "customer_id": "CUST-0008",
+    "placed_date": "2026-07-08",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-07-15",
+    "store_id": "VIC02",
+    "items": [
+      {
+        "sku": "AUD-1008",
+        "qty": 1
+      },
+      {
+        "sku": "SMH-1014",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 408.0,
+    "last_update": "2026-07-13",
+    "status_note": "Collected in store on 13 Jul 2026."
+  },
+  {
+    "order_number": "VM-34916",
+    "customer_id": "CUST-0012",
+    "placed_date": "2026-07-08",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-07-15",
+    "store_id": "NSW03",
+    "items": [
+      {
+        "sku": "PHN-1003",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 2699.0,
+    "last_update": "2026-07-08",
+    "status_note": "Collected in store on 08 Jul 2026."
+  },
+  {
+    "order_number": "VM-17385",
+    "customer_id": "CUST-0025",
+    "placed_date": "2026-07-10",
+    "status": "returned",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-07-20",
+    "original_eta": "2026-07-20",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "CAM-1003",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 3299.0,
+    "last_update": "2026-07-23",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-31781",
+    "customer_id": "CUST-0013",
+    "placed_date": "2026-07-10",
+    "status": "returned",
+    "delivery_method": "standard",
+    "carrier": "Team Global Express",
+    "eta": "2026-07-27",
+    "original_eta": "2026-07-27",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "TV-1002",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 79.0,
+    "total_aud": 2578.0,
+    "last_update": "2026-08-04",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-10848",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-07-13",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-07-20",
+    "store_id": "NSW02",
+    "items": [
+      {
+        "sku": "CAM-1006",
+        "qty": 1
+      },
+      {
+        "sku": "TV-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 3498.0,
+    "last_update": "2026-07-18",
+    "status_note": "Collected in store on 18 Jul 2026."
+  },
+  {
+    "order_number": "VM-49700",
+    "customer_id": "CUST-0017",
+    "placed_date": "2026-07-15",
+    "status": "delivered",
+    "delivery_method": "courier",
+    "carrier": "VoltMart Courier",
+    "eta": "2026-07-16",
+    "original_eta": "2026-07-16",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "GAM-1002",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 19.95,
+    "total_aud": 1218.95,
+    "last_update": "2026-07-16",
+    "status_note": "Delivered 16 Jul 2026."
+  },
+  {
+    "order_number": "VM-88017",
+    "customer_id": "CUST-0007",
+    "placed_date": "2026-07-15",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-07-22",
+    "store_id": "TAS01",
+    "items": [
+      {
+        "sku": "LAP-1007",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 999.0,
+    "last_update": "2026-07-20",
+    "status_note": "Collected in store on 20 Jul 2026."
+  },
+  {
+    "order_number": "VM-89339",
+    "customer_id": "CUST-0017",
+    "placed_date": "2026-07-16",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-07-23",
+    "original_eta": "2026-07-23",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1007",
+        "qty": 1
+      },
+      {
+        "sku": "AUD-1003",
+        "qty": 1
+      },
+      {
+        "sku": "SMH-1009",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 617.0,
+    "last_update": "2026-07-23",
+    "status_note": "Delivered 23 Jul 2026."
+  },
+  {
+    "order_number": "VM-33459",
+    "customer_id": "CUST-0015",
+    "placed_date": "2026-07-17",
+    "status": "delivered",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-07-20",
+    "original_eta": "2026-07-20",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "GAM-1016",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 93.95,
+    "last_update": "2026-07-20",
+    "status_note": "Delivered 20 Jul 2026."
+  },
+  {
+    "order_number": "VM-39101",
+    "customer_id": "CUST-0014",
+    "placed_date": "2026-07-18",
+    "status": "delivered",
+    "delivery_method": "same_day",
+    "carrier": "Uber",
+    "eta": "2026-07-18",
+    "original_eta": "2026-07-18",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1005",
+        "qty": 1
+      },
+      {
+        "sku": "AUD-1017",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 24.95,
+    "total_aud": 572.95,
+    "last_update": "2026-07-18",
+    "status_note": "Delivered 18 Jul 2026."
+  },
+  {
+    "order_number": "VM-84814",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-07-18",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-07-25",
+    "store_id": "NSW02",
+    "items": [
+      {
+        "sku": "HAP-1008",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1299.0,
+    "last_update": "2026-07-18",
+    "status_note": "Collected in store on 18 Jul 2026."
+  },
+  {
+    "order_number": "VM-33340",
+    "customer_id": "CUST-0013",
+    "placed_date": "2026-07-19",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-07-26",
+    "store_id": "VIC04",
+    "items": [
+      {
+        "sku": "GAM-1013",
+        "qty": 1
+      },
+      {
+        "sku": "LAP-1006",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 748.0,
+    "last_update": "2026-07-24",
+    "status_note": "Collected in store on 24 Jul 2026."
+  },
+  {
+    "order_number": "VM-38268",
+    "customer_id": "CUST-0011",
+    "placed_date": "2026-07-19",
+    "status": "cancelled",
+    "delivery_method": "courier",
+    "carrier": "VoltMart Courier",
+    "eta": null,
+    "original_eta": "2026-07-20",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "PHN-1004",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 19.95,
+    "total_aud": 1468.95,
+    "last_update": "2026-07-19",
+    "status_note": "Cancelled before dispatch at the customer's request; refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-60240",
+    "customer_id": "CUST-0013",
+    "placed_date": "2026-07-19",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-07-26",
+    "store_id": "VIC04",
+    "items": [
+      {
+        "sku": "PHN-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 2349.0,
+    "last_update": "2026-07-24",
+    "status_note": "Collected in store on 24 Jul 2026."
+  },
+  {
+    "order_number": "VM-85308",
+    "customer_id": "CUST-0016",
+    "placed_date": "2026-07-19",
+    "status": "returned",
+    "delivery_method": "courier",
+    "carrier": "VoltMart Courier",
+    "eta": "2026-07-20",
+    "original_eta": "2026-07-20",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1017",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 19.95,
+    "total_aud": 218.95,
+    "last_update": "2026-07-29",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-39668",
+    "customer_id": "CUST-0025",
+    "placed_date": "2026-07-20",
+    "status": "returned",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-07-27",
+    "store_id": "VIC02",
+    "items": [
+      {
+        "sku": "TV-1001",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 899.0,
+    "last_update": "2026-08-05",
+    "status_note": "Returned in store; refund processed to the original payment method."
+  },
+  {
+    "order_number": "VM-59407",
+    "customer_id": "CUST-0006",
+    "placed_date": "2026-07-20",
+    "status": "returned",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-07-21",
+    "original_eta": "2026-07-21",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "PHN-1011",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 1613.95,
+    "last_update": "2026-08-08",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-72300",
+    "customer_id": "CUST-0008",
+    "placed_date": "2026-07-20",
+    "status": "cancelled",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-07-27",
+    "store_id": "VIC02",
+    "items": [
+      {
+        "sku": "AUD-1016",
+        "qty": 1
+      },
+      {
+        "sku": "GAM-1007",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 988.0,
+    "last_update": "2026-07-28",
+    "status_note": "Not collected within the 7-day hold; cancelled and refunded."
+  },
+  {
+    "order_number": "VM-85866",
+    "customer_id": "CUST-0018",
+    "placed_date": "2026-07-20",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Team Global Express",
+    "eta": "2026-08-05",
+    "original_eta": "2026-08-05",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "HAP-1008",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 79.0,
+    "total_aud": 1378.0,
+    "last_update": "2026-08-05",
+    "status_note": "Delivered 05 Aug 2026."
+  },
+  {
+    "order_number": "VM-10885",
+    "customer_id": "CUST-0025",
+    "placed_date": "2026-07-21",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-07-29",
+    "original_eta": "2026-07-29",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "CAM-1011",
+        "qty": 1
+      },
+      {
+        "sku": "LAP-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 2498.0,
+    "last_update": "2026-07-29",
+    "status_note": "Delivered 29 Jul 2026."
+  },
+  {
+    "order_number": "VM-87079",
+    "customer_id": "CUST-0005",
+    "placed_date": "2026-07-22",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-07-29",
+    "store_id": "WA01",
+    "items": [
+      {
+        "sku": "HAP-1003",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 499.0,
+    "last_update": "2026-07-25",
+    "status_note": "Collected in store on 25 Jul 2026."
+  },
+  {
+    "order_number": "VM-87562",
+    "customer_id": "CUST-0006",
+    "placed_date": "2026-07-23",
+    "status": "returned",
+    "delivery_method": "standard",
+    "carrier": "Team Global Express",
+    "eta": "2026-08-03",
+    "original_eta": "2026-08-03",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "LAP-1005",
+        "qty": 1
+      },
+      {
+        "sku": "TV-1009",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 79.0,
+    "total_aud": 4777.0,
+    "last_update": "2026-08-09",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-31513",
+    "customer_id": "CUST-0007",
+    "placed_date": "2026-07-24",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-07-31",
+    "store_id": "TAS01",
+    "items": [
+      {
+        "sku": "PHN-1015",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1299.0,
+    "last_update": "2026-07-27",
+    "status_note": "Collected in store on 27 Jul 2026."
+  },
+  {
+    "order_number": "VM-19998",
+    "customer_id": "CUST-0007",
+    "placed_date": "2026-07-25",
+    "status": "cancelled",
+    "delivery_method": "courier",
+    "carrier": "VoltMart Courier",
+    "eta": null,
+    "original_eta": "2026-07-27",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1005",
+        "qty": 1
+      },
+      {
+        "sku": "LAP-1004",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 19.95,
+    "total_aud": 1153.95,
+    "last_update": "2026-07-25",
+    "status_note": "Cancelled before dispatch at the customer's request; refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-25638",
+    "customer_id": "CUST-0022",
+    "placed_date": "2026-07-25",
+    "status": "returned",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-08-06",
+    "original_eta": "2026-08-06",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1010",
+        "qty": 1
+      },
+      {
+        "sku": "GAM-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1298.0,
+    "last_update": "2026-08-18",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-73137",
+    "customer_id": "CUST-0016",
+    "placed_date": "2026-07-25",
+    "status": "cancelled",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-08-01",
+    "store_id": "NSW01",
+    "items": [
+      {
+        "sku": "TV-1013",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 799.0,
+    "last_update": "2026-08-02",
+    "status_note": "Not collected within the 7-day hold; cancelled and refunded."
+  },
+  {
+    "order_number": "VM-67754",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-07-28",
+    "status": "cancelled",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": null,
+    "original_eta": "2026-08-06",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "LAP-1017",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 2099.0,
+    "last_update": "2026-07-29",
+    "status_note": "Cancelled before dispatch at the customer's request; refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-51113",
+    "customer_id": "CUST-0007",
+    "placed_date": "2026-07-30",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-08-06",
+    "store_id": "TAS01",
+    "items": [
+      {
+        "sku": "LAP-1009",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 2899.0,
+    "last_update": "2026-07-30",
+    "status_note": "Collected in store on 30 Jul 2026."
+  },
+  {
+    "order_number": "VM-25212",
+    "customer_id": "CUST-0020",
+    "placed_date": "2026-07-31",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-08-07",
+    "store_id": "QLD02",
+    "items": [
+      {
+        "sku": "GAM-1003",
+        "qty": 1
+      },
+      {
+        "sku": "GAM-1016",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 198.0,
+    "last_update": "2026-08-05",
+    "status_note": "Collected in store on 05 Aug 2026."
+  },
+  {
+    "order_number": "VM-57110",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-08-03",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-08-10",
+    "store_id": "NSW02",
+    "items": [
+      {
+        "sku": "ACC-1006",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 69.0,
+    "last_update": "2026-08-03",
+    "status_note": "Collected in store on 03 Aug 2026."
+  },
+  {
+    "order_number": "VM-55008",
+    "customer_id": "CUST-0021",
+    "placed_date": "2026-08-04",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-08-11",
+    "store_id": "SA01",
+    "items": [
+      {
+        "sku": "HAP-1010",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 199.0,
+    "last_update": "2026-08-06",
+    "status_note": "Collected in store on 06 Aug 2026."
+  },
+  {
+    "order_number": "VM-75789",
+    "customer_id": "CUST-0006",
+    "placed_date": "2026-08-04",
+    "status": "delivered",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-08-05",
+    "original_eta": "2026-08-05",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1020",
+        "qty": 2
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 112.95,
+    "last_update": "2026-08-05",
+    "status_note": "Delivered 05 Aug 2026."
+  },
+  {
+    "order_number": "VM-87942",
+    "customer_id": "CUST-0024",
+    "placed_date": "2026-08-04",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-08-07",
+    "original_eta": "2026-08-07",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "LAP-1006",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 449.0,
+    "last_update": "2026-08-07",
+    "status_note": "Delivered 07 Aug 2026."
+  },
+  {
+    "order_number": "VM-85760",
+    "customer_id": "CUST-0008",
+    "placed_date": "2026-08-05",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-08-12",
+    "store_id": "VIC02",
+    "items": [
+      {
+        "sku": "SMH-1007",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 599.0,
+    "last_update": "2026-08-08",
+    "status_note": "Collected in store on 08 Aug 2026."
+  },
+  {
+    "order_number": "VM-30118",
+    "customer_id": "CUST-0004",
+    "placed_date": "2026-08-08",
+    "status": "cancelled",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": null,
+    "original_eta": "2026-08-17",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "CAM-1002",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1149.0,
+    "last_update": "2026-08-09",
+    "status_note": "Cancelled before dispatch at the customer's request; refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-41006",
+    "customer_id": "CUST-0015",
+    "placed_date": "2026-08-11",
+    "status": "returned",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-08-14",
+    "original_eta": "2026-08-14",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "GAM-1002",
+        "qty": 1
+      },
+      {
+        "sku": "TV-1004",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1848.0,
+    "last_update": "2026-08-23",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-54801",
+    "customer_id": "CUST-0010",
+    "placed_date": "2026-08-11",
+    "status": "returned",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-08-20",
+    "original_eta": "2026-08-20",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1010",
+        "qty": 1
+      },
+      {
+        "sku": "ACC-1017",
+        "qty": 2
+      },
+      {
+        "sku": "TV-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 2506.0,
+    "last_update": "2026-08-23",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-59479",
+    "customer_id": "CUST-0014",
+    "placed_date": "2026-08-11",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-08-20",
+    "original_eta": "2026-08-20",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "HAP-1004",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 399.0,
+    "last_update": "2026-08-20",
+    "status_note": "Delivered 20 Aug 2026."
+  },
+  {
+    "order_number": "VM-82995",
+    "customer_id": "CUST-0009",
+    "placed_date": "2026-08-11",
+    "status": "cancelled",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-08-18",
+    "store_id": "ACT01",
+    "items": [
+      {
+        "sku": "AUD-1009",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1499.0,
+    "last_update": "2026-08-19",
+    "status_note": "Not collected within the 7-day hold; cancelled and refunded."
+  },
+  {
+    "order_number": "VM-94479",
+    "customer_id": "CUST-0015",
+    "placed_date": "2026-08-12",
+    "status": "returned",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-08-25",
+    "original_eta": "2026-08-25",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "LAP-1012",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 699.0,
+    "last_update": "2026-09-04",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-17311",
+    "customer_id": "CUST-0001",
+    "placed_date": "2026-08-14",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-08-20",
+    "original_eta": "2026-08-20",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1016",
+        "qty": 1
+      },
+      {
+        "sku": "ACC-1015",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 188.0,
+    "last_update": "2026-08-20",
+    "status_note": "Delivered 20 Aug 2026."
+  },
+  {
+    "order_number": "VM-38052",
+    "customer_id": "CUST-0009",
+    "placed_date": "2026-08-14",
+    "status": "delivered",
+    "delivery_method": "courier",
+    "carrier": "VoltMart Courier",
+    "eta": "2026-08-17",
+    "original_eta": "2026-08-17",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1006",
+        "qty": 2
+      }
+    ],
+    "delivery_fee_aud": 19.95,
+    "total_aud": 157.95,
+    "last_update": "2026-08-17",
+    "status_note": "Delivered 17 Aug 2026."
+  },
+  {
+    "order_number": "VM-72264",
+    "customer_id": "CUST-0005",
+    "placed_date": "2026-08-14",
+    "status": "cancelled",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": null,
+    "original_eta": "2026-08-20",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1017",
+        "qty": 1
+      },
+      {
+        "sku": "TV-1016",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 498.0,
+    "last_update": "2026-08-15",
+    "status_note": "Cancelled before dispatch at the customer's request; refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-51412",
+    "customer_id": "CUST-0025",
+    "placed_date": "2026-08-16",
+    "status": "returned",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-08-17",
+    "original_eta": "2026-08-17",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "PHN-1008",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 1213.95,
+    "last_update": "2026-09-03",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-83317",
+    "customer_id": "CUST-0014",
+    "placed_date": "2026-08-17",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-08-26",
+    "original_eta": "2026-08-26",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1006",
+        "qty": 1
+      },
+      {
+        "sku": "CAM-1008",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 198.0,
+    "last_update": "2026-08-26",
+    "status_note": "Delivered 26 Aug 2026."
+  },
+  {
+    "order_number": "VM-78965",
+    "customer_id": "CUST-0014",
+    "placed_date": "2026-08-18",
+    "status": "returned",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-08-19",
+    "original_eta": "2026-08-19",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "CAM-1002",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 1163.95,
+    "last_update": "2026-09-07",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-99337",
+    "customer_id": "CUST-0012",
+    "placed_date": "2026-08-19",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-08-25",
+    "original_eta": "2026-08-25",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "SMH-1001",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 9.95,
+    "total_aud": 88.95,
+    "last_update": "2026-08-25",
+    "status_note": "Delivered 25 Aug 2026."
+  },
+  {
+    "order_number": "VM-77284",
+    "customer_id": "CUST-0020",
+    "placed_date": "2026-08-20",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Team Global Express",
+    "eta": "2026-09-03",
+    "original_eta": "2026-09-03",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1014",
+        "qty": 1
+      },
+      {
+        "sku": "LAP-1008",
+        "qty": 1
+      },
+      {
+        "sku": "TV-1003",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 79.0,
+    "total_aud": 4126.0,
+    "last_update": "2026-09-03",
+    "status_note": "Delivered 03 Sep 2026."
+  },
+  {
+    "order_number": "VM-87423",
+    "customer_id": "CUST-0023",
+    "placed_date": "2026-08-21",
+    "status": "delivered",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-08-24",
+    "original_eta": "2026-08-24",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 49.95,
+    "last_update": "2026-08-24",
+    "status_note": "Delivered 24 Aug 2026."
+  },
+  {
+    "order_number": "VM-19366",
+    "customer_id": "CUST-0022",
+    "placed_date": "2026-08-24",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-08-31",
+    "store_id": "NSW02",
+    "items": [
+      {
+        "sku": "SMH-1005",
+        "qty": 1
+      },
+      {
+        "sku": "TV-1014",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 7148.0,
+    "last_update": "2026-08-30",
+    "status_note": "Collected in store on 30 Aug 2026."
+  },
+  {
+    "order_number": "VM-85813",
+    "customer_id": "CUST-0011",
+    "placed_date": "2026-08-26",
+    "status": "returned",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-09-04",
+    "original_eta": "2026-09-04",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "LAP-1016",
+        "qty": 1
+      },
+      {
+        "sku": "SMH-1011",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1798.0,
+    "last_update": "2026-09-24",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-68835",
+    "customer_id": "CUST-0022",
+    "placed_date": "2026-08-27",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-09-03",
+    "store_id": "NSW02",
+    "items": [
+      {
+        "sku": "ACC-1008",
+        "qty": 3
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 597.0,
+    "last_update": "2026-08-31",
+    "status_note": "Collected in store on 31 Aug 2026."
+  },
+  {
+    "order_number": "VM-32568",
+    "customer_id": "CUST-0010",
+    "placed_date": "2026-08-29",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Team Global Express",
+    "eta": "2026-09-04",
+    "original_eta": "2026-09-04",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "TV-1002",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 79.0,
+    "total_aud": 2578.0,
+    "last_update": "2026-09-04",
+    "status_note": "Delivered 04 Sep 2026."
+  },
+  {
+    "order_number": "VM-56588",
+    "customer_id": "CUST-0019",
+    "placed_date": "2026-08-31",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-09-08",
+    "original_eta": "2026-09-08",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1016",
+        "qty": 2
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 298.0,
+    "last_update": "2026-09-08",
+    "status_note": "Delivered 08 Sep 2026."
+  },
+  {
+    "order_number": "VM-19205",
+    "customer_id": "CUST-0003",
+    "placed_date": "2026-09-03",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Team Global Express",
+    "eta": "2026-09-11",
+    "original_eta": "2026-09-11",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "TV-1015",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 79.0,
+    "total_aud": 3578.0,
+    "last_update": "2026-09-11",
+    "status_note": "Delivered 11 Sep 2026."
+  },
+  {
+    "order_number": "VM-43245",
+    "customer_id": "CUST-0016",
+    "placed_date": "2026-09-03",
+    "status": "returned",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-09-09",
+    "original_eta": "2026-09-09",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "GAM-1014",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 9.95,
+    "total_aud": 108.95,
+    "last_update": "2026-09-24",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-24619",
+    "customer_id": "CUST-0025",
+    "placed_date": "2026-09-04",
+    "status": "returned",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-09-14",
+    "original_eta": "2026-09-14",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "PHN-1003",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 2699.0,
+    "last_update": "2026-09-28",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-84641",
+    "customer_id": "CUST-0022",
+    "placed_date": "2026-09-04",
+    "status": "returned",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-09-08",
+    "original_eta": "2026-09-08",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1001",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 213.95,
+    "last_update": "2026-09-16",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-58210",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-09-06",
+    "status": "returned",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-09-13",
+    "store_id": "NSW02",
+    "items": [
+      {
+        "sku": "HAP-1010",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 199.0,
+    "last_update": "2026-09-29",
+    "status_note": "Returned in store; refund processed to the original payment method."
+  },
+  {
+    "order_number": "VM-85319",
+    "customer_id": "CUST-0007",
+    "placed_date": "2026-09-06",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-09-15",
+    "original_eta": "2026-09-15",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "CAM-1001",
+        "qty": 1
+      },
+      {
+        "sku": "TV-1001",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 3398.0,
+    "last_update": "2026-09-15",
+    "status_note": "Delivered 15 Sep 2026."
+  },
+  {
+    "order_number": "VM-22625",
+    "customer_id": "CUST-0012",
+    "placed_date": "2026-09-07",
+    "status": "returned",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-09-11",
+    "original_eta": "2026-09-11",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "PHN-1015",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1299.0,
+    "last_update": "2026-09-25",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-23785",
+    "customer_id": "CUST-0003",
+    "placed_date": "2026-09-09",
+    "status": "returned",
+    "delivery_method": "standard",
+    "carrier": "Team Global Express",
+    "eta": "2026-09-23",
+    "original_eta": "2026-09-23",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "TV-1012",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 79.0,
+    "total_aud": 1578.0,
+    "last_update": "2026-10-13",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-55561",
+    "customer_id": "CUST-0022",
+    "placed_date": "2026-09-09",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-09-15",
+    "original_eta": "2026-09-15",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1003",
+        "qty": 1
+      },
+      {
+        "sku": "SMH-1007",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 848.0,
+    "last_update": "2026-09-15",
+    "status_note": "Delivered 15 Sep 2026."
+  },
+  {
+    "order_number": "VM-81508",
+    "customer_id": "CUST-0008",
+    "placed_date": "2026-09-09",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-09-16",
+    "store_id": "VIC02",
+    "items": [
+      {
+        "sku": "ACC-1006",
+        "qty": 3
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 207.0,
+    "last_update": "2026-09-09",
+    "status_note": "Collected in store on 09 Sep 2026."
+  },
+  {
+    "order_number": "VM-38896",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-09-11",
+    "status": "returned",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-09-21",
+    "original_eta": "2026-09-21",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "SMH-1011",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 299.0,
+    "last_update": "2026-10-10",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-91929",
+    "customer_id": "CUST-0009",
+    "placed_date": "2026-09-12",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-09-19",
+    "store_id": "ACT01",
+    "items": [
+      {
+        "sku": "HAP-1001",
+        "qty": 1
+      },
+      {
+        "sku": "HAP-1006",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 2198.0,
+    "last_update": "2026-09-17",
+    "status_note": "Collected in store on 17 Sep 2026."
+  },
+  {
+    "order_number": "VM-11986",
+    "customer_id": "CUST-0020",
+    "placed_date": "2026-09-14",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-09-24",
+    "original_eta": "2026-09-24",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "GAM-1012",
+        "qty": 1
+      },
+      {
+        "sku": "LAP-1013",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 2848.0,
+    "last_update": "2026-09-24",
+    "status_note": "Delivered 24 Sep 2026."
+  },
+  {
+    "order_number": "VM-44633",
+    "customer_id": "CUST-0023",
+    "placed_date": "2026-09-14",
+    "status": "lost_in_transit",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-09-24",
+    "original_eta": "2026-09-24",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1007",
+        "qty": 1
+      },
+      {
+        "sku": "TV-1001",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1598.0,
+    "last_update": "2026-09-27",
+    "status_note": "Carrier cannot locate the parcel; investigation opened."
+  },
+  {
+    "order_number": "VM-61660",
+    "customer_id": "CUST-0017",
+    "placed_date": "2026-09-14",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-09-21",
+    "store_id": "WA01",
+    "items": [
+      {
+        "sku": "LAP-1003",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 3499.0,
+    "last_update": "2026-09-20",
+    "status_note": "Collected in store on 20 Sep 2026."
+  },
+  {
+    "order_number": "VM-23372",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-09-15",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-09-18",
+    "original_eta": "2026-09-18",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1005",
+        "qty": 1
+      },
+      {
+        "sku": "CAM-1001",
+        "qty": 1
+      },
+      {
+        "sku": "PHN-1010",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 3597.0,
+    "last_update": "2026-09-18",
+    "status_note": "Delivered 18 Sep 2026."
+  },
+  {
+    "order_number": "VM-50725",
+    "customer_id": "CUST-0019",
+    "placed_date": "2026-09-18",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Team Global Express",
+    "eta": "2026-09-30",
+    "original_eta": "2026-09-30",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "TV-1010",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 79.0,
+    "total_aud": 6078.0,
+    "last_update": "2026-09-30",
+    "status_note": "Delivered 30 Sep 2026."
+  },
+  {
+    "order_number": "VM-64891",
+    "customer_id": "CUST-0018",
+    "placed_date": "2026-09-18",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-09-28",
+    "original_eta": "2026-09-28",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "PHN-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 2349.0,
+    "last_update": "2026-09-28",
+    "status_note": "Delivered 28 Sep 2026."
+  },
+  {
+    "order_number": "VM-75725",
+    "customer_id": "CUST-0022",
+    "placed_date": "2026-09-19",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-09-28",
+    "original_eta": "2026-09-28",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1011",
+        "qty": 1
+      },
+      {
+        "sku": "LAP-1012",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 768.0,
+    "last_update": "2026-09-28",
+    "status_note": "Delivered 28 Sep 2026."
+  },
+  {
+    "order_number": "VM-50541",
+    "customer_id": "CUST-0009",
+    "placed_date": "2026-09-20",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-09-29",
+    "original_eta": "2026-09-29",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1007",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 699.0,
+    "last_update": "2026-09-29",
+    "status_note": "Delivered 29 Sep 2026."
+  },
+  {
+    "order_number": "VM-43708",
+    "customer_id": "CUST-0013",
+    "placed_date": "2026-09-21",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-09-28",
+    "store_id": "VIC04",
+    "items": [
+      {
+        "sku": "ACC-1012",
+        "qty": 1
+      },
+      {
+        "sku": "AUD-1012",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1138.0,
+    "last_update": "2026-09-25",
+    "status_note": "Collected in store on 25 Sep 2026."
+  },
+  {
+    "order_number": "VM-82079",
+    "customer_id": "CUST-0018",
+    "placed_date": "2026-09-22",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-09-29",
+    "store_id": "VIC02",
+    "items": [
+      {
+        "sku": "TV-1009",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 2999.0,
+    "last_update": "2026-09-26",
+    "status_note": "Collected in store on 26 Sep 2026."
+  },
+  {
+    "order_number": "VM-57583",
+    "customer_id": "CUST-0024",
+    "placed_date": "2026-09-23",
+    "status": "delivered",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-09-25",
+    "original_eta": "2026-09-25",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "GAM-1003",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 133.95,
+    "last_update": "2026-09-25",
+    "status_note": "Delivered 25 Sep 2026."
+  },
+  {
+    "order_number": "VM-41495",
+    "customer_id": "CUST-0018",
+    "placed_date": "2026-09-24",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-01",
+    "store_id": "VIC02",
+    "items": [
+      {
+        "sku": "CAM-1004",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 2199.0,
+    "last_update": "2026-09-30",
+    "status_note": "Collected in store on 30 Sep 2026."
+  },
+  {
+    "order_number": "VM-49874",
+    "customer_id": "CUST-0010",
+    "placed_date": "2026-09-24",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Team Global Express",
+    "eta": "2026-10-06",
+    "original_eta": "2026-10-06",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "TV-1014",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 79.0,
+    "total_aud": 7078.0,
+    "last_update": "2026-10-06",
+    "status_note": "Delivered 06 Oct 2026."
+  },
+  {
+    "order_number": "VM-17889",
+    "customer_id": "CUST-0025",
+    "placed_date": "2026-09-27",
+    "status": "delivered",
+    "delivery_method": "courier",
+    "carrier": "VoltMart Courier",
+    "eta": "2026-09-28",
+    "original_eta": "2026-09-28",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "GAM-1010",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 19.95,
+    "total_aud": 918.95,
+    "last_update": "2026-09-28",
+    "status_note": "Delivered 28 Sep 2026."
+  },
+  {
+    "order_number": "VM-62131",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-09-30",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-09",
+    "original_eta": "2026-10-09",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "GAM-1011",
+        "qty": 1
+      },
+      {
+        "sku": "HAP-1010",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 398.0,
+    "last_update": "2026-10-09",
+    "status_note": "Delivered 09 Oct 2026."
+  },
+  {
+    "order_number": "VM-80727",
+    "customer_id": "CUST-0007",
+    "placed_date": "2026-09-30",
+    "status": "lost_in_transit",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-13",
+    "original_eta": "2026-10-13",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "PHN-1008",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1199.0,
+    "last_update": "2026-10-16",
+    "status_note": "Carrier cannot locate the parcel; investigation opened."
+  },
+  {
+    "order_number": "VM-85088",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-09-30",
+    "status": "returned",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-05",
+    "original_eta": "2026-10-05",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "HAP-1011",
+        "qty": 1
+      },
+      {
+        "sku": "SMH-1001",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 208.0,
+    "last_update": "2026-10-16",
+    "status_note": "Returned and refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-80652",
+    "customer_id": "CUST-0025",
+    "placed_date": "2026-10-03",
+    "status": "lost_in_transit",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-09",
+    "original_eta": "2026-10-09",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "HAP-1013",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 899.0,
+    "last_update": "2026-10-12",
+    "status_note": "Carrier cannot locate the parcel; investigation opened."
+  },
+  {
+    "order_number": "VM-25644",
+    "customer_id": "CUST-0017",
+    "placed_date": "2026-10-04",
+    "status": "lost_in_transit",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-07",
+    "original_eta": "2026-10-07",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1006",
+        "qty": 3
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 207.0,
+    "last_update": "2026-10-10",
+    "status_note": "Carrier cannot locate the parcel; investigation opened."
+  },
+  {
+    "order_number": "VM-45168",
+    "customer_id": "CUST-0004",
+    "placed_date": "2026-10-04",
+    "status": "delivered",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-10-05",
+    "original_eta": "2026-10-05",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "PHN-1011",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 1613.95,
+    "last_update": "2026-10-05",
+    "status_note": "Delivered 05 Oct 2026."
+  },
+  {
+    "order_number": "VM-81314",
+    "customer_id": "CUST-0013",
+    "placed_date": "2026-10-04",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-11",
+    "store_id": "VIC04",
+    "items": [
+      {
+        "sku": "CAM-1008",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 129.0,
+    "last_update": "2026-10-04",
+    "status_note": "Collected in store on 04 Oct 2026."
+  },
+  {
+    "order_number": "VM-92638",
+    "customer_id": "CUST-0009",
+    "placed_date": "2026-10-04",
+    "status": "lost_in_transit",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-10-06",
+    "original_eta": "2026-10-06",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1009",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 193.95,
+    "last_update": "2026-10-09",
+    "status_note": "Carrier cannot locate the parcel; investigation opened."
+  },
+  {
+    "order_number": "VM-29998",
+    "customer_id": "CUST-0018",
+    "placed_date": "2026-10-05",
+    "status": "cancelled",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-12",
+    "store_id": "VIC02",
+    "items": [
+      {
+        "sku": "CAM-1007",
+        "qty": 1
+      },
+      {
+        "sku": "SMH-1008",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 2198.0,
+    "last_update": "2026-10-13",
+    "status_note": "Not collected within the 7-day hold; cancelled and refunded."
+  },
+  {
+    "order_number": "VM-31877",
+    "customer_id": "CUST-0005",
+    "placed_date": "2026-10-06",
+    "status": "lost_in_transit",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-14",
+    "original_eta": "2026-10-14",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1006",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 179.0,
+    "last_update": "2026-10-20",
+    "status_note": "Carrier reports the parcel cannot be located; investigation opened 20 Oct 2026."
+  },
+  {
+    "order_number": "VM-73337",
+    "customer_id": "CUST-0004",
+    "placed_date": "2026-10-06",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-13",
+    "store_id": "QLD01",
+    "items": [
+      {
+        "sku": "LAP-1013",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 2599.0,
+    "last_update": "2026-10-07",
+    "status_note": "Collected in store on 07 Oct 2026."
+  },
+  {
+    "order_number": "VM-99288",
+    "customer_id": "CUST-0010",
+    "placed_date": "2026-10-06",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-19",
+    "original_eta": "2026-10-19",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "GAM-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 499.0,
+    "last_update": "2026-10-19",
+    "status_note": "Delivered 19 Oct 2026."
+  },
+  {
+    "order_number": "VM-65770",
+    "customer_id": "CUST-0005",
+    "placed_date": "2026-10-08",
+    "status": "cancelled",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": null,
+    "original_eta": "2026-10-14",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1002",
+        "qty": 1
+      },
+      {
+        "sku": "CAM-1008",
+        "qty": 1
+      },
+      {
+        "sku": "SMH-1013",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1027.0,
+    "last_update": "2026-10-08",
+    "status_note": "Cancelled before dispatch at the customer's request; refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-81698",
+    "customer_id": "CUST-0014",
+    "placed_date": "2026-10-08",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Team Global Express",
+    "eta": "2026-10-21",
+    "original_eta": "2026-10-21",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1020",
+        "qty": 2
+      },
+      {
+        "sku": "TV-1002",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 79.0,
+    "total_aud": 2676.0,
+    "last_update": "2026-10-21",
+    "status_note": "Delivered 21 Oct 2026."
+  },
+  {
+    "order_number": "VM-10482",
+    "customer_id": "CUST-0001",
+    "placed_date": "2026-10-09",
+    "status": "delayed",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-28",
+    "original_eta": "2026-10-20",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "GAM-1001",
+        "qty": 1
+      },
+      {
+        "sku": "GAM-1003",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 918.0,
+    "last_update": "2026-10-22",
+    "status_note": "Delayed by a carrier backlog at the Sydney hub. Original estimate 20 Oct 2026; new estimate 28 Oct 2026."
+  },
+  {
+    "order_number": "VM-14383",
+    "customer_id": "CUST-0005",
+    "placed_date": "2026-10-09",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Team Global Express",
+    "eta": "2026-10-19",
+    "original_eta": "2026-10-19",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1012",
+        "qty": 1
+      },
+      {
+        "sku": "TV-1014",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 79.0,
+    "total_aud": 8077.0,
+    "last_update": "2026-10-19",
+    "status_note": "Delivered 19 Oct 2026."
+  },
+  {
+    "order_number": "VM-92141",
+    "customer_id": "CUST-0009",
+    "placed_date": "2026-10-11",
+    "status": "delayed",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-30",
+    "original_eta": "2026-10-14",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "LAP-1012",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 699.0,
+    "last_update": "2026-10-15",
+    "status_note": "Delayed by the carrier. Original estimate 14 Oct 2026; new estimate 30 Oct 2026."
+  },
+  {
+    "order_number": "VM-77509",
+    "customer_id": "CUST-0021",
+    "placed_date": "2026-10-12",
+    "status": "delivered",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-10-14",
+    "original_eta": "2026-10-14",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "HAP-1011",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 143.95,
+    "last_update": "2026-10-14",
+    "status_note": "Delivered 14 Oct 2026."
+  },
+  {
+    "order_number": "VM-21401",
+    "customer_id": "CUST-0019",
+    "placed_date": "2026-10-14",
+    "status": "delayed",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-29",
+    "original_eta": "2026-10-20",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "CAM-1010",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1099.0,
+    "last_update": "2026-10-21",
+    "status_note": "Delayed by the carrier. Original estimate 20 Oct 2026; new estimate 29 Oct 2026."
+  },
+  {
+    "order_number": "VM-26181",
+    "customer_id": "CUST-0025",
+    "placed_date": "2026-10-14",
+    "status": "delayed",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-30",
+    "original_eta": "2026-10-23",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1008",
+        "qty": 1
+      },
+      {
+        "sku": "GAM-1010",
+        "qty": 1
+      },
+      {
+        "sku": "PHN-1010",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1997.0,
+    "last_update": "2026-10-24",
+    "status_note": "Delayed by the carrier. Original estimate 23 Oct 2026; new estimate 30 Oct 2026."
+  },
+  {
+    "order_number": "VM-27719",
+    "customer_id": "CUST-0004",
+    "placed_date": "2026-10-14",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-21",
+    "original_eta": "2026-10-21",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "PHN-1008",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1199.0,
+    "last_update": "2026-10-21",
+    "status_note": "Carrier scan: delivered 21 Oct 2026, left in a safe place (authority to leave)."
+  },
+  {
+    "order_number": "VM-31663",
+    "customer_id": "CUST-0008",
+    "placed_date": "2026-10-14",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-20",
+    "original_eta": "2026-10-20",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "GAM-1008",
+        "qty": 1
+      },
+      {
+        "sku": "PHN-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 3048.0,
+    "last_update": "2026-10-20",
+    "status_note": "Delivered 20 Oct 2026."
+  },
+  {
+    "order_number": "VM-46244",
+    "customer_id": "CUST-0007",
+    "placed_date": "2026-10-14",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-21",
+    "store_id": "TAS01",
+    "items": [
+      {
+        "sku": "LAP-1012",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 699.0,
+    "last_update": "2026-10-17",
+    "status_note": "Collected in store on 17 Oct 2026."
+  },
+  {
+    "order_number": "VM-48998",
+    "customer_id": "CUST-0007",
+    "placed_date": "2026-10-14",
+    "status": "delivered",
+    "delivery_method": "same_day",
+    "carrier": "Uber",
+    "eta": "2026-10-14",
+    "original_eta": "2026-10-14",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "LAP-1014",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 24.95,
+    "total_aud": 1623.95,
+    "last_update": "2026-10-14",
+    "status_note": "Delivered 14 Oct 2026."
+  },
+  {
+    "order_number": "VM-66002",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-10-14",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-26",
+    "original_eta": "2026-10-26",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1015",
+        "qty": 2
+      },
+      {
+        "sku": "HAP-1003",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 577.0,
+    "last_update": "2026-10-15",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-20417",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-10-15",
+    "status": "out_for_delivery",
+    "delivery_method": "standard",
+    "carrier": "Team Global Express",
+    "eta": "2026-10-24",
+    "original_eta": "2026-10-24",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "TV-1007",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 79.0,
+    "total_aud": 5578.0,
+    "last_update": "2026-10-24",
+    "status_note": "With the Team Global Express driver today; delivery window 12pm-4pm."
+  },
+  {
+    "order_number": "VM-39577",
+    "customer_id": "CUST-0009",
+    "placed_date": "2026-10-15",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-21",
+    "original_eta": "2026-10-21",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "HAP-1004",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 399.0,
+    "last_update": "2026-10-21",
+    "status_note": "Delivered 21 Oct 2026."
+  },
+  {
+    "order_number": "VM-41350",
+    "customer_id": "CUST-0013",
+    "placed_date": "2026-10-15",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-20",
+    "original_eta": "2026-10-20",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "CAM-1005",
+        "qty": 1
+      },
+      {
+        "sku": "HAP-1012",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 3578.0,
+    "last_update": "2026-10-20",
+    "status_note": "Delivered 20 Oct 2026."
+  },
+  {
+    "order_number": "VM-52236",
+    "customer_id": "CUST-0023",
+    "placed_date": "2026-10-15",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-22",
+    "store_id": "TAS01",
+    "items": [
+      {
+        "sku": "ACC-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 35.0,
+    "last_update": "2026-10-18",
+    "status_note": "Collected in store on 18 Oct 2026."
+  },
+  {
+    "order_number": "VM-71489",
+    "customer_id": "CUST-0015",
+    "placed_date": "2026-10-15",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-22",
+    "original_eta": "2026-10-22",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1002",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 9.95,
+    "total_aud": 108.95,
+    "last_update": "2026-10-22",
+    "status_note": "Delivered 22 Oct 2026."
+  },
+  {
+    "order_number": "VM-91347",
+    "customer_id": "CUST-0004",
+    "placed_date": "2026-10-15",
+    "status": "delivered",
+    "delivery_method": "courier",
+    "carrier": "VoltMart Courier",
+    "eta": "2026-10-16",
+    "original_eta": "2026-10-16",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1006",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 19.95,
+    "total_aud": 198.95,
+    "last_update": "2026-10-16",
+    "status_note": "Delivered 16 Oct 2026."
+  },
+  {
+    "order_number": "VM-21121",
+    "customer_id": "CUST-0022",
+    "placed_date": "2026-10-16",
+    "status": "delivered",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-10-20",
+    "original_eta": "2026-10-20",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "CAM-1007",
+        "qty": 1
+      },
+      {
+        "sku": "LAP-1008",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 3612.95,
+    "last_update": "2026-10-20",
+    "status_note": "Delivered 20 Oct 2026."
+  },
+  {
+    "order_number": "VM-27455",
+    "customer_id": "CUST-0007",
+    "placed_date": "2026-10-16",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-23",
+    "store_id": "TAS01",
+    "items": [
+      {
+        "sku": "TV-1007",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 5499.0,
+    "last_update": "2026-10-17",
+    "status_note": "Collected in store on 17 Oct 2026."
+  },
+  {
+    "order_number": "VM-39566",
+    "customer_id": "CUST-0013",
+    "placed_date": "2026-10-16",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Team Global Express",
+    "eta": "2026-11-03",
+    "original_eta": "2026-11-03",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1004",
+        "qty": 1
+      },
+      {
+        "sku": "LAP-1012",
+        "qty": 1
+      },
+      {
+        "sku": "TV-1007",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 79.0,
+    "total_aud": 6676.0,
+    "last_update": "2026-10-19",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-43252",
+    "customer_id": "CUST-0003",
+    "placed_date": "2026-10-16",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-23",
+    "store_id": "VIC01",
+    "items": [
+      {
+        "sku": "ACC-1002",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 99.0,
+    "last_update": "2026-10-19",
+    "status_note": "Collected in store on 19 Oct 2026."
+  },
+  {
+    "order_number": "VM-65233",
+    "customer_id": "CUST-0010",
+    "placed_date": "2026-10-16",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-28",
+    "original_eta": "2026-10-28",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "HAP-1013",
+        "qty": 1
+      },
+      {
+        "sku": "PHN-1013",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1178.0,
+    "last_update": "2026-10-19",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-70234",
+    "customer_id": "CUST-0018",
+    "placed_date": "2026-10-16",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-26",
+    "original_eta": "2026-10-26",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "LAP-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1699.0,
+    "last_update": "2026-10-19",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-72241",
+    "customer_id": "CUST-0020",
+    "placed_date": "2026-10-16",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-23",
+    "store_id": "QLD02",
+    "items": [
+      {
+        "sku": "SMH-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 149.0,
+    "last_update": "2026-10-19",
+    "status_note": "Collected in store on 19 Oct 2026."
+  },
+  {
+    "order_number": "VM-79363",
+    "customer_id": "CUST-0017",
+    "placed_date": "2026-10-16",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-23",
+    "store_id": "WA01",
+    "items": [
+      {
+        "sku": "PHN-1010",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 749.0,
+    "last_update": "2026-10-21",
+    "status_note": "Collected in store on 21 Oct 2026."
+  },
+  {
+    "order_number": "VM-79686",
+    "customer_id": "CUST-0014",
+    "placed_date": "2026-10-16",
+    "status": "delivered",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-10-19",
+    "original_eta": "2026-10-19",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1011",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 83.95,
+    "last_update": "2026-10-19",
+    "status_note": "Delivered 19 Oct 2026."
+  },
+  {
+    "order_number": "VM-88309",
+    "customer_id": "CUST-0023",
+    "placed_date": "2026-10-16",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-23",
+    "store_id": "TAS01",
+    "items": [
+      {
+        "sku": "PHN-1009",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1699.0,
+    "last_update": "2026-10-17",
+    "status_note": "Collected in store on 17 Oct 2026."
+  },
+  {
+    "order_number": "VM-97228",
+    "customer_id": "CUST-0019",
+    "placed_date": "2026-10-16",
+    "status": "delivered",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-23",
+    "original_eta": "2026-10-23",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1019",
+        "qty": 1
+      },
+      {
+        "sku": "LAP-1010",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1408.0,
+    "last_update": "2026-10-23",
+    "status_note": "Delivered 23 Oct 2026."
+  },
+  {
+    "order_number": "VM-12345",
+    "customer_id": "CUST-0001",
+    "placed_date": "2026-10-17",
+    "status": "delivered",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-10-21",
+    "original_eta": "2026-10-21",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "LAP-1014",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 1613.95,
+    "last_update": "2026-10-21",
+    "status_note": "Delivered 21 Oct 2026 and signed for at the front door."
+  },
+  {
+    "order_number": "VM-52447",
+    "customer_id": "CUST-0015",
+    "placed_date": "2026-10-17",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-29",
+    "original_eta": "2026-10-29",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1002",
+        "qty": 2
+      },
+      {
+        "sku": "GAM-1005",
+        "qty": 1
+      },
+      {
+        "sku": "LAP-1017",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 2796.0,
+    "last_update": "2026-10-19",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-53193",
+    "customer_id": "CUST-0015",
+    "placed_date": "2026-10-17",
+    "status": "ready_for_collection",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-24",
+    "store_id": "QLD03",
+    "items": [
+      {
+        "sku": "GAM-1011",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 199.0,
+    "last_update": "2026-10-17",
+    "status_note": "Ready for collection; held until 24 Oct 2026."
+  },
+  {
+    "order_number": "VM-67746",
+    "customer_id": "CUST-0017",
+    "placed_date": "2026-10-17",
+    "status": "delayed",
+    "delivery_method": "courier",
+    "carrier": "VoltMart Courier",
+    "eta": "2026-10-30",
+    "original_eta": "2026-10-19",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "GAM-1008",
+        "qty": 1
+      },
+      {
+        "sku": "SMH-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 19.95,
+    "total_aud": 867.95,
+    "last_update": "2026-10-20",
+    "status_note": "Delayed by the carrier. Original estimate 19 Oct 2026; new estimate 30 Oct 2026."
+  },
+  {
+    "order_number": "VM-75310",
+    "customer_id": "CUST-0013",
+    "placed_date": "2026-10-17",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Team Global Express",
+    "eta": "2026-10-30",
+    "original_eta": "2026-10-30",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "LAP-1016",
+        "qty": 1
+      },
+      {
+        "sku": "PHN-1001",
+        "qty": 1
+      },
+      {
+        "sku": "TV-1003",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 79.0,
+    "total_aud": 5176.0,
+    "last_update": "2026-10-19",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-97296",
+    "customer_id": "CUST-0022",
+    "placed_date": "2026-10-17",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Team Global Express",
+    "eta": "2026-10-28",
+    "original_eta": "2026-10-28",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "TV-1010",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 79.0,
+    "total_aud": 6078.0,
+    "last_update": "2026-10-19",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-99509",
+    "customer_id": "CUST-0014",
+    "placed_date": "2026-10-17",
+    "status": "ready_for_collection",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-24",
+    "store_id": "NSW04",
+    "items": [
+      {
+        "sku": "PHN-1007",
+        "qty": 1
+      },
+      {
+        "sku": "SMH-1006",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1848.0,
+    "last_update": "2026-10-17",
+    "status_note": "Ready for collection; held until 24 Oct 2026."
+  },
+  {
+    "order_number": "VM-26032",
+    "customer_id": "CUST-0019",
+    "placed_date": "2026-10-18",
+    "status": "delayed",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-10-29",
+    "original_eta": "2026-10-20",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1002",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 513.95,
+    "last_update": "2026-10-21",
+    "status_note": "Delayed by the carrier. Original estimate 20 Oct 2026; new estimate 29 Oct 2026."
+  },
+  {
+    "order_number": "VM-65666",
+    "customer_id": "CUST-0009",
+    "placed_date": "2026-10-18",
+    "status": "delivered",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-10-20",
+    "original_eta": "2026-10-20",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "SMH-1004",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 243.95,
+    "last_update": "2026-10-20",
+    "status_note": "Delivered 20 Oct 2026."
+  },
+  {
+    "order_number": "VM-88536",
+    "customer_id": "CUST-0018",
+    "placed_date": "2026-10-18",
+    "status": "ready_for_collection",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-25",
+    "store_id": "VIC02",
+    "items": [
+      {
+        "sku": "PHN-1008",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1199.0,
+    "last_update": "2026-10-18",
+    "status_note": "Ready for collection; held until 25 Oct 2026."
+  },
+  {
+    "order_number": "VM-95303",
+    "customer_id": "CUST-0015",
+    "placed_date": "2026-10-18",
+    "status": "cancelled",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": null,
+    "original_eta": "2026-10-27",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "LAP-1006",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 449.0,
+    "last_update": "2026-10-19",
+    "status_note": "Cancelled before dispatch at the customer's request; refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-13587",
+    "customer_id": "CUST-0024",
+    "placed_date": "2026-10-19",
+    "status": "delivered",
+    "delivery_method": "courier",
+    "carrier": "VoltMart Courier",
+    "eta": "2026-10-20",
+    "original_eta": "2026-10-20",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1008",
+        "qty": 1
+      },
+      {
+        "sku": "GAM-1002",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 19.95,
+    "total_aud": 1567.95,
+    "last_update": "2026-10-20",
+    "status_note": "Delivered 20 Oct 2026."
+  },
+  {
+    "order_number": "VM-14160",
+    "customer_id": "CUST-0005",
+    "placed_date": "2026-10-19",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-30",
+    "original_eta": "2026-10-30",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "SMH-1010",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 699.0,
+    "last_update": "2026-10-20",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-21791",
+    "customer_id": "CUST-0012",
+    "placed_date": "2026-10-19",
+    "status": "ready_for_collection",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-26",
+    "store_id": "NSW03",
+    "items": [
+      {
+        "sku": "CAM-1008",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 129.0,
+    "last_update": "2026-10-19",
+    "status_note": "Ready for collection; held until 26 Oct 2026."
+  },
+  {
+    "order_number": "VM-22648",
+    "customer_id": "CUST-0011",
+    "placed_date": "2026-10-19",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-28",
+    "original_eta": "2026-10-28",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "LAP-1003",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 3499.0,
+    "last_update": "2026-10-20",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-22735",
+    "customer_id": "CUST-0021",
+    "placed_date": "2026-10-19",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-26",
+    "store_id": "SA01",
+    "items": [
+      {
+        "sku": "LAP-1008",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1799.0,
+    "last_update": "2026-10-20",
+    "status_note": "Collected in store on 20 Oct 2026."
+  },
+  {
+    "order_number": "VM-25377",
+    "customer_id": "CUST-0024",
+    "placed_date": "2026-10-19",
+    "status": "ready_for_collection",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-26",
+    "store_id": "QLD03",
+    "items": [
+      {
+        "sku": "AUD-1001",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 549.0,
+    "last_update": "2026-10-19",
+    "status_note": "Ready for collection; held until 26 Oct 2026."
+  },
+  {
+    "order_number": "VM-31417",
+    "customer_id": "CUST-0008",
+    "placed_date": "2026-10-19",
+    "status": "cancelled",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": null,
+    "original_eta": "2026-10-26",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1010",
+        "qty": 2
+      },
+      {
+        "sku": "LAP-1016",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1837.0,
+    "last_update": "2026-10-20",
+    "status_note": "Cancelled before dispatch at the customer's request; refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-46175",
+    "customer_id": "CUST-0024",
+    "placed_date": "2026-10-19",
+    "status": "delayed",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-28",
+    "original_eta": "2026-10-22",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1018",
+        "qty": 3
+      },
+      {
+        "sku": "SMH-1008",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 456.0,
+    "last_update": "2026-10-23",
+    "status_note": "Delayed by the carrier. Original estimate 22 Oct 2026; new estimate 28 Oct 2026."
+  },
+  {
+    "order_number": "VM-67558",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-10-19",
+    "status": "lost_in_transit",
+    "delivery_method": "same_day",
+    "carrier": "Uber",
+    "eta": "2026-10-19",
+    "original_eta": "2026-10-19",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1012",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 24.95,
+    "total_aud": 163.95,
+    "last_update": "2026-10-22",
+    "status_note": "Carrier cannot locate the parcel; investigation opened."
+  },
+  {
+    "order_number": "VM-83927",
+    "customer_id": "CUST-0020",
+    "placed_date": "2026-10-19",
+    "status": "delayed",
+    "delivery_method": "same_day",
+    "carrier": "Uber",
+    "eta": "2026-10-30",
+    "original_eta": "2026-10-19",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "GAM-1016",
+        "qty": 1
+      },
+      {
+        "sku": "SMH-1010",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 24.95,
+    "total_aud": 802.95,
+    "last_update": "2026-10-20",
+    "status_note": "Delayed by the carrier. Original estimate 19 Oct 2026; new estimate 30 Oct 2026."
+  },
+  {
+    "order_number": "VM-84976",
+    "customer_id": "CUST-0012",
+    "placed_date": "2026-10-19",
+    "status": "ready_for_collection",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-26",
+    "store_id": "NSW03",
+    "items": [
+      {
+        "sku": "PHN-1001",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1399.0,
+    "last_update": "2026-10-19",
+    "status_note": "Ready for collection; held until 26 Oct 2026."
+  },
+  {
+    "order_number": "VM-96065",
+    "customer_id": "CUST-0022",
+    "placed_date": "2026-10-19",
+    "status": "delivered",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-10-21",
+    "original_eta": "2026-10-21",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "CAM-1002",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 1163.95,
+    "last_update": "2026-10-21",
+    "status_note": "Delivered 21 Oct 2026."
+  },
+  {
+    "order_number": "VM-30276",
+    "customer_id": "CUST-0022",
+    "placed_date": "2026-10-20",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-26",
+    "original_eta": "2026-10-26",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "HAP-1009",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 399.0,
+    "last_update": "2026-10-21",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-33671",
+    "customer_id": "CUST-0017",
+    "placed_date": "2026-10-20",
+    "status": "delayed",
+    "delivery_method": "courier",
+    "carrier": "VoltMart Courier",
+    "eta": "2026-10-29",
+    "original_eta": "2026-10-21",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1005",
+        "qty": 1
+      },
+      {
+        "sku": "LAP-1009",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 19.95,
+    "total_aud": 3267.95,
+    "last_update": "2026-10-22",
+    "status_note": "Delayed by the carrier. Original estimate 21 Oct 2026; new estimate 29 Oct 2026."
+  },
+  {
+    "order_number": "VM-39185",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-10-20",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-27",
+    "store_id": "NSW02",
+    "items": [
+      {
+        "sku": "HAP-1010",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 199.0,
+    "last_update": "2026-10-20",
+    "status_note": "Collected in store on 20 Oct 2026."
+  },
+  {
+    "order_number": "VM-83519",
+    "customer_id": "CUST-0008",
+    "placed_date": "2026-10-20",
+    "status": "ready_for_collection",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-27",
+    "store_id": "VIC02",
+    "items": [
+      {
+        "sku": "AUD-1001",
+        "qty": 1
+      },
+      {
+        "sku": "GAM-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1048.0,
+    "last_update": "2026-10-20",
+    "status_note": "Ready for collection; held until 27 Oct 2026."
+  },
+  {
+    "order_number": "VM-11079",
+    "customer_id": "CUST-0012",
+    "placed_date": "2026-10-21",
+    "status": "delayed",
+    "delivery_method": "same_day",
+    "carrier": "Uber",
+    "eta": "2026-10-29",
+    "original_eta": "2026-10-21",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1017",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 24.95,
+    "total_aud": 223.95,
+    "last_update": "2026-10-22",
+    "status_note": "Delayed by the carrier. Original estimate 21 Oct 2026; new estimate 29 Oct 2026."
+  },
+  {
+    "order_number": "VM-24815",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-10-21",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-11-03",
+    "original_eta": "2026-11-03",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "LAP-1002",
+        "qty": 1
+      },
+      {
+        "sku": "LAP-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 3998.0,
+    "last_update": "2026-10-22",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-26954",
+    "customer_id": "CUST-0022",
+    "placed_date": "2026-10-21",
+    "status": "delivered",
+    "delivery_method": "courier",
+    "carrier": "VoltMart Courier",
+    "eta": "2026-10-22",
+    "original_eta": "2026-10-22",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "PHN-1001",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 19.95,
+    "total_aud": 1418.95,
+    "last_update": "2026-10-22",
+    "status_note": "Delivered 22 Oct 2026."
+  },
+  {
+    "order_number": "VM-32753",
+    "customer_id": "CUST-0016",
+    "placed_date": "2026-10-21",
+    "status": "delivered",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-10-23",
+    "original_eta": "2026-10-23",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "CAM-1008",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 143.95,
+    "last_update": "2026-10-23",
+    "status_note": "Delivered 23 Oct 2026."
+  },
+  {
+    "order_number": "VM-53727",
+    "customer_id": "CUST-0006",
+    "placed_date": "2026-10-21",
+    "status": "ready_for_collection",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-28",
+    "store_id": "SA01",
+    "items": [
+      {
+        "sku": "AUD-1001",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 549.0,
+    "last_update": "2026-10-21",
+    "status_note": "Ready for collection; held until 28 Oct 2026."
+  },
+  {
+    "order_number": "VM-60906",
+    "customer_id": "CUST-0017",
+    "placed_date": "2026-10-21",
+    "status": "cancelled",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": null,
+    "original_eta": "2026-10-26",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1007",
+        "qty": 3
+      },
+      {
+        "sku": "PHN-1009",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1906.0,
+    "last_update": "2026-10-22",
+    "status_note": "Cancelled before dispatch at the customer's request; refunded to the original payment method."
+  },
+  {
+    "order_number": "VM-70537",
+    "customer_id": "CUST-0011",
+    "placed_date": "2026-10-21",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-28",
+    "original_eta": "2026-10-28",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1005",
+        "qty": 3
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 105.0,
+    "last_update": "2026-10-22",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-79836",
+    "customer_id": "CUST-0017",
+    "placed_date": "2026-10-21",
+    "status": "ready_for_collection",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-28",
+    "store_id": "WA01",
+    "items": [
+      {
+        "sku": "LAP-1016",
+        "qty": 1
+      },
+      {
+        "sku": "PHN-1009",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 3198.0,
+    "last_update": "2026-10-21",
+    "status_note": "Ready for collection; held until 28 Oct 2026."
+  },
+  {
+    "order_number": "VM-84188",
+    "customer_id": "CUST-0021",
+    "placed_date": "2026-10-21",
+    "status": "ready_for_collection",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-28",
+    "store_id": "SA01",
+    "items": [
+      {
+        "sku": "ACC-1002",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 99.0,
+    "last_update": "2026-10-21",
+    "status_note": "Ready for collection; held until 28 Oct 2026."
+  },
+  {
+    "order_number": "VM-86478",
+    "customer_id": "CUST-0025",
+    "placed_date": "2026-10-21",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-28",
+    "original_eta": "2026-10-28",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "SMH-1001",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 9.95,
+    "total_aud": 88.95,
+    "last_update": "2026-10-22",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-11121",
+    "customer_id": "CUST-0014",
+    "placed_date": "2026-10-22",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-27",
+    "original_eta": "2026-10-27",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "SMH-1011",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 299.0,
+    "last_update": "2026-10-23",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-11637",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-10-22",
+    "status": "delayed",
+    "delivery_method": "courier",
+    "carrier": "VoltMart Courier",
+    "eta": "2026-10-30",
+    "original_eta": "2026-10-23",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "GAM-1014",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 19.95,
+    "total_aud": 118.95,
+    "last_update": "2026-10-24",
+    "status_note": "Delayed by the carrier. Original estimate 23 Oct 2026; new estimate 30 Oct 2026."
+  },
+  {
+    "order_number": "VM-16271",
+    "customer_id": "CUST-0007",
+    "placed_date": "2026-10-22",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-30",
+    "original_eta": "2026-10-30",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "LAP-1016",
+        "qty": 1
+      },
+      {
+        "sku": "PHN-1014",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 2098.0,
+    "last_update": "2026-10-23",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-21672",
+    "customer_id": "CUST-0018",
+    "placed_date": "2026-10-22",
+    "status": "delivered",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-29",
+    "store_id": "VIC02",
+    "items": [
+      {
+        "sku": "GAM-1007",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 539.0,
+    "last_update": "2026-10-24",
+    "status_note": "Collected in store on 24 Oct 2026."
+  },
+  {
+    "order_number": "VM-27938",
+    "customer_id": "CUST-0015",
+    "placed_date": "2026-10-22",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-29",
+    "original_eta": "2026-10-29",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "CAM-1002",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1149.0,
+    "last_update": "2026-10-23",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-38673",
+    "customer_id": "CUST-0017",
+    "placed_date": "2026-10-22",
+    "status": "delayed",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-10-29",
+    "original_eta": "2026-10-23",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "LAP-1001",
+        "qty": 1
+      },
+      {
+        "sku": "PHN-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 4062.95,
+    "last_update": "2026-10-24",
+    "status_note": "Delayed by the carrier. Original estimate 23 Oct 2026; new estimate 29 Oct 2026."
+  },
+  {
+    "order_number": "VM-51243",
+    "customer_id": "CUST-0003",
+    "placed_date": "2026-10-22",
+    "status": "shipped",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-10-26",
+    "original_eta": "2026-10-26",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "HAP-1004",
+        "qty": 1
+      },
+      {
+        "sku": "LAP-1006",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 862.95,
+    "last_update": "2026-10-23",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-70753",
+    "customer_id": "CUST-0007",
+    "placed_date": "2026-10-22",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-27",
+    "original_eta": "2026-10-27",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "LAP-1003",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 3499.0,
+    "last_update": "2026-10-23",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-98765",
+    "customer_id": "CUST-0001",
+    "placed_date": "2026-10-22",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-29",
+    "original_eta": "2026-10-29",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1001",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 549.0,
+    "last_update": "2026-10-23",
+    "status_note": "Dispatched from our Melbourne warehouse on 23 Oct 2026 and in transit with Australia Post; estimated delivery 29 Oct 2026."
+  },
+  {
+    "order_number": "VM-10533",
+    "customer_id": "CUST-0001",
+    "placed_date": "2026-10-23",
+    "status": "ready_for_collection",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-30",
+    "store_id": "VIC02",
+    "items": [
+      {
+        "sku": "SMH-1001",
+        "qty": 1
+      },
+      {
+        "sku": "ACC-1017",
+        "qty": 2
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 117.0,
+    "last_update": "2026-10-23",
+    "status_note": "Ready for collection at VoltMart Box Hill since 23 Oct 2026; held until 30 Oct 2026. Bring your order email and photo ID."
+  },
+  {
+    "order_number": "VM-14806",
+    "customer_id": "CUST-0017",
+    "placed_date": "2026-10-23",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-30",
+    "original_eta": "2026-10-30",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1013",
+        "qty": 3
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 207.0,
+    "last_update": "2026-10-24",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-21739",
+    "customer_id": "CUST-0007",
+    "placed_date": "2026-10-23",
+    "status": "ready_for_collection",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-30",
+    "store_id": "TAS01",
+    "items": [
+      {
+        "sku": "GAM-1006",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 89.0,
+    "last_update": "2026-10-23",
+    "status_note": "Ready for collection; held until 30 Oct 2026."
+  },
+  {
+    "order_number": "VM-31257",
+    "customer_id": "CUST-0018",
+    "placed_date": "2026-10-23",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-28",
+    "original_eta": "2026-10-28",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "LAP-1005",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1699.0,
+    "last_update": "2026-10-24",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-31467",
+    "customer_id": "CUST-0018",
+    "placed_date": "2026-10-23",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-30",
+    "original_eta": "2026-10-30",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1006",
+        "qty": 1
+      },
+      {
+        "sku": "PHN-1011",
+        "qty": 1
+      },
+      {
+        "sku": "PHN-1014",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 2267.0,
+    "last_update": "2026-10-24",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-37409",
+    "customer_id": "CUST-0018",
+    "placed_date": "2026-10-23",
+    "status": "shipped",
+    "delivery_method": "express",
+    "carrier": "Australia Post",
+    "eta": "2026-10-27",
+    "original_eta": "2026-10-27",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "HAP-1009",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 14.95,
+    "total_aud": 413.95,
+    "last_update": "2026-10-24",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-59318",
+    "customer_id": "CUST-0018",
+    "placed_date": "2026-10-23",
+    "status": "ready_for_collection",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-30",
+    "store_id": "VIC02",
+    "items": [
+      {
+        "sku": "AUD-1006",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 179.0,
+    "last_update": "2026-10-23",
+    "status_note": "Ready for collection; held until 30 Oct 2026."
+  },
+  {
+    "order_number": "VM-89836",
+    "customer_id": "CUST-0022",
+    "placed_date": "2026-10-23",
+    "status": "shipped",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-11-04",
+    "original_eta": "2026-11-04",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1011",
+        "qty": 1
+      },
+      {
+        "sku": "SMH-1011",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 368.0,
+    "last_update": "2026-10-24",
+    "status_note": "In transit with the carrier."
+  },
+  {
+    "order_number": "VM-10391",
+    "customer_id": "CUST-0001",
+    "placed_date": "2026-10-24",
+    "status": "processing",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-11-04",
+    "original_eta": "2026-11-04",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1002",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 9.95,
+    "total_aud": 108.95,
+    "last_update": "2026-10-24",
+    "status_note": "Order received; payment is being verified."
+  },
+  {
+    "order_number": "VM-16203",
+    "customer_id": "CUST-0022",
+    "placed_date": "2026-10-24",
+    "status": "packed",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-29",
+    "original_eta": "2026-10-29",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "ACC-1001",
+        "qty": 1
+      },
+      {
+        "sku": "ACC-1002",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 298.0,
+    "last_update": "2026-10-24",
+    "status_note": "Packed and waiting for the carrier."
+  },
+  {
+    "order_number": "VM-17215",
+    "customer_id": "CUST-0021",
+    "placed_date": "2026-10-24",
+    "status": "processing",
+    "delivery_method": "courier",
+    "carrier": "VoltMart Courier",
+    "eta": "2026-10-26",
+    "original_eta": "2026-10-26",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "CAM-1011",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 19.95,
+    "total_aud": 818.95,
+    "last_update": "2026-10-24",
+    "status_note": "Order received; payment is being verified."
+  },
+  {
+    "order_number": "VM-34542",
+    "customer_id": "CUST-0022",
+    "placed_date": "2026-10-24",
+    "status": "packed",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-11-04",
+    "original_eta": "2026-11-04",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "SMH-1001",
+        "qty": 1
+      },
+      {
+        "sku": "SMH-1004",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 308.0,
+    "last_update": "2026-10-24",
+    "status_note": "Packed and waiting for the carrier."
+  },
+  {
+    "order_number": "VM-55834",
+    "customer_id": "CUST-0002",
+    "placed_date": "2026-10-24",
+    "status": "processing",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-31",
+    "store_id": "NSW02",
+    "items": [
+      {
+        "sku": "ACC-1010",
+        "qty": 2
+      },
+      {
+        "sku": "AUD-1016",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 787.0,
+    "last_update": "2026-10-24",
+    "status_note": "Order received; we're picking your items in store."
+  },
+  {
+    "order_number": "VM-65820",
+    "customer_id": "CUST-0003",
+    "placed_date": "2026-10-24",
+    "status": "processing",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-10-30",
+    "original_eta": "2026-10-30",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "HAP-1004",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 399.0,
+    "last_update": "2026-10-24",
+    "status_note": "Order received; payment is being verified."
+  },
+  {
+    "order_number": "VM-69959",
+    "customer_id": "CUST-0004",
+    "placed_date": "2026-10-24",
+    "status": "processing",
+    "delivery_method": "standard",
+    "carrier": "Australia Post",
+    "eta": "2026-11-04",
+    "original_eta": "2026-11-04",
+    "collect_by": null,
+    "store_id": null,
+    "items": [
+      {
+        "sku": "AUD-1010",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 799.0,
+    "last_update": "2026-10-24",
+    "status_note": "Order received; payment is being verified."
+  },
+  {
+    "order_number": "VM-81578",
+    "customer_id": "CUST-0012",
+    "placed_date": "2026-10-24",
+    "status": "processing",
+    "delivery_method": "click_and_collect",
+    "carrier": null,
+    "eta": null,
+    "original_eta": null,
+    "collect_by": "2026-10-31",
+    "store_id": "NSW03",
+    "items": [
+      {
+        "sku": "AUD-1016",
+        "qty": 1
+      },
+      {
+        "sku": "CAM-1010",
+        "qty": 1
+      }
+    ],
+    "delivery_fee_aud": 0.0,
+    "total_aud": 1548.0,
+    "last_update": "2026-10-24",
+    "status_note": "Order received; we're picking your items in store."
+  }
+]

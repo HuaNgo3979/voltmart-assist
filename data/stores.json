@@ -1,0 +1,413 @@
+[
+  {
+    "store_id": "VIC01",
+    "name": "VoltMart Melbourne CBD",
+    "state": "VIC",
+    "suburb": "Melbourne",
+    "postcode": "3000",
+    "address": "Level 1, 210 Ampere Street, Melbourne VIC 3000",
+    "phone": "(03) 5550 0101",
+    "timezone": "Australia/Melbourne",
+    "hours": {
+      "mon": "9:00-19:00",
+      "tue": "9:00-19:00",
+      "wed": "9:00-19:00",
+      "thu": "9:00-21:00",
+      "fri": "9:00-19:00",
+      "sat": "9:00-18:00",
+      "sun": "10:00-17:00"
+    },
+    "services": [
+      "click_and_collect",
+      "tech_desk",
+      "trade_in",
+      "tv_installation_booking",
+      "business_desk",
+      "e_waste_drop_off",
+      "wheelchair_access"
+    ]
+  },
+  {
+    "store_id": "VIC02",
+    "name": "VoltMart Box Hill",
+    "state": "VIC",
+    "suburb": "Box Hill",
+    "postcode": "3128",
+    "address": "Shop 12, Circuit Plaza, 45 Ohm Road, Box Hill VIC 3128",
+    "phone": "(03) 5550 0102",
+    "timezone": "Australia/Melbourne",
+    "hours": {
+      "mon": "9:00-18:00",
+      "tue": "9:00-18:00",
+      "wed": "9:00-18:00",
+      "thu": "9:00-21:00",
+      "fri": "9:00-18:00",
+      "sat": "9:00-17:00",
+      "sun": "10:00-16:00"
+    },
+    "services": [
+      "click_and_collect",
+      "tech_desk",
+      "trade_in",
+      "tv_installation_booking",
+      "e_waste_drop_off",
+      "wheelchair_access",
+      "quiet_hour",
+      "free_parking"
+    ]
+  },
+  {
+    "store_id": "VIC03",
+    "name": "VoltMart Geelong",
+    "state": "VIC",
+    "suburb": "Geelong",
+    "postcode": "3220",
+    "address": "88 Voltage Lane, Geelong VIC 3220",
+    "phone": "(03) 5550 0103",
+    "timezone": "Australia/Melbourne",
+    "hours": {
+      "mon": "9:00-18:00",
+      "tue": "9:00-18:00",
+      "wed": "9:00-18:00",
+      "thu": "9:00-21:00",
+      "fri": "9:00-18:00",
+      "sat": "9:00-17:00",
+      "sun": "10:00-16:00"
+    },
+    "services": [
+      "click_and_collect",
+      "trade_in",
+      "e_waste_drop_off",
+      "wheelchair_access",
+      "free_parking"
+    ]
+  },
+  {
+    "store_id": "VIC04",
+    "name": "VoltMart Ballarat",
+    "state": "VIC",
+    "suburb": "Ballarat",
+    "postcode": "3350",
+    "address": "17 Capacitor Street, Ballarat VIC 3350",
+    "phone": "(03) 5550 0104",
+    "timezone": "Australia/Melbourne",
+    "hours": {
+      "mon": "9:00-18:00",
+      "tue": "9:00-18:00",
+      "wed": "9:00-18:00",
+      "thu": "9:00-21:00",
+      "fri": "9:00-18:00",
+      "sat": "9:00-17:00",
+      "sun": "closed"
+    },
+    "services": [
+      "click_and_collect",
+      "trade_in",
+      "wheelchair_access",
+      "free_parking"
+    ]
+  },
+  {
+    "store_id": "NSW01",
+    "name": "VoltMart Sydney CBD",
+    "state": "NSW",
+    "suburb": "Sydney",
+    "postcode": "2000",
+    "address": "Ground Floor, 300 Resistor Street, Sydney NSW 2000",
+    "phone": "(02) 5550 0201",
+    "timezone": "Australia/Sydney",
+    "hours": {
+      "mon": "9:00-19:00",
+      "tue": "9:00-19:00",
+      "wed": "9:00-19:00",
+      "thu": "9:00-21:00",
+      "fri": "9:00-19:00",
+      "sat": "9:00-18:00",
+      "sun": "10:00-17:00"
+    },
+    "services": [
+      "click_and_collect",
+      "tech_desk",
+      "trade_in",
+      "tv_installation_booking",
+      "business_desk",
+      "e_waste_drop_off",
+      "wheelchair_access"
+    ]
+  },
+  {
+    "store_id": "NSW02",
+    "name": "VoltMart Parramatta",
+    "state": "NSW",
+    "suburb": "Parramatta",
+    "postcode": "2150",
+    "address": "Shop 4, Westgrid Centre, 9 Watt Avenue, Parramatta NSW 2150",
+    "phone": "(02) 5550 0202",
+    "timezone": "Australia/Sydney",
+    "hours": {
+      "mon": "9:00-18:00",
+      "tue": "9:00-18:00",
+      "wed": "9:00-18:00",
+      "thu": "9:00-21:00",
+      "fri": "9:00-18:00",
+      "sat": "9:00-17:00",
+      "sun": "10:00-16:00"
+    },
+    "services": [
+      "click_and_collect",
+      "tech_desk",
+      "trade_in",
+      "tv_installation_booking",
+      "e_waste_drop_off",
+      "wheelchair_access",
+      "quiet_hour",
+      "free_parking"
+    ]
+  },
+  {
+    "store_id": "NSW03",
+    "name": "VoltMart Newcastle",
+    "state": "NSW",
+    "suburb": "Newcastle",
+    "postcode": "2300",
+    "address": "61 Dynamo Parade, Newcastle NSW 2300",
+    "phone": "(02) 5550 0203",
+    "timezone": "Australia/Sydney",
+    "hours": {
+      "mon": "9:00-18:00",
+      "tue": "9:00-18:00",
+      "wed": "9:00-18:00",
+      "thu": "9:00-21:00",
+      "fri": "9:00-18:00",
+      "sat": "9:00-17:00",
+      "sun": "10:00-16:00"
+    },
+    "services": [
+      "click_and_collect",
+      "trade_in",
+      "e_waste_drop_off",
+      "wheelchair_access",
+      "free_parking"
+    ]
+  },
+  {
+    "store_id": "NSW04",
+    "name": "VoltMart Wagga Wagga",
+    "state": "NSW",
+    "suburb": "Wagga Wagga",
+    "postcode": "2650",
+    "address": "24 Transistor Road, Wagga Wagga NSW 2650",
+    "phone": "(02) 5550 0204",
+    "timezone": "Australia/Sydney",
+    "hours": {
+      "mon": "9:00-18:00",
+      "tue": "9:00-18:00",
+      "wed": "9:00-18:00",
+      "thu": "9:00-21:00",
+      "fri": "9:00-18:00",
+      "sat": "9:00-17:00",
+      "sun": "closed"
+    },
+    "services": [
+      "click_and_collect",
+      "trade_in",
+      "wheelchair_access",
+      "free_parking"
+    ]
+  },
+  {
+    "store_id": "QLD01",
+    "name": "VoltMart Brisbane CBD",
+    "state": "QLD",
+    "suburb": "Brisbane City",
+    "postcode": "4000",
+    "address": "150 Kilowatt Street, Brisbane City QLD 4000",
+    "phone": "(07) 5550 0301",
+    "timezone": "Australia/Brisbane",
+    "hours": {
+      "mon": "9:00-19:00",
+      "tue": "9:00-19:00",
+      "wed": "9:00-19:00",
+      "thu": "9:00-21:00",
+      "fri": "9:00-19:00",
+      "sat": "9:00-18:00",
+      "sun": "10:00-17:00"
+    },
+    "services": [
+      "click_and_collect",
+      "tech_desk",
+      "trade_in",
+      "tv_installation_booking",
+      "business_desk",
+      "e_waste_drop_off",
+      "wheelchair_access"
+    ]
+  },
+  {
+    "store_id": "QLD02",
+    "name": "VoltMart Southport",
+    "state": "QLD",
+    "suburb": "Southport",
+    "postcode": "4215",
+    "address": "Shop 30, Coastline Mall, 5 Joule Drive, Southport QLD 4215",
+    "phone": "(07) 5550 0302",
+    "timezone": "Australia/Brisbane",
+    "hours": {
+      "mon": "9:00-18:00",
+      "tue": "9:00-18:00",
+      "wed": "9:00-18:00",
+      "thu": "9:00-21:00",
+      "fri": "9:00-18:00",
+      "sat": "9:00-17:00",
+      "sun": "10:00-16:00"
+    },
+    "services": [
+      "click_and_collect",
+      "tech_desk",
+      "trade_in",
+      "tv_installation_booking",
+      "e_waste_drop_off",
+      "wheelchair_access",
+      "quiet_hour",
+      "free_parking"
+    ]
+  },
+  {
+    "store_id": "QLD03",
+    "name": "VoltMart Townsville",
+    "state": "QLD",
+    "suburb": "Townsville",
+    "postcode": "4810",
+    "address": "39 Inductor Street, Townsville QLD 4810",
+    "phone": "(07) 5550 0303",
+    "timezone": "Australia/Brisbane",
+    "hours": {
+      "mon": "9:00-18:00",
+      "tue": "9:00-18:00",
+      "wed": "9:00-18:00",
+      "thu": "9:00-21:00",
+      "fri": "9:00-18:00",
+      "sat": "9:00-17:00",
+      "sun": "closed"
+    },
+    "services": [
+      "click_and_collect",
+      "trade_in",
+      "e_waste_drop_off",
+      "wheelchair_access",
+      "free_parking"
+    ]
+  },
+  {
+    "store_id": "WA01",
+    "name": "VoltMart Perth CBD",
+    "state": "WA",
+    "suburb": "Perth",
+    "postcode": "6000",
+    "address": "Level 1, 77 Megahertz Mall, Perth WA 6000",
+    "phone": "(08) 5550 0401",
+    "timezone": "Australia/Perth",
+    "hours": {
+      "mon": "9:00-19:00",
+      "tue": "9:00-19:00",
+      "wed": "9:00-19:00",
+      "thu": "9:00-21:00",
+      "fri": "9:00-19:00",
+      "sat": "9:00-18:00",
+      "sun": "10:00-17:00"
+    },
+    "services": [
+      "click_and_collect",
+      "tech_desk",
+      "trade_in",
+      "tv_installation_booking",
+      "business_desk",
+      "e_waste_drop_off",
+      "wheelchair_access"
+    ]
+  },
+  {
+    "store_id": "SA01",
+    "name": "VoltMart Adelaide CBD",
+    "state": "SA",
+    "suburb": "Adelaide",
+    "postcode": "5000",
+    "address": "120 Diode Street, Adelaide SA 5000",
+    "phone": "(08) 5550 0501",
+    "timezone": "Australia/Adelaide",
+    "hours": {
+      "mon": "9:00-19:00",
+      "tue": "9:00-19:00",
+      "wed": "9:00-19:00",
+      "thu": "9:00-19:00",
+      "fri": "9:00-21:00",
+      "sat": "9:00-18:00",
+      "sun": "10:00-17:00"
+    },
+    "services": [
+      "click_and_collect",
+      "tech_desk",
+      "trade_in",
+      "tv_installation_booking",
+      "business_desk",
+      "e_waste_drop_off",
+      "wheelchair_access"
+    ]
+  },
+  {
+    "store_id": "TAS01",
+    "name": "VoltMart Hobart",
+    "state": "TAS",
+    "suburb": "Hobart",
+    "postcode": "7000",
+    "address": "33 Filament Street, Hobart TAS 7000",
+    "phone": "(03) 5550 0601",
+    "timezone": "Australia/Hobart",
+    "hours": {
+      "mon": "9:00-18:00",
+      "tue": "9:00-18:00",
+      "wed": "9:00-18:00",
+      "thu": "9:00-21:00",
+      "fri": "9:00-18:00",
+      "sat": "9:00-17:00",
+      "sun": "10:00-16:00"
+    },
+    "services": [
+      "click_and_collect",
+      "trade_in",
+      "e_waste_drop_off",
+      "wheelchair_access",
+      "free_parking",
+      "tech_desk"
+    ]
+  },
+  {
+    "store_id": "ACT01",
+    "name": "VoltMart Belconnen",
+    "state": "ACT",
+    "suburb": "Belconnen",
+    "postcode": "2617",
+    "address": "Shop 8, Lakeside Hub, 12 Generator Way, Belconnen ACT 2617",
+    "phone": "(02) 5550 0701",
+    "timezone": "Australia/Sydney",
+    "hours": {
+      "mon": "9:00-18:00",
+      "tue": "9:00-18:00",
+      "wed": "9:00-18:00",
+      "thu": "9:00-21:00",
+      "fri": "9:00-18:00",
+      "sat": "9:00-17:00",
+      "sun": "10:00-16:00"
+    },
+    "services": [
+      "click_and_collect",
+      "tech_desk",
+      "trade_in",
+      "tv_installation_booking",
+      "e_waste_drop_off",
+      "wheelchair_access",
+      "quiet_hour",
+      "free_parking"
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+VoltMart Assist
+Copyright 2026 Hua Quoc Thinh Ngo
+
+This product includes a sample of "Bitext - Retail (eCommerce) Tagged Training Dataset
+for LLM-based Virtual Assistants", (c) Bitext Innovations, 2024,
+https://huggingface.co/datasets/bitext/Bitext-retail-ecommerce-llm-chatbot-training-dataset,
+licensed under the Community Data License Agreement, Sharing, Version 1.0
+(CDLA-Sharing-1.0). See LICENSES/CDLA-Sharing-1.0.txt. The sample is in
+data/raw/bitext_sample.json, data/raw/bitext_holdout_sample.json and the scenarios
+whose source starts with "bitext:" in data/eval/test_scenarios.json. These rows, and
+the two sample files as a whole (including what this project added to them), remain
+under CDLA-Sharing-1.0. Evaluation run files in results/ repeat the text of these rows;
+that text stays under CDLA-Sharing-1.0 too (see results/README.md). This project drew
+a sample, normalised whitespace in 6 utterances, masked an expletive in 5 and added
+VoltMart labels.
+
+Because the synthetic and original-script scenarios are published in the same file as
+the Bitext rows, and the run files in results/ repeat them, the owner also offers those
+scenarios, and the project's own content in the results/ run files, under
+CDLA-Sharing-1.0 as well as Apache-2.0, so data/eval/test_scenarios.json and each run
+file can be shared as a whole under that agreement.
+
+Twenty-two FAQ answers in data/faq_knowledge_base.json and
+data/faq_dataset_template.xlsx are based on public guidance and link to it as their
+source: 16 Australian Government pages (ACCC, Scamwatch, OAIC, Product Safety
+Australia, cyber.gov.au and Access Hub). The answers are written in this project's own
+words. The linked pages belong to their publishers and are not included in this
+product.

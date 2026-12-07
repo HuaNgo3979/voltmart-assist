@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VoltMart Assist — customer support chat</title>
+  <meta name="description" content="VoltMart Assist: AI customer-support assistant proof of concept with cited answers and human handover.">
+  <link rel="icon" href="/static/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body class="chat-page">
+  <a class="skip-link" href="#composer-input">Skip to message box</a>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="VoltMart Assist home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#FFCC00"/><path d="M18.5 4 8 18h6.2L12.8 28 24 13.6h-6.3z" fill="#0B205D"/></svg>
+      <span>
+        <span class="brand-name">VoltMart Assist</span><br>
+        <span class="brand-sub">Help with orders, delivery, returns and stores</span>
+      </span>
+    </a>
+    <span class="spacer"></span>
+    <nav class="topnav" aria-label="Demo pages">
+      <a href="/" aria-current="page">Chat</a>
+      <a href="/staff">Staff Console</a>
+      <a href="/lab">Test Lab</a>
+    </nav>
+    <span class="customer-badge" id="customer-badge" title="Demo customer (pseudonymous)">
+      <span class="avatar" id="customer-avatar" aria-hidden="true">A</span>
+      <span class="cname">Signed in as <strong id="customer-name">Alex</strong></span>
+    </span>
+    <button class="btn-top" id="present-btn" type="button" aria-pressed="false" title="Large text for screen recording">Presentation mode</button>
+    <button class="btn-top" id="demo-btn" type="button" aria-expanded="false" aria-controls="demo-popover">Demo settings</button>
+    <button class="btn-top" id="end-btn" type="button">End chat</button>
+  </header>
+
+  <div class="popover" id="demo-popover" role="dialog" aria-label="Demo settings">
+    <label class="field">Answer engine
+      <select id="engine-select">
+        <option value="gemini">Gemini (AI)</option>
+        <option value="keyword">Keyword search (non-AI baseline)</option>
+      </select>
+    </label>
+    <label class="field">Prompt version (Gemini)
+      <select id="prompt-select"></select>
+    </label>
+    <label class="field">Demo customer
+      <select id="customer-select"></select>
+    </label>
+    <p id="engine-status">Checking engine…</p>
+    <button class="btn" id="new-chat-btn" type="button">Start a new chat</button>
+  </div>
+
+  <div class="disclosure" role="note">
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#0B205D" stroke-width="2"/><path d="M12 7v6M12 16.5v.5" stroke="#0B205D" stroke-width="2.2" stroke-linecap="round"/></svg>
+    <span><strong>You're chatting with an AI assistant.</strong> VoltMart is a fictional demo shop. <span class="disclosure-more">Answers come from VoltMart's help articles. The assistant tries to pass anything sensitive to a person; to ask for one, say "talk to a person". </span>Please don't share card numbers or passwords.</span>
+  </div>
+
+  <div class="chat-layout">
+    <main class="chat-main" id="main">
+      <div class="messages" id="messages" role="log" aria-live="polite" aria-relevant="additions" aria-label="Conversation">
+      </div>
+      <div class="composer-wrap">
+        <div class="pii-banner notice warn" id="pii-banner" role="alert"></div>
+        <form class="composer" id="composer" autocomplete="off">
+          <label class="visually-hidden" for="composer-input">Type your question</label>
+          <textarea id="composer-input" rows="1" maxlength="1500" placeholder="Ask about an order, delivery, returns, a store or a product…"></textarea>
+          <button class="send-btn" id="send-btn" type="submit" aria-label="Send message">
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 21 3l-8.5 18-2-7.5z" fill="currentColor"/></svg>
+          </button>
+        </form>
+        <div class="composer-hint"><span>Enter to send · Shift+Enter for a new line</span><span id="engine-hint"></span></div>
+      </div>
+    </main>
+
+    <aside class="source-panel" id="source-panel" aria-labelledby="source-title">
+      <h2 id="source-title">Where this answer came from</h2>
+      <div id="source-body">
+        <div class="source-empty">Select any assistant reply to see the help article it was based on, the other articles search found, and why it was or wasn't passed to a person.</div>
+      </div>
+    </aside>
+  </div>
+
+  <script src="/static/js/common.js"></script>
+  <script src="/static/js/chat.js"></script>
+</body>
+</html>

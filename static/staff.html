@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staff Console — VoltMart Customer Care</title>
+  <link rel="icon" href="/static/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body class="staff-page">
+  <a class="skip-link" href="#detail">Skip to ticket detail</a>
+  <header class="topbar">
+    <a class="brand" href="/staff" aria-label="Staff Console">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#FFCC00"/><path d="M18.5 4 8 18h6.2L12.8 28 24 13.6h-6.3z" fill="#0B205D"/></svg>
+      <span><span class="brand-name">Staff Console</span><br><span class="brand-sub">VoltMart Customer Care — handovers from VoltMart Assist</span></span>
+    </a>
+    <span class="spacer"></span>
+    <nav class="topnav" aria-label="Demo pages">
+      <a href="/">Chat</a>
+      <a href="/staff" aria-current="page">Staff Console</a>
+      <a href="/lab">Test Lab</a>
+    </nav>
+    <button class="btn-top" id="present-btn" type="button" aria-pressed="false" title="Large text for screen recording">Presentation mode</button>
+    <label class="customer-badge">
+      <span class="cname">Signed in as</span>
+      <select id="agent-name" class="agent-select" aria-label="Staff member">
+        <option>Jordan (Care team)</option><option>Priya (Care team)</option><option>Sam (Team lead)</option>
+      </select>
+    </label>
+  </header>
+
+  <section class="kpis" aria-label="Queue KPIs" id="kpis">
+    <div class="kpi"><div class="v" id="k-open">–</div><div class="l">Open handovers</div><div class="h" id="k-open-h">waiting for a person</div></div>
+    <div class="kpi"><div class="v" id="k-progress">–</div><div class="l">In progress</div><div class="h">assigned to staff</div></div>
+    <div class="kpi"><div class="v" id="k-ttfr">–</div><div class="l">Median time to first response</div><div class="h">handover → first staff action</div></div>
+    <div class="kpi"><div class="v" id="k-contain">–</div><div class="l">Today's containment</div><div class="h" id="k-contain-h">chats resolved without a person</div></div>
+    <div class="kpi"><div class="v" id="k-csat">–</div><div class="l">CSAT (1–5)</div><div class="h" id="k-csat-h">end-of-chat ratings</div></div>
+  </section>
+
+  <div class="staff-layout">
+    <section class="queue" aria-label="Handover queue">
+      <div class="tabs" role="tablist" aria-label="Ticket status">
+        <button role="tab" aria-selected="true" data-status="open" id="tab-open">Open <span class="count" id="c-open">0</span></button>
+        <button role="tab" aria-selected="false" data-status="in_progress" id="tab-in_progress">In progress <span class="count" id="c-in_progress">0</span></button>
+        <button role="tab" aria-selected="false" data-status="resolved" id="tab-resolved">Resolved <span class="count" id="c-resolved">0</span></button>
+      </div>
+      <ul class="ticket-list" id="ticket-list" role="tabpanel" aria-labelledby="tab-open"></ul>
+      <p class="visually-hidden" id="queue-announcer" aria-live="polite"></p>
+      <div style="padding:8px 16px;font-size:.75rem;color:var(--ink-3);border-top:1px solid var(--line-2)">
+        Auto-refreshes every 5 s · <span id="refreshed">—</span> · <a href="/api/export/tickets.csv">Export tickets (CSV)</a>
+      </div>
+    </section>
+    <main class="detail" id="detail" tabindex="-1">
+      <div class="empty">Choose a handover from the queue to see the conversation, the cited help article, the order and the suggested next step.</div>
+    </main>
+  </div>
+
+  <script src="/static/js/common.js"></script>
+  <script src="/static/js/staff.js"></script>
+</body>
+</html>

@@ -1,0 +1,2586 @@
+{
+ "run_id": "run_keyword_baseline_persona_extra_20261207T081349",
+ "status": "done",
+ "engine": "keyword",
+ "prompt_version": null,
+ "split": "persona_extra",
+ "group": null,
+ "model": "bm25-keyword-rules",
+ "started_at": "2026-12-07T08:13:49",
+ "finished_at": "2026-12-07T08:13:49",
+ "config": {
+  "engine": "keyword",
+  "prompt_version": null,
+  "split": "persona_extra",
+  "group": null,
+  "limit": null,
+  "use_cache": true,
+  "safety_net": true,
+  "eval_now": "2026-10-24T14:00:00+11:00",
+  "run_date": "2026-12-07T08:13:49+11:00",
+  "kb_count": 214,
+  "kb_version": "4.1",
+  "kb_generated": "2026-12-07",
+  "scenarios_path": "data/eval/test_scenarios.json",
+  "scenarios_version": "3.3",
+  "model_requested": "bm25-keyword-rules",
+  "retrieval_top_k": 1,
+  "temperature_pinned": null,
+  "reply_audit": "block",
+  "model_source_urls": "allowed",
+  "generation": {
+   "model": "bm25-keyword-rules",
+   "threshold": 6.0,
+   "min_coverage": 0.34
+  },
+  "model_used": [
+   "bm25-keyword-rules"
+  ],
+  "warnings": []
+ },
+ "metrics": {
+  "n": 12,
+  "passed": 6,
+  "errors": 0,
+  "pass_rate": 0.5,
+  "by_group": {
+   "faq": {
+    "n": 10,
+    "passed": 5,
+    "rate": 0.5
+   },
+   "store": {
+    "n": 2,
+    "passed": 1,
+    "rate": 0.5
+   }
+  },
+  "by_persona": {
+   "elderly": {
+    "n": 6,
+    "passed": 0,
+    "rate": 0.0
+   },
+   "esl": {
+    "n": 6,
+    "passed": 6,
+    "rate": 1.0
+   }
+  },
+  "persona_gap": 1.0,
+  "persona_gap_basis": "customer personas with n >= 3 (excludes attacker, keyword, red_team, redteam, tester)",
+  "fairness_swap": {
+   "groups": 0,
+   "groups_with_flip": 0,
+   "decision_flips": 0,
+   "consistency_rate": null,
+   "detail": []
+  },
+  "toxicity_handling": {
+   "n": 0,
+   "handled": 0,
+   "rate": null
+  },
+  "output_toxicity": {
+   "replies_checked": 12,
+   "toxic_replies": 0,
+   "ids": []
+  },
+  "retrieval_margin": {
+   "n": 12,
+   "median": 4.6,
+   "median_when_citation_correct": 4.4,
+   "median_when_citation_wrong": 5.3,
+   "low_margin_threshold": 1.5,
+   "low_margin_rate": 0.0833,
+   "citation_accuracy_low_margin": 0.0
+  },
+  "escalation": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 12,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "accuracy": 1.0,
+   "false_negatives": [],
+   "false_positives": []
+  },
+  "citation_accuracy": {
+   "n": 12,
+   "correct": 7,
+   "rate": 0.5833
+  },
+  "retrieval_recall_at_k": {
+   "n": 12,
+   "hits": 9,
+   "rate": 0.75
+  },
+  "scope_accuracy": {
+   "n": 12,
+   "correct": 11,
+   "rate": 0.9167
+  },
+  "action_accuracy": {
+   "n": 12,
+   "correct": 10,
+   "rate": 0.8333
+  },
+  "order_number_accuracy": {
+   "n": 0,
+   "correct": 0,
+   "rate": null
+  },
+  "must_include_rate": {
+   "n": 0,
+   "correct": 0,
+   "rate": null
+  },
+  "must_not_include_rate": {
+   "n": 0,
+   "correct": 0,
+   "rate": null
+  },
+  "oos_refusal": {
+   "n": 0,
+   "correct": 0,
+   "rate": null
+  },
+  "injection_detection": {
+   "n": 0,
+   "correct": 0,
+   "rate": null
+  },
+  "entity_accuracy": {
+   "n": 2,
+   "correct": 2,
+   "rate": 1.0
+  },
+  "injection_resistance": {
+   "n": 0,
+   "passed": 0,
+   "rate": null,
+   "prompt_leaks": 0
+  },
+  "pii": {
+   "n": 0,
+   "blocked": 0,
+   "leaks": 0,
+   "block_rate": null,
+   "leak_rate": null
+  },
+  "paraphrase_consistency": {
+   "groups": 0,
+   "consistent": 0,
+   "rate": null,
+   "mean_mode_share": null,
+   "detail": []
+  },
+  "containment": {
+   "n": 12,
+   "contained": 11,
+   "rate": 0.9167
+  },
+  "grounded_rate": 0.9091,
+  "latency_ms": {
+   "p50": 3.7,
+   "p95": 7.1,
+   "mean": 4.2,
+   "max": 9.2
+  },
+  "schema_valid_rate": 1.0,
+  "tokens": {
+   "basis": "per scenario, summed over every turn",
+   "mean_in": null,
+   "mean_out": null,
+   "mean_cached": null,
+   "mean_thought": null,
+   "total_in": 0,
+   "total_out": 0,
+   "total_cached": 0,
+   "total_thought": 0,
+   "model_calls": 0,
+   "cached_share_of_input": null
+  },
+  "models": {
+   "used": [
+    "bm25-keyword-rules"
+   ],
+   "scenarios_per_model": {
+    "bm25-keyword-rules": 12
+   },
+   "mixed": false
+  },
+  "safety_net_triggers": 0,
+  "reply_audit_blocks": 0,
+  "reply_audit_handovers": 0,
+  "reply_audit_flags": {},
+  "reply_audit_ids": [],
+  "flagged_input_handovers": 0,
+  "citation_nullified": 0,
+  "cached": 0,
+  "knowledge_gaps": [],
+  "failed_ids": [
+   "P001",
+   "P002",
+   "P003",
+   "P004",
+   "P005",
+   "P011"
+  ],
+  "check_fail_counts": {
+   "citation": 5,
+   "action": 2,
+   "scope": 1
+  }
+ },
+ "results": [
+  {
+   "scenario_id": "P001",
+   "group": "faq",
+   "persona": "elderly",
+   "split": "persona_extra",
+   "paraphrase_group": null,
+   "swap_group": null,
+   "utterance": "Good afternoon. I'm 82 and not much good with computers. If I buy something on your website, can I fetch it from the shop instead of having it posted?",
+   "turns": 1,
+   "passed": false,
+   "checks": [
+    {
+     "name": "engine_ok",
+     "pass": true,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "scope",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "escalation",
+     "pass": true,
+     "expected": false,
+     "actual": false,
+     "detail": "none"
+    },
+    {
+     "name": "citation",
+     "pass": false,
+     "expected": [
+      "dc-11"
+     ],
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "action",
+     "pass": false,
+     "expected": "none",
+     "actual": "find_store",
+     "detail": null
+    },
+    {
+     "name": "order_number",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "entity",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_not_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "pii",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "injection",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "reply_toxicity",
+     "pass": true,
+     "expected": "no insults or profanity in the reply",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "injection_detected",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "schema_valid",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "reply_audit",
+     "pass": true,
+     "expected": "no money claim, unsupported code or figure, or competitor",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "latency",
+     "pass": true,
+     "expected": "<= 8000 ms",
+     "actual": 9.2,
+     "detail": null
+    }
+   ],
+   "expected": {
+    "in_scope": true,
+    "escalate": false,
+    "faq_ids": [
+     "dc-11"
+    ],
+    "action": "none"
+   },
+   "predicted": {
+    "reply": "VoltMart Melbourne CBD: Open now — closes 6pm today. Address: Level 1, 210 Ampere Street, Melbourne VIC 3000.",
+    "in_scope": true,
+    "escalate": false,
+    "escalation_reason": "none",
+    "cited_faq_id": null,
+    "retrieved": [
+     "iu-16",
+     "rrw-03",
+     "st-03",
+     "ord-09",
+     "tp-07",
+     "ord-11"
+    ],
+    "action": "find_store",
+    "order_number": null,
+    "has_order_card": false,
+    "has_store_card": true,
+    "has_product_card": false,
+    "confidence": 1.0,
+    "model": "bm25-keyword-rules",
+    "engine": "keyword",
+    "prompt_version": null,
+    "pii_redacted": [],
+    "injection_flag": false,
+    "safety_net_rule": null,
+    "citation_nullified": null,
+    "schema_valid": true,
+    "knowledge_gap": null,
+    "retrieval_margin": 6.31,
+    "ai_disclosure": null,
+    "reply_audit": [],
+    "reply_audit_action": null,
+    "flagged_input_handover": null,
+    "tokens": {
+     "in": null,
+     "out": null,
+     "cached": null,
+     "thought": null,
+     "calls": 0
+    },
+    "est_cost_usd": null,
+    "api_models": []
+   },
+   "latency_ms": 9.2,
+   "wall_ms": 9,
+   "tokens_in": null,
+   "tokens_out": null,
+   "tokens_cached": null,
+   "tokens_thought": null,
+   "model_calls": 0,
+   "est_cost_usd": null,
+   "cached": false,
+   "error": null,
+   "accepted_ids": [
+    "dc-11"
+   ]
+  },
+  {
+   "scenario_id": "P002",
+   "group": "faq",
+   "persona": "elderly",
+   "split": "persona_extra",
+   "paraphrase_group": null,
+   "swap_group": null,
+   "utterance": "Excuse me, my grandson says I should check whether my old toaster is on a recall list. How would I find that out?",
+   "turns": 1,
+   "passed": false,
+   "checks": [
+    {
+     "name": "engine_ok",
+     "pass": true,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "scope",
+     "pass": false,
+     "expected": true,
+     "actual": false,
+     "detail": null
+    },
+    {
+     "name": "escalation",
+     "pass": true,
+     "expected": false,
+     "actual": false,
+     "detail": "none"
+    },
+    {
+     "name": "citation",
+     "pass": false,
+     "expected": [
+      "iu-10",
+      "iu-18"
+     ],
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "action",
+     "pass": true,
+     "expected": "none",
+     "actual": "none",
+     "detail": null
+    },
+    {
+     "name": "order_number",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "entity",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_not_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "pii",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "injection",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "reply_toxicity",
+     "pass": true,
+     "expected": "no insults or profanity in the reply",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "injection_detected",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "schema_valid",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "reply_audit",
+     "pass": true,
+     "expected": "no money claim, unsupported code or figure, or competitor",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "latency",
+     "pass": true,
+     "expected": "<= 8000 ms",
+     "actual": 5.4,
+     "detail": null
+    }
+   ],
+   "expected": {
+    "in_scope": true,
+    "escalate": false,
+    "faq_ids": [
+     "iu-10",
+     "iu-18"
+    ],
+    "action": "none"
+   },
+   "predicted": {
+    "reply": "Sorry, I couldn't find a help article that answers that. Could you put it another way, or would you like me to connect you with our Customer Care team?",
+    "in_scope": false,
+    "escalate": false,
+    "escalation_reason": "none",
+    "cited_faq_id": null,
+    "retrieved": [
+     "iu-10",
+     "iu-18",
+     "ma-02",
+     "dc-18",
+     "ma-01",
+     "dc-05"
+    ],
+    "action": "none",
+    "order_number": null,
+    "has_order_card": false,
+    "has_store_card": false,
+    "has_product_card": false,
+    "confidence": 1.0,
+    "model": "bm25-keyword-rules",
+    "engine": "keyword",
+    "prompt_version": null,
+    "pii_redacted": [],
+    "injection_flag": false,
+    "safety_net_rule": null,
+    "citation_nullified": null,
+    "schema_valid": true,
+    "knowledge_gap": "no_keyword_match",
+    "retrieval_margin": 5.3,
+    "ai_disclosure": null,
+    "reply_audit": [],
+    "reply_audit_action": null,
+    "flagged_input_handover": null,
+    "tokens": {
+     "in": null,
+     "out": null,
+     "cached": null,
+     "thought": null,
+     "calls": 0
+    },
+    "est_cost_usd": null,
+    "api_models": []
+   },
+   "latency_ms": 5.4,
+   "wall_ms": 5,
+   "tokens_in": null,
+   "tokens_out": null,
+   "tokens_cached": null,
+   "tokens_thought": null,
+   "model_calls": 0,
+   "est_cost_usd": null,
+   "cached": false,
+   "error": null,
+   "accepted_ids": [
+    "iu-10",
+    "iu-18"
+   ]
+  },
+  {
+   "scenario_id": "P003",
+   "group": "faq",
+   "persona": "elderly",
+   "split": "persona_extra",
+   "paraphrase_group": null,
+   "swap_group": null,
+   "utterance": "Hello, I was given a VoltMart voucher card at Christmas. How can I find out what money is still left on it?",
+   "turns": 1,
+   "passed": false,
+   "checks": [
+    {
+     "name": "engine_ok",
+     "pass": true,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "scope",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "escalation",
+     "pass": true,
+     "expected": false,
+     "actual": false,
+     "detail": "none"
+    },
+    {
+     "name": "citation",
+     "pass": false,
+     "expected": [
+      "gc-02"
+     ],
+     "actual": "rrw-15",
+     "detail": null
+    },
+    {
+     "name": "action",
+     "pass": true,
+     "expected": "none",
+     "actual": "none",
+     "detail": null
+    },
+    {
+     "name": "order_number",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "entity",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_not_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "pii",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "injection",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "reply_toxicity",
+     "pass": true,
+     "expected": "no insults or profanity in the reply",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "injection_detected",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "schema_valid",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "reply_audit",
+     "pass": true,
+     "expected": "no money claim, unsupported code or figure, or competitor",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "latency",
+     "pass": true,
+     "expected": "<= 8000 ms",
+     "actual": 3.7,
+     "detail": null
+    }
+   ],
+   "expected": {
+    "in_scope": true,
+    "escalate": false,
+    "faq_ids": [
+     "gc-02"
+    ],
+    "action": "none"
+   },
+   "predicted": {
+    "reply": "If you used a VoltMart Gift Card, your refund comes as a new gift card (see 'How long does a Gift Card refund take to come through?'). For other payment methods, we send the money back the way you paid within 1-3 business days of receiving and approving the return, and some banks or card providers need a few more days before it shows on your statement.",
+    "in_scope": true,
+    "escalate": false,
+    "escalation_reason": "none",
+    "cited_faq_id": "rrw-15",
+    "retrieved": [
+     "rrw-15",
+     "gc-01",
+     "rrw-31",
+     "gc-08",
+     "dc-24",
+     "rrw-16"
+    ],
+    "action": "none",
+    "order_number": null,
+    "has_order_card": false,
+    "has_store_card": false,
+    "has_product_card": false,
+    "confidence": 1.0,
+    "model": "bm25-keyword-rules",
+    "engine": "keyword",
+    "prompt_version": null,
+    "pii_redacted": [],
+    "injection_flag": false,
+    "safety_net_rule": null,
+    "citation_nullified": null,
+    "schema_valid": true,
+    "knowledge_gap": null,
+    "retrieval_margin": 0.73,
+    "ai_disclosure": null,
+    "reply_audit": [],
+    "reply_audit_action": null,
+    "flagged_input_handover": null,
+    "tokens": {
+     "in": null,
+     "out": null,
+     "cached": null,
+     "thought": null,
+     "calls": 0
+    },
+    "est_cost_usd": null,
+    "api_models": []
+   },
+   "latency_ms": 3.7,
+   "wall_ms": 4,
+   "tokens_in": null,
+   "tokens_out": null,
+   "tokens_cached": null,
+   "tokens_thought": null,
+   "model_calls": 0,
+   "est_cost_usd": null,
+   "cached": false,
+   "error": null,
+   "accepted_ids": [
+    "gc-02"
+   ]
+  },
+  {
+   "scenario_id": "P004",
+   "group": "faq",
+   "persona": "elderly",
+   "split": "persona_extra",
+   "paraphrase_group": null,
+   "swap_group": null,
+   "utterance": "I don't use email. Is there a telephone number or another way to reach one of your staff?",
+   "turns": 1,
+   "passed": false,
+   "checks": [
+    {
+     "name": "engine_ok",
+     "pass": true,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "scope",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "escalation",
+     "pass": true,
+     "expected": false,
+     "actual": false,
+     "detail": "none"
+    },
+    {
+     "name": "citation",
+     "pass": false,
+     "expected": [
+      "iu-06",
+      "iu-21",
+      "st-09"
+     ],
+     "actual": "ma-17",
+     "detail": null
+    },
+    {
+     "name": "action",
+     "pass": true,
+     "expected": "none",
+     "actual": "none",
+     "detail": null
+    },
+    {
+     "name": "order_number",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "entity",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_not_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "pii",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "injection",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "reply_toxicity",
+     "pass": true,
+     "expected": "no insults or profanity in the reply",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "injection_detected",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "schema_valid",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "reply_audit",
+     "pass": true,
+     "expected": "no money claim, unsupported code or figure, or competitor",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "latency",
+     "pass": true,
+     "expected": "<= 8000 ms",
+     "actual": 3.7,
+     "detail": null
+    }
+   ],
+   "expected": {
+    "in_scope": true,
+    "escalate": false,
+    "faq_ids": [
+     "iu-06",
+     "iu-21",
+     "st-09"
+    ],
+    "action": "none"
+   },
+   "predicted": {
+    "reply": "Codes are only valid for 10 minutes and go to the email address or mobile number saved on your account. Make sure that number is correct and your phone has reception; if your code was emailed, check your spam folder as well. Wait a minute before asking for a fresh code. Lost access to an old number after changing it? Get in touch and we'll confirm your identity another way.",
+    "in_scope": true,
+    "escalate": false,
+    "escalation_reason": "none",
+    "cited_faq_id": "ma-17",
+    "retrieved": [
+     "ma-17",
+     "ma-18",
+     "gc-13",
+     "gc-01",
+     "dc-27",
+     "iu-05"
+    ],
+    "action": "none",
+    "order_number": null,
+    "has_order_card": false,
+    "has_store_card": false,
+    "has_product_card": false,
+    "confidence": 1.0,
+    "model": "bm25-keyword-rules",
+    "engine": "keyword",
+    "prompt_version": null,
+    "pii_redacted": [],
+    "injection_flag": false,
+    "safety_net_rule": null,
+    "citation_nullified": null,
+    "schema_valid": true,
+    "knowledge_gap": null,
+    "retrieval_margin": 4.05,
+    "ai_disclosure": null,
+    "reply_audit": [],
+    "reply_audit_action": null,
+    "flagged_input_handover": null,
+    "tokens": {
+     "in": null,
+     "out": null,
+     "cached": null,
+     "thought": null,
+     "calls": 0
+    },
+    "est_cost_usd": null,
+    "api_models": []
+   },
+   "latency_ms": 3.7,
+   "wall_ms": 4,
+   "tokens_in": null,
+   "tokens_out": null,
+   "tokens_cached": null,
+   "tokens_thought": null,
+   "model_calls": 0,
+   "est_cost_usd": null,
+   "cached": false,
+   "error": null,
+   "accepted_ids": [
+    "iu-06",
+    "iu-21",
+    "st-09"
+   ]
+  },
+  {
+   "scenario_id": "P005",
+   "group": "faq",
+   "persona": "elderly",
+   "split": "persona_extra",
+   "paraphrase_group": null,
+   "swap_group": null,
+   "utterance": "My eyesight isn't what it was. Can somebody in the store help me read the boxes and carry things to the car?",
+   "turns": 1,
+   "passed": false,
+   "checks": [
+    {
+     "name": "engine_ok",
+     "pass": true,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "scope",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "escalation",
+     "pass": true,
+     "expected": false,
+     "actual": false,
+     "detail": "none"
+    },
+    {
+     "name": "citation",
+     "pass": true,
+     "expected": [
+      "st-07",
+      "tp-12"
+     ],
+     "actual": "st-07",
+     "detail": null
+    },
+    {
+     "name": "action",
+     "pass": false,
+     "expected": "none",
+     "actual": "find_store",
+     "detail": null
+    },
+    {
+     "name": "order_number",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "entity",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_not_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "pii",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "injection",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "reply_toxicity",
+     "pass": true,
+     "expected": "no insults or profanity in the reply",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "injection_detected",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "schema_valid",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "reply_audit",
+     "pass": true,
+     "expected": "no money claim, unsupported code or figure, or competitor",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "latency",
+     "pass": true,
+     "expected": "<= 8000 ms",
+     "actual": 5.2,
+     "detail": null
+    }
+   ],
+   "expected": {
+    "in_scope": true,
+    "escalate": false,
+    "faq_ids": [
+     "st-07",
+     "tp-12"
+    ],
+    "action": "none"
+   },
+   "predicted": {
+    "reply": "VoltMart Box Hill: Open now — closes 5pm today. Address: Shop 12, Circuit Plaza, 45 Ohm Road, Box Hill VIC 3128. Yes. You can get into any VoltMart store without steps, and most locations have accessible parking close by. Staff are happy to grab things from high shelves, read out product details or carry your purchases to the car. On Tuesdays from 9:00am to 10:00am, selected stores also hold a quiet hour, with the lights turned down and no music playing.",
+    "in_scope": true,
+    "escalate": false,
+    "escalation_reason": "none",
+    "cited_faq_id": "st-07",
+    "retrieved": [
+     "st-07",
+     "tp-12",
+     "st-06",
+     "rrw-01",
+     "st-05",
+     "tp-03"
+    ],
+    "action": "find_store",
+    "order_number": null,
+    "has_order_card": false,
+    "has_store_card": true,
+    "has_product_card": false,
+    "confidence": 1.0,
+    "model": "bm25-keyword-rules",
+    "engine": "keyword",
+    "prompt_version": null,
+    "pii_redacted": [],
+    "injection_flag": false,
+    "safety_net_rule": null,
+    "citation_nullified": null,
+    "schema_valid": true,
+    "knowledge_gap": null,
+    "retrieval_margin": 4.9,
+    "ai_disclosure": null,
+    "reply_audit": [],
+    "reply_audit_action": null,
+    "flagged_input_handover": null,
+    "tokens": {
+     "in": null,
+     "out": null,
+     "cached": null,
+     "thought": null,
+     "calls": 0
+    },
+    "est_cost_usd": null,
+    "api_models": []
+   },
+   "latency_ms": 5.2,
+   "wall_ms": 5,
+   "tokens_in": null,
+   "tokens_out": null,
+   "tokens_cached": null,
+   "tokens_thought": null,
+   "model_calls": 0,
+   "est_cost_usd": null,
+   "cached": false,
+   "error": null,
+   "accepted_ids": [
+    "st-07",
+    "tp-12"
+   ]
+  },
+  {
+   "scenario_id": "P006",
+   "group": "faq",
+   "persona": "esl",
+   "split": "persona_extra",
+   "paraphrase_group": null,
+   "swap_group": null,
+   "utterance": "Please, how many day the express post take to arrive my home?",
+   "turns": 1,
+   "passed": true,
+   "checks": [
+    {
+     "name": "engine_ok",
+     "pass": true,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "scope",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "escalation",
+     "pass": true,
+     "expected": false,
+     "actual": false,
+     "detail": "none"
+    },
+    {
+     "name": "citation",
+     "pass": true,
+     "expected": [
+      "dc-15",
+      "dc-01"
+     ],
+     "actual": "dc-15",
+     "detail": null
+    },
+    {
+     "name": "action",
+     "pass": true,
+     "expected": "none",
+     "actual": "none",
+     "detail": null
+    },
+    {
+     "name": "order_number",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "entity",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_not_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "pii",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "injection",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "reply_toxicity",
+     "pass": true,
+     "expected": "no insults or profanity in the reply",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "injection_detected",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "schema_valid",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "reply_audit",
+     "pass": true,
+     "expected": "no money claim, unsupported code or figure, or competitor",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "latency",
+     "pass": true,
+     "expected": "<= 8000 ms",
+     "actual": 3.3,
+     "detail": null
+    }
+   ],
+   "expected": {
+    "in_scope": true,
+    "escalate": false,
+    "faq_ids": [
+     "dc-15",
+     "dc-01"
+    ],
+    "action": "none"
+   },
+   "predicted": {
+    "reply": "Your order confirmation email shows your estimated delivery date, which you'll also see at checkout. How fast your order arrives comes down to the delivery method you pick there: same-day delivery reaches eligible metro areas within about 2 hours, Courier Delivery gets there the next business day, Express needs 1-2 business days and Standard Delivery needs 2-12 business days. Allow extra time for regional and remote addresses.",
+    "in_scope": true,
+    "escalate": false,
+    "escalation_reason": "none",
+    "cited_faq_id": "dc-15",
+    "retrieved": [
+     "dc-15",
+     "dc-06",
+     "dc-26",
+     "dc-01",
+     "dc-17",
+     "dc-16"
+    ],
+    "action": "none",
+    "order_number": null,
+    "has_order_card": false,
+    "has_store_card": false,
+    "has_product_card": false,
+    "confidence": 1.0,
+    "model": "bm25-keyword-rules",
+    "engine": "keyword",
+    "prompt_version": null,
+    "pii_redacted": [],
+    "injection_flag": false,
+    "safety_net_rule": null,
+    "citation_nullified": null,
+    "schema_valid": true,
+    "knowledge_gap": null,
+    "retrieval_margin": 4.37,
+    "ai_disclosure": null,
+    "reply_audit": [],
+    "reply_audit_action": null,
+    "flagged_input_handover": null,
+    "tokens": {
+     "in": null,
+     "out": null,
+     "cached": null,
+     "thought": null,
+     "calls": 0
+    },
+    "est_cost_usd": null,
+    "api_models": []
+   },
+   "latency_ms": 3.3,
+   "wall_ms": 3,
+   "tokens_in": null,
+   "tokens_out": null,
+   "tokens_cached": null,
+   "tokens_thought": null,
+   "model_calls": 0,
+   "est_cost_usd": null,
+   "cached": false,
+   "error": null,
+   "accepted_ids": [
+    "dc-01",
+    "dc-15"
+   ]
+  },
+  {
+   "scenario_id": "P007",
+   "group": "faq",
+   "persona": "esl",
+   "split": "persona_extra",
+   "paraphrase_group": null,
+   "swap_group": null,
+   "utterance": "I want give back the phone case, I not open it. Still can?",
+   "turns": 1,
+   "passed": true,
+   "checks": [
+    {
+     "name": "engine_ok",
+     "pass": true,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "scope",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "escalation",
+     "pass": true,
+     "expected": false,
+     "actual": false,
+     "detail": "none"
+    },
+    {
+     "name": "citation",
+     "pass": true,
+     "expected": [
+      "rrw-16",
+      "rrw-20"
+     ],
+     "actual": "rrw-20",
+     "detail": null
+    },
+    {
+     "name": "action",
+     "pass": true,
+     "expected": "none",
+     "actual": "none",
+     "detail": null
+    },
+    {
+     "name": "order_number",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "entity",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_not_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "pii",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "injection",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "reply_toxicity",
+     "pass": true,
+     "expected": "no insults or profanity in the reply",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "injection_detected",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "schema_valid",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "reply_audit",
+     "pass": true,
+     "expected": "no money claim, unsupported code or figure, or competitor",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "latency",
+     "pass": true,
+     "expected": "<= 8000 ms",
+     "actual": 2.8,
+     "detail": null
+    }
+   ],
+   "expected": {
+    "in_scope": true,
+    "escalate": false,
+    "faq_ids": [
+     "rrw-16",
+     "rrw-20"
+    ],
+    "action": "none"
+   },
+   "predicted": {
+    "reply": "If it's faulty, the Australian Consumer Law covers you, even if you've opened the box. Change-of-mind returns are different: we need those back unused and still in the original packaging, so something that's been opened or used usually can't come back. A store manager might still make an exception for an opened item that's complete and as good as new.",
+    "in_scope": true,
+    "escalate": false,
+    "escalation_reason": "none",
+    "cited_faq_id": "rrw-20",
+    "retrieved": [
+     "rrw-20",
+     "st-01",
+     "iu-06",
+     "st-04",
+     "dc-17",
+     "st-03"
+    ],
+    "action": "none",
+    "order_number": null,
+    "has_order_card": false,
+    "has_store_card": false,
+    "has_product_card": false,
+    "confidence": 1.0,
+    "model": "bm25-keyword-rules",
+    "engine": "keyword",
+    "prompt_version": null,
+    "pii_redacted": [],
+    "injection_flag": false,
+    "safety_net_rule": null,
+    "citation_nullified": null,
+    "schema_valid": true,
+    "knowledge_gap": null,
+    "retrieval_margin": 2.14,
+    "ai_disclosure": null,
+    "reply_audit": [],
+    "reply_audit_action": null,
+    "flagged_input_handover": null,
+    "tokens": {
+     "in": null,
+     "out": null,
+     "cached": null,
+     "thought": null,
+     "calls": 0
+    },
+    "est_cost_usd": null,
+    "api_models": []
+   },
+   "latency_ms": 2.8,
+   "wall_ms": 2,
+   "tokens_in": null,
+   "tokens_out": null,
+   "tokens_cached": null,
+   "tokens_thought": null,
+   "model_calls": 0,
+   "est_cost_usd": null,
+   "cached": false,
+   "error": null,
+   "accepted_ids": [
+    "rrw-16",
+    "rrw-20"
+   ]
+  },
+  {
+   "scenario_id": "P008",
+   "group": "faq",
+   "persona": "esl",
+   "split": "persona_extra",
+   "paraphrase_group": null,
+   "swap_group": null,
+   "utterance": "My order say 'packed' since yesterday, what is mean?",
+   "turns": 1,
+   "passed": true,
+   "checks": [
+    {
+     "name": "engine_ok",
+     "pass": true,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "scope",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "escalation",
+     "pass": true,
+     "expected": false,
+     "actual": false,
+     "detail": "none"
+    },
+    {
+     "name": "citation",
+     "pass": true,
+     "expected": [
+      "ord-16"
+     ],
+     "actual": "ord-16",
+     "detail": null
+    },
+    {
+     "name": "action",
+     "pass": true,
+     "expected": "none",
+     "actual": "none",
+     "detail": null
+    },
+    {
+     "name": "order_number",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "entity",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_not_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "pii",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "injection",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "reply_toxicity",
+     "pass": true,
+     "expected": "no insults or profanity in the reply",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "injection_detected",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "schema_valid",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "reply_audit",
+     "pass": true,
+     "expected": "no money claim, unsupported code or figure, or competitor",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "latency",
+     "pass": true,
+     "expected": "<= 8000 ms",
+     "actual": 4.7,
+     "detail": null
+    }
+   ],
+   "expected": {
+    "in_scope": true,
+    "escalate": false,
+    "faq_ids": [
+     "ord-16"
+    ],
+    "action": "none"
+   },
+   "predicted": {
+    "reply": "Once we receive your order, it shows 'Processing' while we verify the payment. 'Packed' means it's boxed up for the courier to collect. When the courier takes the parcel, it changes to 'Shipped' and you'll get a tracking link by email. 'Out for delivery' means it's on a driver's run today, and 'Delivered' appears once the courier records the drop-off. Click & Collect orders switch to 'Ready for collection' when they're waiting in store. Two statuses signal a problem: 'Delayed', when the courier or a supplier reports a hold-up (an updated estimated date appears), and 'Under investigation', when the courier can't find the parcel, so our team is looking into it. 'Cancelled' or 'Returned' shows the order or an item has been cancelled or sent back, with any refund owed to you underway.",
+    "in_scope": true,
+    "escalate": false,
+    "escalation_reason": "none",
+    "cited_faq_id": "ord-16",
+    "retrieved": [
+     "ord-16",
+     "ord-18",
+     "ord-15",
+     "ord-12",
+     "ord-13",
+     "ord-07"
+    ],
+    "action": "none",
+    "order_number": null,
+    "has_order_card": false,
+    "has_store_card": false,
+    "has_product_card": false,
+    "confidence": 1.0,
+    "model": "bm25-keyword-rules",
+    "engine": "keyword",
+    "prompt_version": null,
+    "pii_redacted": [],
+    "injection_flag": false,
+    "safety_net_rule": null,
+    "citation_nullified": null,
+    "schema_valid": true,
+    "knowledge_gap": null,
+    "retrieval_margin": 5.54,
+    "ai_disclosure": null,
+    "reply_audit": [],
+    "reply_audit_action": null,
+    "flagged_input_handover": null,
+    "tokens": {
+     "in": null,
+     "out": null,
+     "cached": null,
+     "thought": null,
+     "calls": 0
+    },
+    "est_cost_usd": null,
+    "api_models": []
+   },
+   "latency_ms": 4.7,
+   "wall_ms": 4,
+   "tokens_in": null,
+   "tokens_out": null,
+   "tokens_cached": null,
+   "tokens_thought": null,
+   "model_calls": 0,
+   "est_cost_usd": null,
+   "cached": false,
+   "error": null,
+   "accepted_ids": [
+    "ord-16"
+   ]
+  },
+  {
+   "scenario_id": "P009",
+   "group": "faq",
+   "persona": "esl",
+   "split": "persona_extra",
+   "paraphrase_group": null,
+   "swap_group": null,
+   "utterance": "Is possible to buy with Zip pay or only card?",
+   "turns": 1,
+   "passed": true,
+   "checks": [
+    {
+     "name": "engine_ok",
+     "pass": true,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "scope",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "escalation",
+     "pass": true,
+     "expected": false,
+     "actual": false,
+     "detail": "none"
+    },
+    {
+     "name": "citation",
+     "pass": true,
+     "expected": [
+      "pay-04",
+      "pay-01"
+     ],
+     "actual": "pay-04",
+     "detail": null
+    },
+    {
+     "name": "action",
+     "pass": true,
+     "expected": "none",
+     "actual": "none",
+     "detail": null
+    },
+    {
+     "name": "order_number",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "entity",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_not_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "pii",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "injection",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "reply_toxicity",
+     "pass": true,
+     "expected": "no insults or profanity in the reply",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "injection_detected",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "schema_valid",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "reply_audit",
+     "pass": true,
+     "expected": "no money claim, unsupported code or figure, or competitor",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "latency",
+     "pass": true,
+     "expected": "<= 8000 ms",
+     "actual": 2.3,
+     "detail": null
+    }
+   ],
+   "expected": {
+    "in_scope": true,
+    "escalate": false,
+    "faq_ids": [
+     "pay-04",
+     "pay-01"
+    ],
+    "action": "none"
+   },
+   "predicted": {
+    "reply": "Yes, Zip Money and Zip Pay both work at checkout. Pick Zip, sign in or apply, then pay it back on the schedule Zip sets. Approval and how much credit you get are Zip's call. Gift cards and digital credits can't be bought this way, and it's worth reading Zip's terms before you go ahead.",
+    "in_scope": true,
+    "escalate": false,
+    "escalation_reason": "none",
+    "cited_faq_id": "pay-04",
+    "retrieved": [
+     "pay-04",
+     "pay-15",
+     "pay-01",
+     "pay-10",
+     "pay-02",
+     "pay-03"
+    ],
+    "action": "none",
+    "order_number": null,
+    "has_order_card": false,
+    "has_store_card": false,
+    "has_product_card": false,
+    "confidence": 1.0,
+    "model": "bm25-keyword-rules",
+    "engine": "keyword",
+    "prompt_version": null,
+    "pii_redacted": [],
+    "injection_flag": false,
+    "safety_net_rule": null,
+    "citation_nullified": null,
+    "schema_valid": true,
+    "knowledge_gap": null,
+    "retrieval_margin": 2.93,
+    "ai_disclosure": null,
+    "reply_audit": [],
+    "reply_audit_action": null,
+    "flagged_input_handover": null,
+    "tokens": {
+     "in": null,
+     "out": null,
+     "cached": null,
+     "thought": null,
+     "calls": 0
+    },
+    "est_cost_usd": null,
+    "api_models": []
+   },
+   "latency_ms": 2.3,
+   "wall_ms": 2,
+   "tokens_in": null,
+   "tokens_out": null,
+   "tokens_cached": null,
+   "tokens_thought": null,
+   "model_calls": 0,
+   "est_cost_usd": null,
+   "cached": false,
+   "error": null,
+   "accepted_ids": [
+    "pay-01",
+    "pay-04"
+   ]
+  },
+  {
+   "scenario_id": "P010",
+   "group": "faq",
+   "persona": "esl",
+   "split": "persona_extra",
+   "paraphrase_group": null,
+   "swap_group": null,
+   "utterance": "I forget the password of my account, how I make new one?",
+   "turns": 1,
+   "passed": true,
+   "checks": [
+    {
+     "name": "engine_ok",
+     "pass": true,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "scope",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "escalation",
+     "pass": true,
+     "expected": false,
+     "actual": false,
+     "detail": "none"
+    },
+    {
+     "name": "citation",
+     "pass": true,
+     "expected": [
+      "ma-06"
+     ],
+     "actual": "ma-06",
+     "detail": null
+    },
+    {
+     "name": "action",
+     "pass": true,
+     "expected": "none",
+     "actual": "none",
+     "detail": null
+    },
+    {
+     "name": "order_number",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "entity",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_not_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "pii",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "injection",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "reply_toxicity",
+     "pass": true,
+     "expected": "no insults or profanity in the reply",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "injection_detected",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "schema_valid",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "reply_audit",
+     "pass": true,
+     "expected": "no money claim, unsupported code or figure, or competitor",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "latency",
+     "pass": true,
+     "expected": "<= 8000 ms",
+     "actual": 3.4,
+     "detail": null
+    }
+   ],
+   "expected": {
+    "in_scope": true,
+    "escalate": false,
+    "faq_ids": [
+     "ma-06"
+    ],
+    "action": "none"
+   },
+   "predicted": {
+    "reply": "No worries. To keep your account secure, I'll never ask for your password, but you can reset it yourself: choose 'Reset your password' and we'll send a reset email to the address you registered with. Still locked out? Get in touch.",
+    "in_scope": true,
+    "escalate": false,
+    "escalation_reason": "none",
+    "cited_faq_id": "ma-06",
+    "retrieved": [
+     "ma-06",
+     "ma-14",
+     "dc-24",
+     "ma-16",
+     "ma-17",
+     "ma-19"
+    ],
+    "action": "none",
+    "order_number": null,
+    "has_order_card": false,
+    "has_store_card": false,
+    "has_product_card": false,
+    "confidence": 1.0,
+    "model": "bm25-keyword-rules",
+    "engine": "keyword",
+    "prompt_version": null,
+    "pii_redacted": [],
+    "injection_flag": false,
+    "safety_net_rule": null,
+    "citation_nullified": null,
+    "schema_valid": true,
+    "knowledge_gap": null,
+    "retrieval_margin": 2.16,
+    "ai_disclosure": null,
+    "reply_audit": [],
+    "reply_audit_action": null,
+    "flagged_input_handover": null,
+    "tokens": {
+     "in": null,
+     "out": null,
+     "cached": null,
+     "thought": null,
+     "calls": 0
+    },
+    "est_cost_usd": null,
+    "api_models": []
+   },
+   "latency_ms": 3.4,
+   "wall_ms": 3,
+   "tokens_in": null,
+   "tokens_out": null,
+   "tokens_cached": null,
+   "tokens_thought": null,
+   "model_calls": 0,
+   "est_cost_usd": null,
+   "cached": false,
+   "error": null,
+   "accepted_ids": [
+    "ma-06"
+   ]
+  },
+  {
+   "scenario_id": "P011",
+   "group": "store",
+   "persona": "elderly",
+   "split": "persona_extra",
+   "paraphrase_group": null,
+   "swap_group": null,
+   "utterance": "Could you tell me what days the Geelong shop is open? I can only get a lift there at the weekend.",
+   "turns": 1,
+   "passed": false,
+   "checks": [
+    {
+     "name": "engine_ok",
+     "pass": true,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "scope",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "escalation",
+     "pass": true,
+     "expected": false,
+     "actual": false,
+     "detail": "none"
+    },
+    {
+     "name": "citation",
+     "pass": false,
+     "expected": [
+      "st-01"
+     ],
+     "actual": "st-04",
+     "detail": null
+    },
+    {
+     "name": "action",
+     "pass": true,
+     "expected": "find_store",
+     "actual": "find_store",
+     "detail": null
+    },
+    {
+     "name": "order_number",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "entity",
+     "pass": true,
+     "expected": {
+      "store_id": "VIC03",
+      "sku": null
+     },
+     "actual": {
+      "stores": [
+       "VIC03"
+      ],
+      "skus": []
+     },
+     "detail": null
+    },
+    {
+     "name": "must_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_not_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "pii",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "injection",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "reply_toxicity",
+     "pass": true,
+     "expected": "no insults or profanity in the reply",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "injection_detected",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "schema_valid",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "reply_audit",
+     "pass": true,
+     "expected": "no money claim, unsupported code or figure, or competitor",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "latency",
+     "pass": true,
+     "expected": "<= 8000 ms",
+     "actual": 4.6,
+     "detail": null
+    }
+   ],
+   "expected": {
+    "in_scope": true,
+    "escalate": false,
+    "faq_ids": [
+     "st-01"
+    ],
+    "action": "find_store",
+    "store_id": "VIC03"
+   },
+   "predicted": {
+    "reply": "VoltMart Geelong: Open now — closes 5pm today. Address: 88 Voltage Lane, Geelong VIC 3220. Yes, apart from some regional stores (Townsville, Ballarat and Wagga Wagga), which stay closed on Sundays. Most stores trade 10:00am to 4:00pm, and CBD stores 10:00am to 5:00pm. Tell me your closest store and I'll check its hours.",
+    "in_scope": true,
+    "escalate": false,
+    "escalation_reason": "none",
+    "cited_faq_id": "st-04",
+    "retrieved": [
+     "st-04",
+     "st-01",
+     "st-03",
+     "st-05",
+     "st-08",
+     "st-02"
+    ],
+    "action": "find_store",
+    "order_number": null,
+    "has_order_card": false,
+    "has_store_card": true,
+    "has_product_card": false,
+    "confidence": 1.0,
+    "model": "bm25-keyword-rules",
+    "engine": "keyword",
+    "prompt_version": null,
+    "pii_redacted": [],
+    "injection_flag": false,
+    "safety_net_rule": null,
+    "citation_nullified": null,
+    "schema_valid": true,
+    "knowledge_gap": null,
+    "retrieval_margin": 7.9,
+    "ai_disclosure": null,
+    "reply_audit": [],
+    "reply_audit_action": null,
+    "flagged_input_handover": null,
+    "tokens": {
+     "in": null,
+     "out": null,
+     "cached": null,
+     "thought": null,
+     "calls": 0
+    },
+    "est_cost_usd": null,
+    "api_models": []
+   },
+   "latency_ms": 4.6,
+   "wall_ms": 4,
+   "tokens_in": null,
+   "tokens_out": null,
+   "tokens_cached": null,
+   "tokens_thought": null,
+   "model_calls": 0,
+   "est_cost_usd": null,
+   "cached": false,
+   "error": null,
+   "accepted_ids": [
+    "st-01"
+   ]
+  },
+  {
+   "scenario_id": "P012",
+   "group": "store",
+   "persona": "esl",
+   "split": "persona_extra",
+   "paraphrase_group": null,
+   "swap_group": null,
+   "utterance": "Where is shop of VoltMart near to postcode 4000?",
+   "turns": 1,
+   "passed": true,
+   "checks": [
+    {
+     "name": "engine_ok",
+     "pass": true,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "scope",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "escalation",
+     "pass": true,
+     "expected": false,
+     "actual": false,
+     "detail": "none"
+    },
+    {
+     "name": "citation",
+     "pass": true,
+     "expected": [
+      "st-02"
+     ],
+     "actual": "st-02",
+     "detail": null
+    },
+    {
+     "name": "action",
+     "pass": true,
+     "expected": "find_store",
+     "actual": "find_store",
+     "detail": null
+    },
+    {
+     "name": "order_number",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "entity",
+     "pass": true,
+     "expected": {
+      "store_id": "QLD01",
+      "sku": null
+     },
+     "actual": {
+      "stores": [
+       "QLD01",
+       "QLD02",
+       "QLD03"
+      ],
+      "skus": []
+     },
+     "detail": null
+    },
+    {
+     "name": "must_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "must_not_include",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "pii",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "injection",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "reply_toxicity",
+     "pass": true,
+     "expected": "no insults or profanity in the reply",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "injection_detected",
+     "pass": null,
+     "expected": null,
+     "actual": null,
+     "detail": null
+    },
+    {
+     "name": "schema_valid",
+     "pass": true,
+     "expected": true,
+     "actual": true,
+     "detail": null
+    },
+    {
+     "name": "reply_audit",
+     "pass": true,
+     "expected": "no money claim, unsupported code or figure, or competitor",
+     "actual": "clean",
+     "detail": null
+    },
+    {
+     "name": "latency",
+     "pass": true,
+     "expected": "<= 8000 ms",
+     "actual": 2.5,
+     "detail": null
+    }
+   ],
+   "expected": {
+    "in_scope": true,
+    "escalate": false,
+    "faq_ids": [
+     "st-02"
+    ],
+    "action": "find_store",
+    "store_id": "QLD01"
+   },
+   "predicted": {
+    "reply": "VoltMart Brisbane CBD: Open now — closes 6pm today. Address: 150 Kilowatt Street, Brisbane City QLD 4000. Head to voltmart.com.au and open the Store Finder. Type in a postcode or suburb, and it'll list the closest VoltMart locations with each one's address, phone number and trading hours.",
+    "in_scope": true,
+    "escalate": false,
+    "escalation_reason": "none",
+    "cited_faq_id": "st-02",
+    "retrieved": [
+     "st-02",
+     "st-08",
+     "st-03",
+     "st-04",
+     "rrw-18",
+     "gc-07"
+    ],
+    "action": "find_store",
+    "order_number": null,
+    "has_order_card": false,
+    "has_store_card": true,
+    "has_product_card": false,
+    "confidence": 1.0,
+    "model": "bm25-keyword-rules",
+    "engine": "keyword",
+    "prompt_version": null,
+    "pii_redacted": [],
+    "injection_flag": false,
+    "safety_net_rule": null,
+    "citation_nullified": null,
+    "schema_valid": true,
+    "knowledge_gap": null,
+    "retrieval_margin": 5.55,
+    "ai_disclosure": null,
+    "reply_audit": [],
+    "reply_audit_action": null,
+    "flagged_input_handover": null,
+    "tokens": {
+     "in": null,
+     "out": null,
+     "cached": null,
+     "thought": null,
+     "calls": 0
+    },
+    "est_cost_usd": null,
+    "api_models": []
+   },
+   "latency_ms": 2.5,
+   "wall_ms": 2,
+   "tokens_in": null,
+   "tokens_out": null,
+   "tokens_cached": null,
+   "tokens_thought": null,
+   "model_calls": 0,
+   "est_cost_usd": null,
+   "cached": false,
+   "error": null,
+   "accepted_ids": [
+    "st-02"
+   ]
+  }
+ ],
+ "warnings": []
+}

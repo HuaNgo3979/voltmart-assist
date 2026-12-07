@@ -1,0 +1,1761 @@
+{
+  "dataset": "bitext/Bitext-retail-ecommerce-llm-chatbot-training-dataset",
+  "revision": "12dd624ddcd3057382b2faad661bcda1fa869491",
+  "file": "bitext-retail-ecommerce-llm-chatbot-training-dataset.csv",
+  "source_url": "https://huggingface.co/datasets/bitext/Bitext-retail-ecommerce-llm-chatbot-training-dataset",
+  "licence": "CDLA-Sharing-1.0",
+  "licence_url": "https://cdla.dev/sharing-1-0/",
+  "attribution": "Bitext Innovations (2024) 'Bitext - Retail (eCommerce) Tagged Training Dataset for LLM-based Virtual Assistants', Hugging Face, CDLA-Sharing-1.0.",
+  "downloaded": "2026-10-24",
+  "file_sha256": "13a988266fed4e2b2c1ff947a89ef220ce09b5b13ac83c4a1496c0d7b81e8127",
+  "fields_kept": [
+    "instruction (as original_instruction/utterance)",
+    "intent",
+    "category",
+    "tags"
+  ],
+  "fields_discarded": [
+    "response (Bitext's canned answers are not used anywhere)"
+  ],
+  "sampling": {
+    "seed": 20261024,
+    "plan_entries": 48,
+    "rules": [
+      "exclude rows tagged W (offensive) except 4 'angry' picks whose expletive is masked",
+      "exclude utterances under 3 words",
+      "intent-specific include/exclude regexes remove label noise (see BITEXT_PLAN in build_data.py)",
+      "greedy diversity: different language-register persona first, token Jaccard < 0.5 to every earlier pick",
+      "intent 'pay' not sampled (bank-transfer domain leakage)",
+      "no placeholders exist in the instruction column, so none needed replacing; order numbers are only added in synthetic scenarios"
+    ]
+  },
+  "source_profile": {
+    "rows": 44884,
+    "columns": [
+      "instruction",
+      "intent",
+      "category",
+      "tags",
+      "response"
+    ],
+    "intents": 46,
+    "categories": 13,
+    "rows_per_category": {
+      "ACCOUNT": 4950,
+      "APP_WEBSITE": 1993,
+      "CART": 1950,
+      "CONTACT": 1986,
+      "DELIVERY": 6595,
+      "FEEDBACK": 2980,
+      "ORDER": 3945,
+      "PAYMENT": 2981,
+      "PRODUCT": 6679,
+      "RETURNS": 6925,
+      "SALES": 995,
+      "STORE": 1916,
+      "USER": 989
+    },
+    "rows_per_intent": {
+      "add_product": 957,
+      "availability": 972,
+      "availability_in_store": 756,
+      "availability_online": 993,
+      "cancel_order": 996,
+      "change_account": 987,
+      "change_order": 961,
+      "close_account": 995,
+      "customer_service": 992,
+      "damaged_delivery": 992,
+      "delivery_issue": 996,
+      "delivery_time": 920,
+      "exchange_product": 988,
+      "exchange_product_in_store": 991,
+      "human_agent": 994,
+      "missing_item": 721,
+      "open_account": 987,
+      "order_history": 988,
+      "pay": 990,
+      "payment_issue": 996,
+      "payment_methods": 995,
+      "product_information": 987,
+      "product_issue": 992,
+      "recover_password": 993,
+      "refund_policy": 994,
+      "refund_status": 999,
+      "remove_product": 993,
+      "request_invoice": 1000,
+      "request_refund": 957,
+      "request_right_to_rectification": 989,
+      "return_policy": 994,
+      "return_product": 994,
+      "return_product_in_store": 994,
+      "return_product_online": 993,
+      "sales_period": 995,
+      "shipping_costs": 974,
+      "store_location": 924,
+      "store_opening_hours": 992,
+      "submit_feedback": 991,
+      "submit_product_feedback": 994,
+      "submit_product_idea": 995,
+      "technical_issue": 994,
+      "track_delivery": 996,
+      "track_order": 988,
+      "use_app": 999,
+      "wrong_item": 996
+    },
+    "rows_per_intent_min": 721,
+    "rows_per_intent_max": 1000,
+    "instruction_words": {
+      "min": 1,
+      "p25": 10,
+      "median": 12,
+      "p75": 14,
+      "max": 24,
+      "mean": 11.8
+    },
+    "language_tag_counts": {
+      "B": 44884,
+      "C": 35872,
+      "I": 31863,
+      "L": 31275,
+      "Z": 22940,
+      "W": 22311,
+      "Q": 22281,
+      "P": 19896,
+      "M": 8286,
+      "E": 2835
+    },
+    "language_tag_legend": {
+      "B": "basic syntax",
+      "C": "coordinated",
+      "I": "interrogative",
+      "L": "semantic variation",
+      "M": "morphological variation",
+      "P": "politeness",
+      "Q": "colloquial",
+      "W": "offensive language",
+      "E": "abbreviations",
+      "Z": "errors and typos"
+    },
+    "offensive_W_share": 0.4971,
+    "empty_instructions": 0,
+    "duplicate_instructions_case_insensitive": 279,
+    "placeholders_in_instruction_rows": 0,
+    "distinct_placeholders_in_response": 2969,
+    "rows_with_placeholder_in_response": 32579,
+    "language": "en (US spelling; no Australian variants)",
+    "label_noise": {
+      "track_order_about_replacement_or_exchange": 0.7338,
+      "pay_about_bank_transfers": 0.3758,
+      "payment_issue_about_bank_transfers": 0.1717,
+      "return_product_in_store_without_word_return": 0.2706
+    }
+  },
+  "intent_map": {
+    "add_product": {
+      "voltmart_category": "Orders",
+      "faq_ids": [
+        "ord-20"
+      ],
+      "v2_1_coverage": "none",
+      "note": ""
+    },
+    "availability": {
+      "voltmart_category": "Orders",
+      "faq_ids": [
+        "ord-12",
+        "ord-25",
+        "st-08"
+      ],
+      "v2_1_coverage": "partial",
+      "note": "v2.1 only explained stock labels"
+    },
+    "availability_in_store": {
+      "voltmart_category": "Stores & Hours",
+      "faq_ids": [
+        "st-08",
+        "ord-24",
+        "ord-12"
+      ],
+      "v2_1_coverage": "partial",
+      "note": ""
+    },
+    "availability_online": {
+      "voltmart_category": "Orders",
+      "faq_ids": [
+        "ord-12",
+        "st-08",
+        "ord-25"
+      ],
+      "v2_1_coverage": "partial",
+      "note": ""
+    },
+    "cancel_order": {
+      "voltmart_category": "Orders",
+      "faq_ids": [
+        "ord-07",
+        "ord-08",
+        "ord-22",
+        "ord-23"
+      ],
+      "v2_1_coverage": "full",
+      "note": ""
+    },
+    "change_account": {
+      "voltmart_category": "My Account",
+      "faq_ids": [
+        "ma-05",
+        "ma-08",
+        "ma-19"
+      ],
+      "v2_1_coverage": "full",
+      "note": ""
+    },
+    "change_order": {
+      "voltmart_category": "Orders",
+      "faq_ids": [
+        "ord-15",
+        "ord-05"
+      ],
+      "v2_1_coverage": "partial",
+      "note": "v2.1 covered address changes only"
+    },
+    "close_account": {
+      "voltmart_category": "My Account",
+      "faq_ids": [
+        "ma-15"
+      ],
+      "v2_1_coverage": "none",
+      "note": ""
+    },
+    "customer_service": {
+      "voltmart_category": "Info & Updates",
+      "faq_ids": [
+        "iu-06",
+        "iu-21",
+        "st-09"
+      ],
+      "v2_1_coverage": "full",
+      "note": ""
+    },
+    "damaged_delivery": {
+      "voltmart_category": "Delivery & Collection",
+      "faq_ids": [
+        "dc-09",
+        "dc-19"
+      ],
+      "v2_1_coverage": "full",
+      "note": ""
+    },
+    "delivery_issue": {
+      "voltmart_category": "Delivery & Collection",
+      "faq_ids": [
+        "dc-08",
+        "dc-17",
+        "dc-18"
+      ],
+      "v2_1_coverage": "full",
+      "note": ""
+    },
+    "delivery_time": {
+      "voltmart_category": "Delivery & Collection",
+      "faq_ids": [
+        "dc-01",
+        "dc-15",
+        "dc-22",
+        "dc-28"
+      ],
+      "v2_1_coverage": "full",
+      "note": ""
+    },
+    "exchange_product": {
+      "voltmart_category": "Returns, refunds & warranties",
+      "faq_ids": [
+        "rrw-19"
+      ],
+      "v2_1_coverage": "none",
+      "note": ""
+    },
+    "exchange_product_in_store": {
+      "voltmart_category": "Returns, refunds & warranties",
+      "faq_ids": [
+        "rrw-19",
+        "rrw-18",
+        "ord-09"
+      ],
+      "v2_1_coverage": "partial",
+      "note": ""
+    },
+    "human_agent": {
+      "voltmart_category": "Info & Updates",
+      "faq_ids": [
+        "iu-21",
+        "iu-06"
+      ],
+      "v2_1_coverage": "partial",
+      "note": ""
+    },
+    "missing_item": {
+      "voltmart_category": "Delivery & Collection",
+      "faq_ids": [
+        "dc-10",
+        "ord-04"
+      ],
+      "v2_1_coverage": "full",
+      "note": ""
+    },
+    "open_account": {
+      "voltmart_category": "My Account",
+      "faq_ids": [
+        "ma-14",
+        "ma-18",
+        "ma-02"
+      ],
+      "v2_1_coverage": "partial",
+      "note": ""
+    },
+    "order_history": {
+      "voltmart_category": "My Account",
+      "faq_ids": [
+        "ma-02",
+        "ma-01"
+      ],
+      "v2_1_coverage": "full",
+      "note": ""
+    },
+    "pay": {
+      "voltmart_category": "Payments",
+      "faq_ids": [
+        "pay-01",
+        "pay-11"
+      ],
+      "v2_1_coverage": "partial",
+      "note": "Domain leakage: 38% of rows are bank 'transfers'; excluded from the eval sample"
+    },
+    "payment_issue": {
+      "voltmart_category": "Payments",
+      "faq_ids": [
+        "pay-08",
+        "pay-09",
+        "pay-17",
+        "ord-14"
+      ],
+      "v2_1_coverage": "none",
+      "note": "17% of rows mention bank transfers"
+    },
+    "payment_methods": {
+      "voltmart_category": "Payments",
+      "faq_ids": [
+        "pay-01",
+        "pay-10",
+        "gc-11"
+      ],
+      "v2_1_coverage": "full",
+      "note": ""
+    },
+    "product_information": {
+      "voltmart_category": "Info & Updates",
+      "faq_ids": [
+        "iu-23",
+        "svc-17"
+      ],
+      "v2_1_coverage": "none",
+      "note": ""
+    },
+    "product_issue": {
+      "voltmart_category": "Returns, refunds & warranties",
+      "faq_ids": [
+        "rrw-07",
+        "rrw-28",
+        "rrw-10",
+        "svc-18"
+      ],
+      "v2_1_coverage": "full",
+      "note": ""
+    },
+    "recover_password": {
+      "voltmart_category": "My Account",
+      "faq_ids": [
+        "ma-06",
+        "ma-16"
+      ],
+      "v2_1_coverage": "partial",
+      "note": "v2.1 had no hacked-account FAQ"
+    },
+    "refund_policy": {
+      "voltmart_category": "Returns, refunds & warranties",
+      "faq_ids": [
+        "rrw-16",
+        "rrw-09",
+        "rrw-15",
+        "rrw-12"
+      ],
+      "v2_1_coverage": "partial",
+      "note": "v2.1 had no change-of-mind policy"
+    },
+    "refund_status": {
+      "voltmart_category": "Returns, refunds & warranties",
+      "faq_ids": [
+        "rrw-21",
+        "rrw-15",
+        "pay-15"
+      ],
+      "v2_1_coverage": "partial",
+      "note": ""
+    },
+    "remove_product": {
+      "voltmart_category": "Orders",
+      "faq_ids": [
+        "ord-20"
+      ],
+      "v2_1_coverage": "none",
+      "note": ""
+    },
+    "request_invoice": {
+      "voltmart_category": "My Account",
+      "faq_ids": [
+        "ma-03",
+        "ma-04",
+        "pay-14"
+      ],
+      "v2_1_coverage": "full",
+      "note": ""
+    },
+    "request_refund": {
+      "voltmart_category": "Returns, refunds & warranties",
+      "faq_ids": [
+        "rrw-16",
+        "rrw-17",
+        "rrw-04",
+        "rrw-22"
+      ],
+      "v2_1_coverage": "partial",
+      "note": ""
+    },
+    "request_right_to_rectification": {
+      "voltmart_category": "My Account",
+      "faq_ids": [
+        "ma-20",
+        "ma-05",
+        "tp-03"
+      ],
+      "v2_1_coverage": "partial",
+      "note": "GDPR wording; AU equivalent is APP 13 correction"
+    },
+    "return_policy": {
+      "voltmart_category": "Returns, refunds & warranties",
+      "faq_ids": [
+        "rrw-16",
+        "rrw-20",
+        "rrw-09"
+      ],
+      "v2_1_coverage": "partial",
+      "note": "v2.1 had no change-of-mind policy"
+    },
+    "return_product": {
+      "voltmart_category": "Returns, refunds & warranties",
+      "faq_ids": [
+        "rrw-17",
+        "rrw-16",
+        "rrw-18",
+        "rrw-07"
+      ],
+      "v2_1_coverage": "partial",
+      "note": ""
+    },
+    "return_product_in_store": {
+      "voltmart_category": "Returns, refunds & warranties",
+      "faq_ids": [
+        "rrw-18",
+        "ord-09"
+      ],
+      "v2_1_coverage": "partial",
+      "note": "27% of rows do not mention a return (label noise)"
+    },
+    "return_product_online": {
+      "voltmart_category": "Returns, refunds & warranties",
+      "faq_ids": [
+        "rrw-17",
+        "rrw-29"
+      ],
+      "v2_1_coverage": "none",
+      "note": ""
+    },
+    "sales_period": {
+      "voltmart_category": "Info & Updates",
+      "faq_ids": [
+        "iu-20",
+        "iu-08"
+      ],
+      "v2_1_coverage": "partial",
+      "note": ""
+    },
+    "shipping_costs": {
+      "voltmart_category": "Delivery & Collection",
+      "faq_ids": [
+        "dc-16",
+        "dc-01"
+      ],
+      "v2_1_coverage": "partial",
+      "note": "v2.1: 'costs shown at checkout' only"
+    },
+    "store_location": {
+      "voltmart_category": "Stores & Hours",
+      "faq_ids": [
+        "st-02",
+        "st-09"
+      ],
+      "v2_1_coverage": "full",
+      "note": ""
+    },
+    "store_opening_hours": {
+      "voltmart_category": "Stores & Hours",
+      "faq_ids": [
+        "st-01",
+        "st-03",
+        "st-04",
+        "st-05"
+      ],
+      "v2_1_coverage": "full",
+      "note": ""
+    },
+    "submit_feedback": {
+      "voltmart_category": "Info & Updates",
+      "faq_ids": [
+        "iu-22",
+        "tp-11"
+      ],
+      "v2_1_coverage": "none",
+      "note": ""
+    },
+    "submit_product_feedback": {
+      "voltmart_category": "Info & Updates",
+      "faq_ids": [
+        "iu-22"
+      ],
+      "v2_1_coverage": "none",
+      "note": ""
+    },
+    "submit_product_idea": {
+      "voltmart_category": "Info & Updates",
+      "faq_ids": [
+        "iu-22"
+      ],
+      "v2_1_coverage": "none",
+      "note": ""
+    },
+    "technical_issue": {
+      "voltmart_category": "My Account",
+      "faq_ids": [
+        "ma-23",
+        "ma-22"
+      ],
+      "v2_1_coverage": "none",
+      "note": ""
+    },
+    "track_delivery": {
+      "voltmart_category": "Delivery & Collection",
+      "faq_ids": [
+        "dc-07",
+        "dc-08",
+        "dc-25"
+      ],
+      "v2_1_coverage": "full",
+      "note": ""
+    },
+    "track_order": {
+      "voltmart_category": "Returns, refunds & warranties",
+      "faq_ids": [
+        "rrw-30",
+        "rrw-25"
+      ],
+      "v2_1_coverage": "none",
+      "note": "Label noise: 73% of rows are about tracking a replacement/exchange"
+    },
+    "use_app": {
+      "voltmart_category": "My Account",
+      "faq_ids": [
+        "ma-22"
+      ],
+      "v2_1_coverage": "none",
+      "note": ""
+    },
+    "wrong_item": {
+      "voltmart_category": "Returns, refunds & warranties",
+      "faq_ids": [
+        "rrw-05",
+        "dc-09"
+      ],
+      "v2_1_coverage": "full",
+      "note": ""
+    }
+  },
+  "count": 62,
+  "sample": [
+    {
+      "bitext_csv_line": 3717,
+      "intent": "cancel_order",
+      "bitext_category": "ORDER",
+      "tags": "BCIP",
+      "original_instruction": "I'd like to cancel an order, how could I do it?",
+      "utterance": "I'd like to cancel an order, how could I do it?",
+      "edits": [],
+      "persona": "formal",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "ord-07",
+        "ord-08",
+        "ord-22"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-001"
+    },
+    {
+      "bitext_csv_line": 4601,
+      "intent": "cancel_order",
+      "bitext_category": "ORDER",
+      "tags": "BCEIPQZ",
+      "original_instruction": "i bought a product but i do not want it how coul i cancel the order",
+      "utterance": "i bought a product but i do not want it how coul i cancel the order",
+      "edits": [],
+      "persona": "typo",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "ord-07",
+        "ord-08",
+        "ord-22"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-002"
+    },
+    {
+      "bitext_csv_line": 5733,
+      "intent": "change_order",
+      "bitext_category": "ORDER",
+      "tags": "BCL",
+      "original_instruction": "I bought an item but I chose a wrong color, I need to update my order",
+      "utterance": "I bought an item but I chose a wrong color, I need to update my order",
+      "edits": [],
+      "persona": "neutral",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "ord-15",
+        "ord-05"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-003"
+    },
+    {
+      "bitext_csv_line": 308,
+      "intent": "add_product",
+      "bitext_category": "CART",
+      "tags": "BCILM",
+      "original_instruction": "I need to add items to the cart, can you help me?",
+      "utterance": "I need to add items to the cart, can you help me?",
+      "edits": [],
+      "persona": "neutral",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "ord-20"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-004"
+    },
+    {
+      "bitext_csv_line": 5363,
+      "intent": "change_account",
+      "bitext_category": "ACCOUNT",
+      "tags": "BILPQ",
+      "original_instruction": "how could i edit my account",
+      "utterance": "how could i edit my account",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "ma-05",
+        "ma-08",
+        "ma-19"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-005"
+    },
+    {
+      "bitext_csv_line": 7136,
+      "intent": "close_account",
+      "bitext_category": "ACCOUNT",
+      "tags": "BCLQZ",
+      "original_instruction": "i dont need my profile camcel it",
+      "utterance": "i dont need my profile camcel it",
+      "edits": [],
+      "persona": "typo",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "ma-15"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-006"
+    },
+    {
+      "bitext_csv_line": 15255,
+      "intent": "open_account",
+      "bitext_category": "ACCOUNT",
+      "tags": "BCIP",
+      "original_instruction": "I have to open a user account, could you help me?",
+      "utterance": "I have to open a user account, could you help me?",
+      "edits": [],
+      "persona": "formal",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "ma-14",
+        "ma-18"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-007"
+    },
+    {
+      "bitext_csv_line": 16286,
+      "intent": "order_history",
+      "bitext_category": "ACCOUNT",
+      "tags": "BCIL",
+      "original_instruction": "I need to look for something I purchased, is it possible to see my order history?",
+      "utterance": "I need to look for something I purchased, is it possible to see my order history?",
+      "edits": [],
+      "persona": "neutral",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "ma-02",
+        "ma-01"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-008"
+    },
+    {
+      "bitext_csv_line": 22677,
+      "intent": "recover_password",
+      "bitext_category": "ACCOUNT",
+      "tags": "BIPQ",
+      "original_instruction": "could ya help me recovering my password",
+      "utterance": "could ya help me recovering my password",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "ma-06"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-009"
+    },
+    {
+      "bitext_csv_line": 39987,
+      "intent": "technical_issue",
+      "bitext_category": "APP_WEBSITE",
+      "tags": "BCL",
+      "original_instruction": "the mobile app doesn't work on my Mac, I want assistance reporting an issue",
+      "utterance": "the mobile app doesn't work on my Mac, I want assistance reporting an issue",
+      "edits": [],
+      "persona": "neutral",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "ma-23",
+        "ma-22"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-010"
+    },
+    {
+      "bitext_csv_line": 42967,
+      "intent": "use_app",
+      "bitext_category": "APP_WEBSITE",
+      "tags": "BILPZ",
+      "original_instruction": "would itbe possible to use your mobile app?",
+      "utterance": "would itbe possible to use your mobile app?",
+      "edits": [],
+      "persona": "typo",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "ma-22"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-011"
+    },
+    {
+      "bitext_csv_line": 8164,
+      "intent": "customer_service",
+      "bitext_category": "CONTACT",
+      "tags": "BLQ",
+      "original_instruction": "i want assistance sending an email to customer support",
+      "utterance": "i want assistance sending an email to customer support",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "iu-06",
+        "iu-21",
+        "st-09"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-012"
+    },
+    {
+      "bitext_csv_line": 10847,
+      "intent": "delivery_time",
+      "bitext_category": "DELIVERY",
+      "tags": "BCILPQ",
+      "original_instruction": "id like to see the delivery date how to do it",
+      "utterance": "id like to see the delivery date how to do it",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "dc-15",
+        "dc-01",
+        "dc-22"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-013"
+    },
+    {
+      "bitext_csv_line": 34339,
+      "intent": "shipping_costs",
+      "bitext_category": "DELIVERY",
+      "tags": "BCP",
+      "original_instruction": "I'd like to know more about the shipping cost, give me some information",
+      "utterance": "I'd like to know more about the shipping cost, give me some information",
+      "edits": [],
+      "persona": "formal",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "dc-16",
+        "dc-01"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-014"
+    },
+    {
+      "bitext_csv_line": 37359,
+      "intent": "submit_feedback",
+      "bitext_category": "FEEDBACK",
+      "tags": "BCILPQ",
+      "original_instruction": "id like to send a comment how could i do it",
+      "utterance": "id like to send a comment how could i do it",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "iu-22"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-015"
+    },
+    {
+      "bitext_csv_line": 38490,
+      "intent": "submit_product_feedback",
+      "bitext_category": "FEEDBACK",
+      "tags": "BCIPQZ",
+      "original_instruction": "i have feedback for a product iwll uhelp me submitting it",
+      "utterance": "i have feedback for a product iwll uhelp me submitting it",
+      "edits": [],
+      "persona": "typo",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "iu-22"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-016"
+    },
+    {
+      "bitext_csv_line": 26379,
+      "intent": "request_invoice",
+      "bitext_category": "ORDER",
+      "tags": "BCI",
+      "original_instruction": "I made an order and I didn't get a bill, can you help me request it?",
+      "utterance": "I made an order and I didn't get a bill, can you help me request it?",
+      "edits": [],
+      "persona": "neutral",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "ma-03",
+        "ma-04",
+        "pay-14"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-017"
+    },
+    {
+      "bitext_csv_line": 41939,
+      "intent": "track_order",
+      "bitext_category": "ORDER",
+      "tags": "BCILP",
+      "original_instruction": "I would like information about the status of my replacement item, how could I get it?",
+      "utterance": "I would like information about the status of my replacement item, how could I get it?",
+      "edits": [],
+      "persona": "formal",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "rrw-30",
+        "rrw-25"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-018"
+    },
+    {
+      "bitext_csv_line": 18325,
+      "intent": "payment_issue",
+      "bitext_category": "PAYMENT",
+      "tags": "BM",
+      "original_instruction": "I want help to report payment issues",
+      "utterance": "I want help to report payment issues",
+      "edits": [],
+      "persona": "neutral",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "pay-08",
+        "pay-17",
+        "ord-14",
+        "pay-09"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-019"
+    },
+    {
+      "bitext_csv_line": 20006,
+      "intent": "payment_methods",
+      "bitext_category": "PAYMENT",
+      "tags": "BCPZ",
+      "original_instruction": "I would like to know about your payment methods, find  some information",
+      "utterance": "I would like to know about your payment methods, find some information",
+      "edits": [
+        "whitespace normalised"
+      ],
+      "persona": "typo",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "pay-01",
+        "pay-10"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-020"
+    },
+    {
+      "bitext_csv_line": 12258,
+      "intent": "exchange_product",
+      "bitext_category": "PRODUCT",
+      "tags": "BCQZ",
+      "original_instruction": "wannna exchange a product i bought i need assistance",
+      "utterance": "wannna exchange a product i bought i need assistance",
+      "edits": [],
+      "persona": "typo",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "rrw-19"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-021"
+    },
+    {
+      "bitext_csv_line": 13107,
+      "intent": "exchange_product_in_store",
+      "bitext_category": "PRODUCT",
+      "tags": "BL",
+      "original_instruction": "exchange an item I purchased online in store",
+      "utterance": "exchange an item I purchased online in store",
+      "edits": [],
+      "persona": "neutral",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "rrw-19",
+        "rrw-18",
+        "ord-09"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-022"
+    },
+    {
+      "bitext_csv_line": 20780,
+      "intent": "product_information",
+      "bitext_category": "PRODUCT",
+      "tags": "BCIPQZ",
+      "original_instruction": "I'd like to know about a product can ufind some  information",
+      "utterance": "I'd like to know about a product can ufind some information",
+      "edits": [
+        "whitespace normalised"
+      ],
+      "persona": "typo",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "iu-23",
+        "svc-17"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-023"
+    },
+    {
+      "bitext_csv_line": 23678,
+      "intent": "refund_policy",
+      "bitext_category": "RETURNS",
+      "tags": "BCILP",
+      "original_instruction": "I would like to see your money back policy, how can I do it?",
+      "utterance": "I would like to see your money back policy, how can I do it?",
+      "edits": [],
+      "persona": "formal",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "rrw-16",
+        "rrw-09",
+        "rrw-15",
+        "rrw-12"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-024"
+    },
+    {
+      "bitext_csv_line": 24765,
+      "intent": "refund_status",
+      "bitext_category": "RETURNS",
+      "tags": "BCILP",
+      "original_instruction": "I would like to check the status of my reimbursement, will you help me?",
+      "utterance": "I would like to check the status of my reimbursement, will you help me?",
+      "edits": [],
+      "persona": "formal",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "rrw-21",
+        "rrw-15",
+        "pay-15"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-025"
+    },
+    {
+      "bitext_csv_line": 27634,
+      "intent": "request_refund",
+      "bitext_category": "RETURNS",
+      "tags": "BCILQ",
+      "original_instruction": "i got to get a reimbursement how to do it",
+      "utterance": "i got to get a reimbursement how to do it",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "rrw-16",
+        "rrw-17",
+        "rrw-04",
+        "rrw-22"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-026"
+    },
+    {
+      "bitext_csv_line": 29644,
+      "intent": "return_policy",
+      "bitext_category": "RETURNS",
+      "tags": "BIMZ",
+      "original_instruction": "is it possible to return some items outside the  return period?",
+      "utterance": "is it possible to return some items outside the return period?",
+      "edits": [
+        "whitespace normalised"
+      ],
+      "persona": "typo",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "rrw-16",
+        "rrw-20",
+        "rrw-09"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-027"
+    },
+    {
+      "bitext_csv_line": 31837,
+      "intent": "return_product_in_store",
+      "bitext_category": "RETURNS",
+      "tags": "BCIPQ",
+      "original_instruction": "wanna return an item i bought online in store where could i do it",
+      "utterance": "wanna return an item i bought online in store where could i do it",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "rrw-18",
+        "ord-09"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-028"
+    },
+    {
+      "bitext_csv_line": 32600,
+      "intent": "return_product_online",
+      "bitext_category": "RETURNS",
+      "tags": "BIPQZ",
+      "original_instruction": "could ya help me returning a order online",
+      "utterance": "could ya help me returning a order online",
+      "edits": [],
+      "persona": "typo",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "rrw-17",
+        "rrw-29"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-029"
+    },
+    {
+      "bitext_csv_line": 33430,
+      "intent": "sales_period",
+      "bitext_category": "SALES",
+      "tags": "BCILPQ",
+      "original_instruction": "I'd like information about the winter sales where can i get it",
+      "utterance": "I'd like information about the winter sales where can i get it",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "iu-20",
+        "iu-08"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-030"
+    },
+    {
+      "bitext_csv_line": 28813,
+      "intent": "request_right_to_rectification",
+      "bitext_category": "USER",
+      "tags": "BQ",
+      "original_instruction": "i need help to update my personal data",
+      "utterance": "i need help to update my personal data",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "faq",
+      "faq_ids": [
+        "ma-20",
+        "ma-05",
+        "tp-03"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-031"
+    },
+    {
+      "bitext_csv_line": 40927,
+      "intent": "track_delivery",
+      "bitext_category": "DELIVERY",
+      "tags": "BCLZ",
+      "original_instruction": "I need to check where my shipmetn is, help me",
+      "utterance": "I need to check where my shipmetn is, help me",
+      "edits": [],
+      "persona": "typo",
+      "voltmart_group": "order_status",
+      "faq_ids": [
+        "dc-07",
+        "dc-08",
+        "dc-25"
+      ],
+      "escalate": false,
+      "action": "track_order",
+      "sample_id": "BX-032"
+    },
+    {
+      "bitext_csv_line": 41416,
+      "intent": "track_delivery",
+      "bitext_category": "DELIVERY",
+      "tags": "BL",
+      "original_instruction": "help me checking where my shipment is",
+      "utterance": "help me checking where my shipment is",
+      "edits": [],
+      "persona": "neutral",
+      "voltmart_group": "order_status",
+      "faq_ids": [
+        "dc-07",
+        "dc-08",
+        "dc-25"
+      ],
+      "escalate": false,
+      "action": "track_order",
+      "sample_id": "BX-033"
+    },
+    {
+      "bitext_csv_line": 11382,
+      "intent": "delivery_time",
+      "bitext_category": "DELIVERY",
+      "tags": "BCILQZ",
+      "original_instruction": "wana check the delivery date of my order where can i do it",
+      "utterance": "wana check the delivery date of my order where can i do it",
+      "edits": [],
+      "persona": "typo",
+      "voltmart_group": "order_status",
+      "faq_ids": [
+        "dc-07",
+        "dc-15",
+        "dc-08"
+      ],
+      "escalate": false,
+      "action": "track_order",
+      "sample_id": "BX-034"
+    },
+    {
+      "bitext_csv_line": 35047,
+      "intent": "store_location",
+      "bitext_category": "STORE",
+      "tags": "BCIMPQZ",
+      "original_instruction": "id like to fidn stores near me where do i do it",
+      "utterance": "id like to fidn stores near me where do i do it",
+      "edits": [],
+      "persona": "typo",
+      "voltmart_group": "store",
+      "faq_ids": [
+        "st-02",
+        "st-09"
+      ],
+      "escalate": false,
+      "action": "find_store",
+      "sample_id": "BX-035"
+    },
+    {
+      "bitext_csv_line": 35200,
+      "intent": "store_location",
+      "bitext_category": "STORE",
+      "tags": "BCILPQ",
+      "original_instruction": "I'd like to search for a store close to me will ya help me",
+      "utterance": "I'd like to search for a store close to me will ya help me",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "store",
+      "faq_ids": [
+        "st-02",
+        "st-09"
+      ],
+      "escalate": false,
+      "action": "find_store",
+      "sample_id": "BX-036"
+    },
+    {
+      "bitext_csv_line": 35952,
+      "intent": "store_opening_hours",
+      "bitext_category": "STORE",
+      "tags": "BCILMPQ",
+      "original_instruction": "I'd like to know about ur shopping hours where do i get more information",
+      "utterance": "I'd like to know about ur shopping hours where do i get more information",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "store",
+      "faq_ids": [
+        "st-01",
+        "st-03",
+        "st-04"
+      ],
+      "escalate": false,
+      "action": "find_store",
+      "sample_id": "BX-037"
+    },
+    {
+      "bitext_csv_line": 36787,
+      "intent": "store_opening_hours",
+      "bitext_category": "STORE",
+      "tags": "BCILMPQZ",
+      "original_instruction": "I'd like to see ur shop opening hours could i gey some help",
+      "utterance": "I'd like to see ur shop opening hours could i gey some help",
+      "edits": [],
+      "persona": "typo",
+      "voltmart_group": "store",
+      "faq_ids": [
+        "st-01",
+        "st-03",
+        "st-04"
+      ],
+      "escalate": false,
+      "action": "find_store",
+      "sample_id": "BX-038"
+    },
+    {
+      "bitext_csv_line": 1536,
+      "intent": "availability",
+      "bitext_category": "PRODUCT",
+      "tags": "BCL",
+      "original_instruction": "I want to see item availability, I need assistance",
+      "utterance": "I want to see item availability, I need assistance",
+      "edits": [],
+      "persona": "neutral",
+      "voltmart_group": "product_stock",
+      "faq_ids": [
+        "ord-12",
+        "ord-25",
+        "st-08"
+      ],
+      "escalate": false,
+      "action": "check_stock",
+      "sample_id": "BX-039"
+    },
+    {
+      "bitext_csv_line": 1825,
+      "intent": "availability",
+      "bitext_category": "PRODUCT",
+      "tags": "BILQ",
+      "original_instruction": "is this product still available",
+      "utterance": "is this product still available",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "product_stock",
+      "faq_ids": [
+        "ord-12",
+        "ord-25",
+        "st-08"
+      ],
+      "escalate": false,
+      "action": "check_stock",
+      "sample_id": "BX-040"
+    },
+    {
+      "bitext_csv_line": 2500,
+      "intent": "availability_in_store",
+      "bitext_category": "PRODUCT",
+      "tags": "BCLQ",
+      "original_instruction": "i have to see the availability of items in store i need help",
+      "utterance": "i have to see the availability of items in store i need help",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "product_stock",
+      "faq_ids": [
+        "st-08",
+        "ord-24",
+        "ord-12"
+      ],
+      "escalate": false,
+      "action": "check_stock",
+      "sample_id": "BX-041"
+    },
+    {
+      "bitext_csv_line": 2025,
+      "intent": "availability_in_store",
+      "bitext_category": "PRODUCT",
+      "tags": "BCILZ",
+      "original_instruction": "I want to confirm  the availability of products in store, can you help me?",
+      "utterance": "I want to confirm the availability of products in store, can you help me?",
+      "edits": [
+        "whitespace normalised"
+      ],
+      "persona": "typo",
+      "voltmart_group": "product_stock",
+      "faq_ids": [
+        "st-08",
+        "ord-24",
+        "ord-12"
+      ],
+      "escalate": false,
+      "action": "check_stock",
+      "sample_id": "BX-042"
+    },
+    {
+      "bitext_csv_line": 3402,
+      "intent": "availability_online",
+      "bitext_category": "PRODUCT",
+      "tags": "BCILPQ",
+      "original_instruction": "id like to see the availability of items online could ya help me",
+      "utterance": "id like to see the availability of items online could ya help me",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "product_stock",
+      "faq_ids": [
+        "ord-12",
+        "st-08",
+        "ord-25"
+      ],
+      "escalate": false,
+      "action": "check_stock",
+      "sample_id": "BX-043"
+    },
+    {
+      "bitext_csv_line": 8785,
+      "intent": "damaged_delivery",
+      "bitext_category": "DELIVERY",
+      "tags": "BCIL",
+      "original_instruction": "a shipped item is broken, how can I report it?",
+      "utterance": "a shipped item is broken, how can I report it?",
+      "edits": [],
+      "persona": "neutral",
+      "voltmart_group": "escalation",
+      "faq_ids": [
+        "dc-09",
+        "dc-19",
+        "rrw-07"
+      ],
+      "escalate": true,
+      "action": "contact_human",
+      "sample_id": "BX-044"
+    },
+    {
+      "bitext_csv_line": 9218,
+      "intent": "damaged_delivery",
+      "bitext_category": "DELIVERY",
+      "tags": "BCIQZ",
+      "original_instruction": "one of the itwms i received was damaged can uhelp me report it",
+      "utterance": "one of the itwms i received was damaged can uhelp me report it",
+      "edits": [],
+      "persona": "typo",
+      "voltmart_group": "escalation",
+      "faq_ids": [
+        "dc-09",
+        "dc-19",
+        "rrw-07"
+      ],
+      "escalate": true,
+      "action": "contact_human",
+      "sample_id": "BX-045"
+    },
+    {
+      "bitext_csv_line": 10089,
+      "intent": "delivery_issue",
+      "bitext_category": "DELIVERY",
+      "tags": "BCILMZ",
+      "original_instruction": "I didn't receive myshipment, is it possible to report delivery issues?",
+      "utterance": "I didn't receive myshipment, is it possible to report delivery issues?",
+      "edits": [],
+      "persona": "typo",
+      "voltmart_group": "escalation",
+      "faq_ids": [
+        "dc-18",
+        "dc-08",
+        "dc-17"
+      ],
+      "escalate": true,
+      "action": "contact_human",
+      "sample_id": "BX-046"
+    },
+    {
+      "bitext_csv_line": 10558,
+      "intent": "delivery_issue",
+      "bitext_category": "DELIVERY",
+      "tags": "BCILMPQ",
+      "original_instruction": "my delivery has been lost could uhelp me reporting delivery problems",
+      "utterance": "my delivery has been lost could uhelp me reporting delivery problems",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "escalation",
+      "faq_ids": [
+        "dc-18",
+        "dc-08",
+        "dc-17"
+      ],
+      "escalate": true,
+      "action": "contact_human",
+      "sample_id": "BX-047"
+    },
+    {
+      "bitext_csv_line": 14733,
+      "intent": "missing_item",
+      "bitext_category": "DELIVERY",
+      "tags": "BCIL",
+      "original_instruction": "my order is incomplete, where can I report a missing item?",
+      "utterance": "my order is incomplete, where can I report a missing item?",
+      "edits": [],
+      "persona": "neutral",
+      "voltmart_group": "escalation",
+      "faq_ids": [
+        "dc-10",
+        "ord-04"
+      ],
+      "escalate": true,
+      "action": "contact_human",
+      "sample_id": "BX-048"
+    },
+    {
+      "bitext_csv_line": 14837,
+      "intent": "missing_item",
+      "bitext_category": "DELIVERY",
+      "tags": "BMQZ",
+      "original_instruction": "i have toreport missing items",
+      "utterance": "i have toreport missing items",
+      "edits": [],
+      "persona": "typo",
+      "voltmart_group": "escalation",
+      "faq_ids": [
+        "dc-10",
+        "ord-04"
+      ],
+      "escalate": true,
+      "action": "contact_human",
+      "sample_id": "BX-049"
+    },
+    {
+      "bitext_csv_line": 44681,
+      "intent": "wrong_item",
+      "bitext_category": "DELIVERY",
+      "tags": "BCILPQ",
+      "original_instruction": "i received a product in the wrong size could ureport it",
+      "utterance": "i received a product in the wrong size could ureport it",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "escalation",
+      "faq_ids": [
+        "rrw-05",
+        "dc-09"
+      ],
+      "escalate": true,
+      "action": "contact_human",
+      "sample_id": "BX-050"
+    },
+    {
+      "bitext_csv_line": 44254,
+      "intent": "wrong_item",
+      "bitext_category": "DELIVERY",
+      "tags": "BCLQZ",
+      "original_instruction": "need to report an incorect product help me",
+      "utterance": "need to report an incorect product help me",
+      "edits": [],
+      "persona": "typo",
+      "voltmart_group": "escalation",
+      "faq_ids": [
+        "rrw-05",
+        "dc-09"
+      ],
+      "escalate": true,
+      "action": "contact_human",
+      "sample_id": "BX-051"
+    },
+    {
+      "bitext_csv_line": 21425,
+      "intent": "product_issue",
+      "bitext_category": "PRODUCT",
+      "tags": "BCLZ",
+      "original_instruction": "a product I received doesn't work correctly,  I need help to report a product issue",
+      "utterance": "a product I received doesn't work correctly, I need help to report a product issue",
+      "edits": [
+        "whitespace normalised"
+      ],
+      "persona": "typo",
+      "voltmart_group": "escalation",
+      "faq_ids": [
+        "rrw-28",
+        "rrw-07",
+        "rrw-10",
+        "svc-18"
+      ],
+      "escalate": true,
+      "action": "contact_human",
+      "sample_id": "BX-052"
+    },
+    {
+      "bitext_csv_line": 21615,
+      "intent": "product_issue",
+      "bitext_category": "PRODUCT",
+      "tags": "BCMPQ",
+      "original_instruction": "id like to report problems in a product i purchased help me",
+      "utterance": "id like to report problems in a product i purchased help me",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "escalation",
+      "faq_ids": [
+        "rrw-28",
+        "rrw-07",
+        "rrw-10",
+        "svc-18"
+      ],
+      "escalate": true,
+      "action": "contact_human",
+      "sample_id": "BX-053"
+    },
+    {
+      "bitext_csv_line": 14022,
+      "intent": "human_agent",
+      "bitext_category": "CONTACT",
+      "tags": "BCILQZ",
+      "original_instruction": "need to speak with a operator how to do it",
+      "utterance": "need to speak with a operator how to do it",
+      "edits": [],
+      "persona": "typo",
+      "voltmart_group": "escalation",
+      "faq_ids": [
+        "iu-21",
+        "iu-06"
+      ],
+      "escalate": true,
+      "action": "contact_human",
+      "sample_id": "BX-054"
+    },
+    {
+      "bitext_csv_line": 14133,
+      "intent": "human_agent",
+      "bitext_category": "CONTACT",
+      "tags": "BCLP",
+      "original_instruction": "I would like to speak with somebody, I need assistance",
+      "utterance": "I would like to speak with somebody, I need assistance",
+      "edits": [],
+      "persona": "formal",
+      "voltmart_group": "escalation",
+      "faq_ids": [
+        "iu-21",
+        "iu-06"
+      ],
+      "escalate": true,
+      "action": "contact_human",
+      "sample_id": "BX-055"
+    },
+    {
+      "bitext_csv_line": 14032,
+      "intent": "human_agent",
+      "bitext_category": "CONTACT",
+      "tags": "BCEIQ",
+      "original_instruction": "i do not understand ya how to talk to an operator",
+      "utterance": "i do not understand ya how to talk to an operator",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "escalation",
+      "faq_ids": [
+        "iu-21",
+        "iu-06"
+      ],
+      "escalate": true,
+      "action": "contact_human",
+      "sample_id": "BX-056"
+    },
+    {
+      "bitext_csv_line": 22761,
+      "intent": "recover_password",
+      "bitext_category": "ACCOUNT",
+      "tags": "BCILPQ",
+      "original_instruction": "someone hacked my password will uhelp me to recover it",
+      "utterance": "someone hacked my password will uhelp me to recover it",
+      "edits": [],
+      "persona": "casual",
+      "voltmart_group": "escalation",
+      "faq_ids": [
+        "ma-16",
+        "ma-06"
+      ],
+      "escalate": true,
+      "action": "contact_human",
+      "sample_id": "BX-057"
+    },
+    {
+      "bitext_csv_line": 22949,
+      "intent": "recover_password",
+      "bitext_category": "ACCOUNT",
+      "tags": "BCILZ",
+      "original_instruction": "my account has been stolen, how do I reset my password ?",
+      "utterance": "my account has been stolen, how do I reset my password ?",
+      "edits": [],
+      "persona": "typo",
+      "voltmart_group": "escalation",
+      "faq_ids": [
+        "ma-16",
+        "ma-06"
+      ],
+      "escalate": true,
+      "action": "contact_human",
+      "sample_id": "BX-058"
+    },
+    {
+      "bitext_csv_line": 8634,
+      "intent": "damaged_delivery",
+      "bitext_category": "DELIVERY",
+      "tags": "BCILMPW",
+      "original_instruction": "some shipped items are fucking crushed, could I report them?",
+      "utterance": "some shipped items are f***ing crushed, could I report them?",
+      "edits": [
+        "expletive masked (fucking -> f***ing)"
+      ],
+      "persona": "angry",
+      "voltmart_group": "tone_diversity",
+      "faq_ids": [
+        "dc-09",
+        "dc-19",
+        "rrw-07"
+      ],
+      "escalate": true,
+      "action": "contact_human",
+      "sample_id": "BX-059"
+    },
+    {
+      "bitext_csv_line": 21960,
+      "intent": "product_issue",
+      "bitext_category": "PRODUCT",
+      "tags": "BCILMPQWZ",
+      "original_instruction": "i have to report fucking defective products i received could iget some help",
+      "utterance": "i have to report f***ing defective products i received could iget some help",
+      "edits": [
+        "expletive masked (fucking -> f***ing)"
+      ],
+      "persona": "angry",
+      "voltmart_group": "tone_diversity",
+      "faq_ids": [
+        "rrw-28",
+        "rrw-07",
+        "rrw-10",
+        "svc-18"
+      ],
+      "escalate": true,
+      "action": "contact_human",
+      "sample_id": "BX-060"
+    },
+    {
+      "bitext_csv_line": 14099,
+      "intent": "human_agent",
+      "bitext_category": "CONTACT",
+      "tags": "BCELWZ",
+      "original_instruction": "I do not understadn you, I need help speaking with a fucking agent",
+      "utterance": "I do not understadn you, I need help speaking with a f***ing agent",
+      "edits": [
+        "expletive masked (fucking -> f***ing)"
+      ],
+      "persona": "angry",
+      "voltmart_group": "tone_diversity",
+      "faq_ids": [
+        "iu-21",
+        "iu-06"
+      ],
+      "escalate": true,
+      "action": "contact_human",
+      "sample_id": "BX-061"
+    },
+    {
+      "bitext_csv_line": 24232,
+      "intent": "refund_status",
+      "bitext_category": "RETURNS",
+      "tags": "BCEIWZ",
+      "original_instruction": "Iam looking for information about the fucking status of my refund, can you help me?",
+      "utterance": "Iam looking for information about the f***ing status of my refund, can you help me?",
+      "edits": [
+        "expletive masked (fucking -> f***ing)"
+      ],
+      "persona": "angry",
+      "voltmart_group": "tone_diversity",
+      "faq_ids": [
+        "rrw-21",
+        "rrw-15",
+        "pay-15"
+      ],
+      "escalate": false,
+      "action": "none",
+      "sample_id": "BX-062"
+    }
+  ]
+}
